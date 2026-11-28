@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T10:14:39Z",
+ "updatedAt": "2026-11-28T18:51:53Z",
  "players": {
   "126703": {
    "name": "Martin Dúbravka",
@@ -138,13 +138,25 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "259942": {
    "name": "Brandon Austin",
    "qid": "Q107316392",
-   "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "career": [
+    {
+     "club": "オーランド・シティSC",
+     "clubEn": "Orlando City SC",
+     "start": "2021",
+     "end": "2021",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12011.png"
+    }
+   ],
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "324393": {
    "name": "Antonín Kinsky",
@@ -217,7 +229,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "6327": {
    "name": "Ben Davies",
@@ -268,7 +280,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "104943": {
    "name": "Andy Robertson",
@@ -352,7 +364,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "231198": {
    "name": "Tosin Adarabioyo",
@@ -469,7 +481,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "233945": {
    "name": "Marcos Senesi",
@@ -498,7 +510,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "268533": {
    "name": "Pedro Porro",
@@ -615,13 +627,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "282583": {
    "name": "Jan Paul van Hecke",
    "qid": "Q66828825",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "290076": {
    "name": "Destiny Udogie",
@@ -749,7 +761,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "296512": {
    "name": "Micky van de Ven",
@@ -811,7 +823,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "194450": {
    "name": "James Maddison",
@@ -906,7 +918,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "215772": {
    "name": "Rodrigo Bentancur",
@@ -968,7 +980,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "261047": {
    "name": "Sandro Tonali",
@@ -1063,7 +1075,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "266599": {
    "name": "Mohammed Kudus",
@@ -1147,7 +1159,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "266696": {
    "name": "Conor Gallagher",
@@ -1297,7 +1309,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "272695": {
    "name": "Dejan Kulusevski",
@@ -1403,7 +1415,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "299911": {
    "name": "Mykhailo Mudryk",
@@ -1487,7 +1499,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "328050": {
    "name": "Archie Gray",
@@ -1516,7 +1528,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "332962": {
    "name": "Xavi Simons",
@@ -1655,7 +1667,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "346820": {
    "name": "Mateus Fernandes",
@@ -1783,7 +1795,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "356379": {
    "name": "Lucas Bergvall",
@@ -1823,7 +1835,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:53:13Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "372016": {
    "name": "Callum Olusesi",

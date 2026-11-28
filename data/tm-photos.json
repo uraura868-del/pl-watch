@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T10:14:39Z",
+ "updatedAt": "2026-11-28T18:51:53Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -1310,6 +1310,13 @@
    "slug": "club",
    "name": "Panathinaikos F.C.",
    "fetchedAt": "2026-11-26T23:45:15Z",
+   "players": {}
+  },
+  "bradford city": {
+   "id": 1027,
+   "slug": "club",
+   "name": "Bradford City A.F.C.",
+   "fetchedAt": "2026-11-28T18:51:53Z",
    "players": {}
   }
  }

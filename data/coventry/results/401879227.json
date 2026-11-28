@@ -1,0 +1,38 @@
+{
+ "eventId": "401879227",
+ "date": "2026-11-28T15:00:00Z",
+ "opponent": {
+  "name": "Leeds United",
+  "abbr": "LEE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": "Sean Longstaff",
+   "minute": "40'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Sean Longstaff",
+   "assist": "Ethan Ampadu",
+   "minute": "45'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Sean Longstaff",
+   "assist": "Gabriel Gudmundsson",
+   "minute": "66'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

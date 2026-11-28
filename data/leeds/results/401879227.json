@@ -1,0 +1,38 @@
+{
+ "eventId": "401879227",
+ "date": "2026-11-28T15:00:00Z",
+ "opponent": {
+  "name": "Coventry City",
+  "abbr": "COV"
+ },
+ "isHome": true,
+ "score": {
+  "us": 3,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": "Sean Longstaff",
+   "minute": "40'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Sean Longstaff",
+   "assist": "Ethan Ampadu",
+   "minute": "45'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Sean Longstaff",
+   "assist": "Gabriel Gudmundsson",
+   "minute": "66'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

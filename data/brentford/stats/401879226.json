@@ -1,0 +1,78 @@
+{
+ "eventId": "401879226",
+ "date": "2026-11-28T15:00:00Z",
+ "opponent": {
+  "name": "Manchester United",
+  "abbr": "MAN"
+ },
+ "ht": {
+  "us": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 1,
+   "blocked": 2,
+   "corners": 1,
+   "fouls": 15,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 11,
+   "onTarget": 2,
+   "offTarget": 4,
+   "blocked": 5,
+   "corners": 3,
+   "fouls": 8,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 8,
+   "onTarget": 0,
+   "offTarget": 4,
+   "blocked": 4,
+   "corners": 5,
+   "fouls": 31,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0,
+   "possession": "40.8",
+   "passesAccurate": "252",
+   "passes": "342",
+   "passAcc": "0.7",
+   "crossesAccurate": "4",
+   "crosses": "14",
+   "tacklesWon": "7",
+   "tackles": "11",
+   "interceptions": "16",
+   "clearances": "15"
+  },
+  "opp": {
+   "shots": 23,
+   "onTarget": 5,
+   "offTarget": 7,
+   "blocked": 11,
+   "corners": 5,
+   "fouls": 17,
+   "offsides": 2,
+   "yellow": 3,
+   "red": 0,
+   "possession": "59.2",
+   "passesAccurate": "416",
+   "passes": "504",
+   "passAcc": "0.8",
+   "crossesAccurate": "6",
+   "crosses": "17",
+   "tacklesWon": "10",
+   "tackles": "14",
+   "interceptions": "11",
+   "clearances": "15"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

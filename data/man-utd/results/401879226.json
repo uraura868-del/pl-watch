@@ -1,0 +1,45 @@
+{
+ "eventId": "401879226",
+ "date": "2026-11-28T15:00:00Z",
+ "opponent": {
+  "name": "Brentford",
+  "abbr": "BRE"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 4
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Callum Wilson",
+   "assist": "Dango Ouattara",
+   "minute": "19'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Callum Wilson",
+   "assist": "Dango Ouattara",
+   "minute": "32'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Kristoffer Ajer",
+   "assist": "Dango Ouattara",
+   "minute": "82'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Kevin Schade",
+   "assist": "Michael Kayode",
+   "minute": "90'+1'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,0 +1,45 @@
+{
+ "eventId": "401879226",
+ "date": "2026-11-28T15:00:00Z",
+ "opponent": {
+  "name": "Manchester United",
+  "abbr": "MAN"
+ },
+ "isHome": false,
+ "score": {
+  "us": 4,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Callum Wilson",
+   "assist": "Dango Ouattara",
+   "minute": "19'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Callum Wilson",
+   "assist": "Dango Ouattara",
+   "minute": "32'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Kristoffer Ajer",
+   "assist": "Dango Ouattara",
+   "minute": "82'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Kevin Schade",
+   "assist": "Michael Kayode",
+   "minute": "90'+1'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

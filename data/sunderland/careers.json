@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T10:14:39Z",
+ "updatedAt": "2026-11-28T18:51:53Z",
  "players": {
   "138481": {
    "name": "Simon Moore",
@@ -90,7 +90,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "307800": {
    "name": "Melker Ellborg",
@@ -152,7 +152,7 @@
      "logo": null
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "166473": {
    "name": "Thomas Meunier",
@@ -280,7 +280,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "214188": {
    "name": "Nordi Mukiele",
@@ -397,7 +397,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "215401": {
    "name": "Omar Alderete",
@@ -415,7 +415,7 @@
      "logo": null
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "230081": {
    "name": "Reinildo Mandava",
@@ -433,13 +433,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21616.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "243578": {
    "name": "Jenson Arron Jones",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-11-24T17:31:51Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "250543": {
    "name": "Kevin Danso",
@@ -466,6 +466,17 @@
      "youth": true,
      "loan": false,
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+    },
+    {
+     "club": "FC Augsburg",
+     "clubEn": "FC Augsburg",
+     "start": "2017",
+     "end": "2019",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
     },
     {
      "club": "FCアウクスブルク",
@@ -512,6 +523,17 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
     },
     {
+     "club": "FC Augsburg",
+     "clubEn": "FC Augsburg",
+     "start": "2020",
+     "end": "2020",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
+    },
+    {
      "club": "フォルトゥナ・デュッセルドルフ",
      "clubEn": "Fortuna Düsseldorf",
      "start": "2020",
@@ -521,6 +543,17 @@
      "youth": false,
      "loan": true,
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9707.png"
+    },
+    {
+     "club": "FC Augsburg",
+     "clubEn": "FC Augsburg",
+     "start": "2021",
+     "end": "2021",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
     },
     {
      "club": "RCランス",
@@ -567,7 +600,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "282645": {
    "name": "Danny Ballard",
@@ -640,19 +673,19 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "290207": {
    "name": "Trai Hume",
    "qid": "Q110425651",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "388070": {
    "name": "Dayann Methalie",
    "qid": "Q135855436",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "149981": {
    "name": "Granit Xhaka",
@@ -769,7 +802,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "191574": {
    "name": "Luke O'Nien",
@@ -820,7 +853,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "197627": {
    "name": "Alan Browne",
@@ -871,13 +904,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "236211": {
    "name": "Jack Whittaker",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-11-24T17:31:51Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "288340": {
    "name": "Enzo Le Fée",
@@ -906,13 +939,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "324991": {
    "name": "Habib Diarra",
    "qid": "Q108924143",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "340240": {
    "name": "Noah Sadiki",
@@ -930,19 +963,19 @@
      "logo": null
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "356295": {
    "name": "Chris Rigg",
    "qid": "Q116077683",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "410687": {
    "name": "Jules Ahoka",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-11-24T17:31:51Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "3111010": {
    "name": "Tom Proctor",
@@ -954,7 +987,7 @@
    "name": "Juan Angulo",
    "qid": "Q136525746",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "265915": {
    "name": "Wilson Isidor",
@@ -994,7 +1027,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "282229": {
    "name": "Brian Brobbey",
@@ -1078,13 +1111,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "318090": {
    "name": "Nilson Angulo",
    "qid": "Q109301509",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "323084": {
    "name": "Romaine Mundle",
@@ -1113,7 +1146,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/559.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "340645": {
    "name": "Malick Fofana",
@@ -1230,7 +1263,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "360062": {
    "name": "Chemsdine Talbi",
@@ -1248,7 +1281,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "387460": {
    "name": "Tymur Tutierov",
@@ -1277,25 +1310,25 @@
      "logo": null
     }
    ],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "392107": {
    "name": "Trey Ogunsuyi",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-11-24T17:31:51Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "417825": {
    "name": "Jocelin Ta Bi",
    "qid": "Q137796970",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "3111009": {
    "name": "Felix Scott",
    "qid": "Q106778648",
    "career": [],
-   "fetchedAt": "2026-10-26T22:36:15Z"
+   "fetchedAt": "2026-11-28T18:51:53Z"
   },
   "289988": {
    "name": "Joseph Cowan",

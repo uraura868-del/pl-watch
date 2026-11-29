@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T00:29:51Z",
+ "updatedAt": "2026-11-29T08:39:03Z",
  "enabled": true,
  "players": {
   "336794": {
@@ -30818,6 +30818,56 @@
     }
    ],
    "fetchedAt": "2026-11-28T10:14:39Z"
+  },
+  "298343": {
+   "name": "Sergio Carreira",
+   "query": "Sergio Carreira skills",
+   "videos": [
+    {
+     "id": "f_0cHyp1Omc",
+     "title": "Sergio Carreira’s favourite full-backs 🧤",
+     "channel": "RC Celta",
+     "publishedAt": "2026-01-10"
+    },
+    {
+     "id": "7U85GORvOlI",
+     "title": "ꜱᴇʀɢɪᴏ ᴄᴀʀʀᴇɪʀᴀ ᴠɪʟᴀʀɪɴ̃ᴏ. 🩵",
+     "channel": "LALIGA EA SPORTS",
+     "publishedAt": "2026-09-13"
+    },
+    {
+     "id": "ApR6E3id5tw",
+     "title": "Sergio Ramos 😱",
+     "channel": "UEFA",
+     "publishedAt": "2023-09-05"
+    }
+   ],
+   "fetchedAt": "2026-11-29T08:39:03Z"
+  },
+  "306034": {
+   "name": "Simon Elisor",
+   "query": "Simon Elisor skills",
+   "videos": [
+    {
+     "id": "MzZBU2oUe8w",
+     "title": "Simon Elisor - FC Villefranche | 2021/2022",
+     "channel": "Le Talent Comps",
+     "publishedAt": "2022-06-08"
+    },
+    {
+     "id": "ZDG313Cppes",
+     "title": "ELISOR Este Cel Mai Bun SUPERSUB din Superliga! 🔄🔥",
+     "channel": "Superliga România",
+     "publishedAt": "2026-10-15"
+    },
+    {
+     "id": "Q2dLRJdRe8M",
+     "title": "Simon Elisor's career🇫🇷",
+     "channel": "ikickl",
+     "publishedAt": "2024-08-30"
+    }
+   ],
+   "fetchedAt": "2026-11-29T08:39:03Z"
   }
  }
 }

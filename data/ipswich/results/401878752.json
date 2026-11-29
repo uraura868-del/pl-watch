@@ -1,0 +1,45 @@
+{
+ "eventId": "401878752",
+ "date": "2026-11-28T17:30:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Alysson",
+   "assist": "Johan Manzambi",
+   "minute": "16'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Emersonn",
+   "assist": null,
+   "minute": "18'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "João Gomes",
+   "assist": "Pau Torres",
+   "minute": "26'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Leif Davis",
+   "assist": "Julio Enciso",
+   "minute": "56'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

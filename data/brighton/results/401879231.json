@@ -1,0 +1,24 @@
+{
+ "eventId": "401879231",
+ "date": "2026-11-29T14:05:00Z",
+ "opponent": {
+  "name": "Newcastle United",
+  "abbr": "NEW"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Harvey Barnes",
+   "assist": null,
+   "minute": "8'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

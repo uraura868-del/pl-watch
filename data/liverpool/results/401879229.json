@@ -1,0 +1,31 @@
+{
+ "eventId": "401879229",
+ "date": "2026-11-29T12:00:00Z",
+ "opponent": {
+  "name": "Everton",
+  "abbr": "EVE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Dominik Szoboszlai",
+   "assist": "Florian Wirtz",
+   "minute": "5'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jeremie Frimpong",
+   "assist": null,
+   "minute": "25'",
+   "kind": "og"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

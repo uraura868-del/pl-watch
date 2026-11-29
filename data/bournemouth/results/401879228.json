@@ -1,0 +1,44 @@
+{
+ "eventId": "401879228",
+ "date": "2026-11-29T14:05:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Marcus Tavernier",
+   "assist": "Evanilson",
+   "minute": "21'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Rodrigo Muniz",
+   "assist": null,
+   "minute": "28'",
+   "kind": "pen"
+  },
+  {
+   "side": "us",
+   "scorer": "Justin Kluivert",
+   "assist": "Alex Scott",
+   "minute": "62'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "us",
+   "name": "Justin Kluivert",
+   "minute": "90'+6'"
+  }
+ ],
+ "source": "ESPN"
+}

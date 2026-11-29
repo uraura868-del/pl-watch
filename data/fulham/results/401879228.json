@@ -1,0 +1,44 @@
+{
+ "eventId": "401879228",
+ "date": "2026-11-29T14:05:00Z",
+ "opponent": {
+  "name": "AFC Bournemouth",
+  "abbr": "BOU"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Marcus Tavernier",
+   "assist": "Evanilson",
+   "minute": "21'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Rodrigo Muniz",
+   "assist": null,
+   "minute": "28'",
+   "kind": "pen"
+  },
+  {
+   "side": "opp",
+   "scorer": "Justin Kluivert",
+   "assist": "Alex Scott",
+   "minute": "62'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "Justin Kluivert",
+   "minute": "90'+6'"
+  }
+ ],
+ "source": "ESPN"
+}

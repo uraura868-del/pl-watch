@@ -1,0 +1,37 @@
+{
+ "eventId": "401879224",
+ "date": "2026-11-29T14:05:00Z",
+ "opponent": {
+  "name": "Sunderland",
+  "abbr": "SUN"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "James Maddison",
+   "assist": "Andy Robertson",
+   "minute": "35'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "James Maddison",
+   "assist": null,
+   "minute": "70'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "Thomas Meunier",
+   "minute": "12'"
+  }
+ ],
+ "source": "ESPN"
+}

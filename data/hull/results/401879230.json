@@ -1,0 +1,52 @@
+{
+ "eventId": "401879230",
+ "date": "2026-11-29T14:05:00Z",
+ "opponent": {
+  "name": "Crystal Palace",
+  "abbr": "CRY"
+ },
+ "isHome": false,
+ "score": {
+  "us": 3,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Oliver McBurnie",
+   "assist": "Regan Slater",
+   "minute": "38'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Sorba Thomas",
+   "assist": null,
+   "minute": "48'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Regan Slater",
+   "assist": "Oliver McBurnie",
+   "minute": "80'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jørgen Strand Larsen",
+   "assist": "Quinten Timber",
+   "minute": "90'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Adam Wharton",
+   "assist": null,
+   "minute": "90'+5'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T00:00:00Z",
+ "updatedAt": "2026-11-30T07:58:33Z",
  "enabled": true,
  "players": {
   "111337": {
@@ -357,25 +357,25 @@
    "query": "Exequiel Palacios skills",
    "videos": [
     {
-     "id": "hqH5gMt9DA8",
-     "title": "Exequiel Palacios ● Welcome to Ipswich Town 2026 🔵🇦🇷 Tackles, Passes & Skills",
-     "channel": "SVMM",
-     "publishedAt": "2026-08-25"
-    },
-    {
      "id": "ret59TdU3ho",
      "title": "Exequiel Palacios - The Midfielder Commander - 2026ᴴᴰ",
      "channel": "Brazil Scout Comps",
      "publishedAt": "2026-08-26"
     },
     {
-     "id": "hGkLjPP1cwU",
-     "title": "Exequiel Palacios Brings the Fight to Every Midfield Battle",
-     "channel": "BlazeControl",
-     "publishedAt": "2026-03-23"
+     "id": "hqH5gMt9DA8",
+     "title": "Exequiel Palacios ● Welcome to Ipswich Town 2026 🔵🇦🇷 Tackles, Passes & Skills",
+     "channel": "SVMM",
+     "publishedAt": "2026-08-25"
+    },
+    {
+     "id": "oobyUJhDioY",
+     "title": "Exequiel Palacios Deserves to be Seen in 2026!",
+     "channel": "SilvaSkills",
+     "publishedAt": "2026-08-06"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "246825": {
    "name": "Azor Matusiwa",
@@ -394,13 +394,13 @@
      "publishedAt": "2020-04-28"
     },
     {
-     "id": "aq4jRFLZxGA",
-     "title": "Azor Matusiwa with a STUNNER! 🤩 @IpswichTown #EFL | #Football #ipswichtown",
-     "channel": "EFL",
-     "publishedAt": "2026-03-04"
+     "id": "-0ceasb8S04",
+     "title": "Azor Matusiwa - Stade de Reims | 2021",
+     "channel": "Le Talent Comps",
+     "publishedAt": "2022-02-06"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "256607": {
    "name": "Florentino",
@@ -419,13 +419,13 @@
      "publishedAt": "2025-08-28"
     },
     {
-     "id": "AhtbcCyrTTA",
-     "title": "The header from Maxime and the skill from Florentino 😮‍💨 #burnleyfc #football #premierleague",
-     "channel": "Burnley Football Club",
-     "publishedAt": "2025-09-21"
+     "id": "VnzZiuT2g1A",
+     "title": "TÂM ĐIỂM TƯỚNG | FLORENTINO TAY KIẾM HÀO HOA",
+     "channel": "Liên Quân Mobile eSports-Garena",
+     "publishedAt": "2018-12-26"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "301554": {
    "name": "Marcelino Núñez",
@@ -450,7 +450,7 @@
      "publishedAt": "2026-08-25"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "307073": {
    "name": "Kasey McAteer",
@@ -469,13 +469,13 @@
      "publishedAt": "2023-09-07"
     },
     {
-     "id": "_eK86WhwdLI",
-     "title": "From ball boy to the first team | Kasey McAteer and Jamie Vardy 10 years on!",
-     "channel": "SuperSport",
-     "publishedAt": "2025-05-20"
+     "id": "KnfqatRKBEk",
+     "title": "Kasey McAteer comes on to make his Ireland debut 💚🇮🇪",
+     "channel": "FAI TV",
+     "publishedAt": "2024-09-13"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "308891": {
    "name": "Anis Mehmeti",
@@ -500,18 +500,12 @@
      "publishedAt": "2025-09-21"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "3132863": {
    "name": "Matthew Charles Compton",
    "query": "Matthew Charles Compton skills",
    "videos": [
-    {
-     "id": "n_aC_S47HJU",
-     "title": "Tyson Chandler’s Curls Used To Be Epic 😂",
-     "channel": "ALL THE SMOKE",
-     "publishedAt": "2023-09-13"
-    },
     {
      "id": "ba74-_9cSGI",
      "title": "ONE OF THE BEST SHOOTING FORM IN NBA",
@@ -519,13 +513,19 @@
      "publishedAt": "2023-09-21"
     },
     {
-     "id": "JN_-5bXMHuM",
-     "title": "When Jacob Fatu says something, he means it. 😤",
-     "channel": "WWE",
-     "publishedAt": "2025-01-30"
+     "id": "CfiHRmGLF50",
+     "title": "Mehki Jordan Compton Vikings 8 Year Old All-Star",
+     "channel": "toddtoddytee",
+     "publishedAt": "2011-01-02"
+    },
+    {
+     "id": "n_aC_S47HJU",
+     "title": "Tyson Chandler’s Curls Used To Be Epic 😂",
+     "channel": "ALL THE SMOKE",
+     "publishedAt": "2023-09-13"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "181092": {
    "name": "Chuba Akpom",
@@ -550,12 +550,18 @@
      "publishedAt": "2021-08-25"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "261598": {
    "name": "Zian Flemming",
    "query": "Zian Flemming skills",
    "videos": [
+    {
+     "id": "VINP2YS8v-o",
+     "title": "ZIAN FLEMMING. 🎶🕺🗣️",
+     "channel": "Ipswich Town FC",
+     "publishedAt": "2026-09-13"
+    },
     {
      "id": "IehyelDkYwE",
      "title": "Zian Flemming stuns Fulham to give Burnley lead | Premier League | NBC Sports",
@@ -569,32 +575,32 @@
      "publishedAt": "2026-05-14"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "269343": {
    "name": "Jack Clarke",
    "query": "Jack Clarke skills",
    "videos": [
     {
-     "id": "yenfjlTQPko",
-     "title": "Jack Clarke - Full Season Show - 2026ᴴᴰ",
-     "channel": "Brazil Scout Comps",
-     "publishedAt": "2026-05-15"
-    },
-    {
-     "id": "8AYoELV0a6o",
-     "title": "Jack Clarke - Complete Season in 2026!",
-     "channel": "SilvaSkills PLUS",
-     "publishedAt": "2026-05-11"
-    },
-    {
      "id": "iHZqrWrRyds",
      "title": "Jack Clarke Full Season Show 25/26",
      "channel": "HugoFilmz",
      "publishedAt": "2026-05-09"
+    },
+    {
+     "id": "hm6RcsgZIQs",
+     "title": "Jack Clarke is a Baller This Season",
+     "channel": "Brazil Scout ",
+     "publishedAt": "2024-02-19"
+    },
+    {
+     "id": "yenfjlTQPko",
+     "title": "Jack Clarke - Full Season Show - 2026ᴴᴰ",
+     "channel": "Brazil Scout Comps",
+     "publishedAt": "2026-05-15"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "286347": {
    "name": "Daizen Maeda",
@@ -613,13 +619,13 @@
      "publishedAt": "2025-08-19"
     },
     {
-     "id": "ZDV6rsgmebE",
-     "title": "Daizen Maeda is Premier League Ready!",
-     "channel": "HugoFilmz",
-     "publishedAt": "2026-07-22"
+     "id": "AwIJDP5sVzY",
+     "title": "Daizen Maeda 前田大然 - Japanese Speedster",
+     "channel": "Brazil Scout ",
+     "publishedAt": "2023-02-19"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "295370": {
    "name": "Jaden Philogene",
@@ -644,7 +650,7 @@
      "publishedAt": "2026-01-29"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "318680": {
    "name": "Fatawu Issahaku",
@@ -665,11 +671,11 @@
     {
      "id": "KF_3aI3cEqU",
      "title": "Fatawu Issahaku is a real baller ⛹️ 🔥🔥🔥🔥🇬🇭🇬🇭🇬🇭⚽️⚽️⚽️🚨🚨🚨",
-     "channel": "Kay Sports ",
+     "channel": "KAY PODCAST ",
      "publishedAt": "2026-09-06"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "322654": {
    "name": "Emersonn",
@@ -682,19 +688,19 @@
      "publishedAt": "2026-05-28"
     },
     {
-     "id": "sc-0bZB03k4",
-     "title": "Emersonn Correia - Every Big Club Should Want This Talent",
-     "channel": "Brazil Scout ",
-     "publishedAt": "2022-11-04"
+     "id": "7ePOexajfZQ",
+     "title": "EMERSON PALMIERI | ALL ACTIONS AND SKILLS | OLYMPIQUE MARSEILLE 2025/26",
+     "channel": "FB Highlights",
+     "publishedAt": "2026-05-14"
     },
     {
-     "id": "cmyfuc73dUU",
-     "title": "Emerson Palmieri 2026 - Amazing Skills, Tackles & Assists - OM | HD",
-     "channel": "JM Productions HD",
-     "publishedAt": "2026-06-09"
+     "id": "-Ybn_CTVh_o",
+     "title": "Emerson Palmieri ● Welcome to Marseille 🔵⚪️🇮🇹 Best Skills, Tackles & Passes",
+     "channel": "SVMM",
+     "publishedAt": "2025-08-25"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   },
   "330045": {
    "name": "Sindre Walle Egeli",
@@ -707,19 +713,19 @@
      "publishedAt": "2026-02-27"
     },
     {
-     "id": "rZ_YzcpImvg",
-     "title": "Sindre Walle Egeli Underrated Norwegians - 2026",
-     "channel": "JM Scout",
-     "publishedAt": "2026-03-04"
-    },
-    {
      "id": "d77gcnCYcxg",
      "title": "Sindre Walle Egeli is Ready For New Challenges!",
      "channel": "Brazil Scout ",
      "publishedAt": "2025-08-31"
+    },
+    {
+     "id": "rZ_YzcpImvg",
+     "title": "Sindre Walle Egeli Underrated Norwegians - 2026",
+     "channel": "JM Scout",
+     "publishedAt": "2026-03-04"
     }
    ],
-   "fetchedAt": "2026-10-30T12:43:02Z"
+   "fetchedAt": "2026-11-30T07:58:33Z"
   }
  }
 }

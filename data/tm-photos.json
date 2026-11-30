@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T07:58:33Z",
+ "updatedAt": "2026-11-30T21:16:19Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -89,7 +89,7 @@
    "id": 3008,
    "slug": "club",
    "name": "Hull City A.F.C.",
-   "fetchedAt": "2026-11-23T08:55:53Z",
+   "fetchedAt": "2026-11-30T21:16:19Z",
    "players": {}
   },
   "ac milan": {
@@ -1133,7 +1133,7 @@
    "id": 336,
    "slug": "club",
    "name": "Sporting CP",
-   "fetchedAt": "2026-11-23T21:14:16Z",
+   "fetchedAt": "2026-11-30T21:16:19Z",
    "players": {}
   },
   "celta vigo": {

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T07:58:33Z",
+ "updatedAt": "2026-11-30T21:16:19Z",
  "enabled": true,
  "players": {
   "336794": {
@@ -30893,6 +30893,56 @@
     }
    ],
    "fetchedAt": "2026-11-29T17:42:38Z"
+  },
+  "364979": {
+   "name": "Teles",
+   "query": "Teles skills",
+   "videos": [
+    {
+     "id": "jhbp4MLjgMc",
+     "title": "LETICIA TELES ► Best Skills (HD) 2022",
+     "channel": "Fernandes Football",
+     "publishedAt": "2022-08-26"
+    },
+    {
+     "id": "N5WgkYlRQsU",
+     "title": "🦈⚽️ GOOOLLLL DO TUBARÃO! Iago Teles | Londrina 2 x 2 Goiás - Série B #gol #londrinaec #futebol",
+     "channel": "TV LEC",
+     "publishedAt": "2026-04-02"
+    },
+    {
+     "id": "0GI7uyEbHks",
+     "title": "I Made A Big Mistake! Tele Thinline Build | Part 2",
+     "channel": "JamesOnGuitar",
+     "publishedAt": "2021-10-11"
+    }
+   ],
+   "fetchedAt": "2026-11-30T21:16:19Z"
+  },
+  "239721": {
+   "name": "Tudor Baluta",
+   "query": "Tudor Baluta skills",
+   "videos": [
+    {
+     "id": "9gsmDRBBiGw",
+     "title": "Tudor Băluță, fără menajamente cu maniera de arbitraj. ”N-ai cum să înțelegi! Râsul-plânsul”",
+     "channel": "Prima Sport",
+     "publishedAt": "2023-09-17"
+    },
+    {
+     "id": "4xwYYldkSzQ",
+     "title": "Tudor Băluță ne provoacă să fim #CampioniAcasă",
+     "channel": "TVR",
+     "publishedAt": "2020-07-21"
+    },
+    {
+     "id": "4pH_jw_N6nE",
+     "title": "Tudor Baluta to Farul for Free!",
+     "channel": "Human Highlight Reel",
+     "publishedAt": "2022-07-24"
+    }
+   ],
+   "fetchedAt": "2026-11-30T21:16:19Z"
   }
  }
 }

@@ -1,0 +1,45 @@
+{
+ "eventId": "401878753",
+ "date": "2026-11-29T16:30:00Z",
+ "opponent": {
+  "name": "Arsenal",
+  "abbr": "ARS"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Erling Haaland",
+   "assist": "Josko Gvardiol",
+   "minute": "34'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Kai Havertz",
+   "assist": "Mikel Merino",
+   "minute": "40'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Enzo Fernández",
+   "assist": "Ayyoub Bouaddi",
+   "minute": "48'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jurriën Timber",
+   "assist": null,
+   "minute": "83'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

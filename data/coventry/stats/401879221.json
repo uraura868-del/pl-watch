@@ -1,0 +1,78 @@
+{
+ "eventId": "401879221",
+ "date": "2026-12-01T20:00:00Z",
+ "opponent": {
+  "name": "Ipswich Town",
+  "abbr": "IPS"
+ },
+ "ht": {
+  "us": {
+   "shots": 11,
+   "onTarget": 4,
+   "offTarget": 6,
+   "blocked": 1,
+   "corners": 3,
+   "fouls": 5,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 6,
+   "onTarget": 2,
+   "offTarget": 4,
+   "blocked": 0,
+   "corners": 1,
+   "fouls": 6,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 19,
+   "onTarget": 6,
+   "offTarget": 10,
+   "blocked": 3,
+   "corners": 4,
+   "fouls": 15,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0,
+   "possession": "46.2",
+   "passesAccurate": "288",
+   "passes": "365",
+   "passAcc": "0.8",
+   "crossesAccurate": "5",
+   "crosses": "10",
+   "tacklesWon": "17",
+   "tackles": "26",
+   "interceptions": "10",
+   "clearances": "42"
+  },
+  "opp": {
+   "shots": 13,
+   "onTarget": 2,
+   "offTarget": 7,
+   "blocked": 4,
+   "corners": 7,
+   "fouls": 20,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "53.8",
+   "passesAccurate": "332",
+   "passes": "414",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "22",
+   "tacklesWon": "10",
+   "tackles": "27",
+   "interceptions": "5",
+   "clearances": "28"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

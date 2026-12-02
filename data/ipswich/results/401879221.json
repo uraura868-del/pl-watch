@@ -1,0 +1,31 @@
+{
+ "eventId": "401879221",
+ "date": "2026-12-01T20:00:00Z",
+ "opponent": {
+  "name": "Coventry City",
+  "abbr": "COV"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Brandon Thomas-Asante",
+   "assist": null,
+   "minute": "42'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Brandon Thomas-Asante",
+   "assist": "Jack Rudoni",
+   "minute": "88'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

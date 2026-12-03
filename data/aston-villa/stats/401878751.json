@@ -1,0 +1,78 @@
+{
+ "eventId": "401878751",
+ "date": "2026-12-02T20:15:00Z",
+ "opponent": {
+  "name": "Everton",
+  "abbr": "EVE"
+ },
+ "ht": {
+  "us": {
+   "shots": 5,
+   "onTarget": 0,
+   "offTarget": 2,
+   "blocked": 3,
+   "corners": 4,
+   "fouls": 7,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 7,
+   "onTarget": 1,
+   "offTarget": 6,
+   "blocked": 0,
+   "corners": 3,
+   "fouls": 10,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 12,
+   "onTarget": 1,
+   "offTarget": 5,
+   "blocked": 6,
+   "corners": 9,
+   "fouls": 17,
+   "offsides": 1,
+   "yellow": 3,
+   "red": 0,
+   "possession": "56.4",
+   "passesAccurate": "391",
+   "passes": "469",
+   "passAcc": "0.8",
+   "crossesAccurate": "2",
+   "crosses": "21",
+   "tacklesWon": "12",
+   "tackles": "19",
+   "interceptions": "10",
+   "clearances": "22"
+  },
+  "opp": {
+   "shots": 13,
+   "onTarget": 2,
+   "offTarget": 7,
+   "blocked": 4,
+   "corners": 6,
+   "fouls": 18,
+   "offsides": 1,
+   "yellow": 4,
+   "red": 0,
+   "possession": "43.6",
+   "passesAccurate": "290",
+   "passes": "353",
+   "passAcc": "0.8",
+   "crossesAccurate": "4",
+   "crosses": "23",
+   "tacklesWon": "13",
+   "tackles": "16",
+   "interceptions": "10",
+   "clearances": "43"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

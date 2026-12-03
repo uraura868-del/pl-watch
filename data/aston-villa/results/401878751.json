@@ -1,0 +1,38 @@
+{
+ "eventId": "401878751",
+ "date": "2026-12-02T20:15:00Z",
+ "opponent": {
+  "name": "Everton",
+  "abbr": "EVE"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Jake O'Brien",
+   "assist": "Thierno Barry",
+   "minute": "7'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "João Gomes",
+   "assist": null,
+   "minute": "60'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Brian Madjo",
+   "assist": "Emiliano Buendía",
+   "minute": "75'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

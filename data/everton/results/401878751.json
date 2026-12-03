@@ -1,0 +1,38 @@
+{
+ "eventId": "401878751",
+ "date": "2026-12-02T20:15:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Jake O'Brien",
+   "assist": "Thierno Barry",
+   "minute": "7'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "João Gomes",
+   "assist": null,
+   "minute": "60'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Brian Madjo",
+   "assist": "Emiliano Buendía",
+   "minute": "75'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T08:50:49Z",
+ "updatedAt": "2026-12-03T11:21:28Z",
  "players": {
   "david raya": {
    "name": "David Raya",
@@ -413,7 +413,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-01-27",
+   "joined": "2025-02-06",
    "birthPlace": "London",
    "posInfo": "Centre Defensive Midfielder"
   },
@@ -426,7 +426,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-07-30",
+   "joined": "2024-10-04",
    "birthPlace": "London",
    "posInfo": "Centre Central Midfielder"
   },
@@ -465,9 +465,9 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 181,
-   "joined": "2025-07-22",
+   "joined": "2024-07-01",
    "birthPlace": "London",
-   "posInfo": "Striker"
+   "posInfo": "Winger"
   },
   "harriman annous": {
    "name": "Andre Harriman-Annous",
@@ -478,9 +478,9 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 181,
-   "joined": "2025-07-22",
+   "joined": "2024-07-01",
    "birthPlace": "London",
-   "posInfo": "Striker"
+   "posInfo": "Winger"
   },
   "josh ogunnaike": {
    "name": "Josh Ogunnaike",
@@ -790,7 +790,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 188,
-   "joined": "2023-03-31",
+   "joined": "2021-08-30",
    "birthPlace": null,
    "posInfo": "Goalkeeper"
   },
@@ -2714,7 +2714,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 187,
-   "joined": "2025-01-30",
+   "joined": "2026-07-01",
    "birthPlace": "Sydney",
    "posInfo": "Central Midfielder"
   },
@@ -2727,7 +2727,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 187,
-   "joined": "2025-01-30",
+   "joined": "2026-07-01",
    "birthPlace": "Sydney",
    "posInfo": "Central Midfielder"
   },
@@ -4096,6 +4096,19 @@
    "birthPlace": null,
    "posInfo": "Centre Central Midfielder"
   },
+  "george pickford": {
+   "name": "George Pickford",
+   "team": "Everton",
+   "jersey": 50,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p565410.png",
+   "dob": "2007-02-06",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": null,
+   "joined": "2026-12-01",
+   "birthPlace": "Preston",
+   "posInfo": "Goalkeeper"
+  },
   "bernd leno": {
    "name": "Bernd Leno",
    "team": "Fulham",
@@ -4378,7 +4391,7 @@
    "nat": "Sweden",
    "natCode": "SE",
    "height": 196,
-   "joined": "2025-11-24",
+   "joined": "2026-06-27",
    "birthPlace": "Solna",
    "posInfo": "Striker"
   },
@@ -4391,7 +4404,7 @@
    "nat": "Sweden",
    "natCode": "SE",
    "height": 196,
-   "joined": "2025-11-24",
+   "joined": "2026-06-27",
    "birthPlace": "Solna",
    "posInfo": "Striker"
   },
@@ -4456,7 +4469,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2023-10-30",
+   "joined": "2026-08-26",
    "birthPlace": null,
    "posInfo": "Left Full Back"
   },
@@ -4469,7 +4482,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2022-12-15",
+   "joined": "2026-08-26",
    "birthPlace": null,
    "posInfo": "Centre Central Midfielder"
   },
@@ -5249,7 +5262,7 @@
    "nat": "Cote D’Ivoire",
    "natCode": "CI",
    "height": 193,
-   "joined": "2026-10-01",
+   "joined": "2026-07-01",
    "birthPlace": "Paris",
    "posInfo": "Central Defender"
   },
@@ -5431,7 +5444,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 180,
-   "joined": "2024-11-08",
+   "joined": "2026-08-24",
    "birthPlace": null,
    "posInfo": "Centre Central Midfielder"
   },
@@ -6107,7 +6120,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 175,
-   "joined": "2023-07-18",
+   "joined": "2026-02-02",
    "birthPlace": "Morpeth",
    "posInfo": "Centre Defensive Midfielder"
   },
@@ -6201,19 +6214,6 @@
    "joined": "2024-02-20",
    "birthPlace": "Liverpool",
    "posInfo": "Centre Striker"
-  },
-  "will wright": {
-   "name": "Will Wright",
-   "team": "Liverpool",
-   "jersey": 79,
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p677945.png",
-   "dob": "2008-04-03",
-   "nat": "England",
-   "natCode": "GB-ENG",
-   "height": 190,
-   "joined": "2025-08-04",
-   "birthPlace": "Preston",
-   "posInfo": "Forward"
   },
   "victor munoz": {
    "name": "Víctor Muñoz",
@@ -6640,7 +6640,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 174,
-   "joined": "2025-09-26",
+   "joined": "2024-10-28",
    "birthPlace": "London",
    "posInfo": "Left/Right Winger"
   },
@@ -6969,19 +6969,6 @@
    "birthPlace": "London",
    "posInfo": "Left Full Back"
   },
-  "diego leon": {
-   "name": "Diego León",
-   "team": "Manchester United",
-   "jersey": 35,
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p661712.png",
-   "dob": "2007-04-03",
-   "nat": "Paraguay",
-   "natCode": "PY",
-   "height": 177,
-   "joined": "2025-09-20",
-   "birthPlace": "Yguazu",
-   "posInfo": "Left Full Back"
-  },
   "mason mount": {
    "name": "Mason Mount",
    "team": "Manchester United",
@@ -7069,7 +7056,7 @@
    "nat": "Scotland",
    "natCode": "GB-SCT",
    "height": 183,
-   "joined": "2025-05-26",
+   "joined": "2024-09-30",
    "birthPlace": "Manchester",
    "posInfo": "Centre Central Midfielder"
   },
@@ -7173,7 +7160,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 181,
-   "joined": "2024-04-06",
+   "joined": "2024-02-18",
    "birthPlace": "London",
    "posInfo": "Left Full Back"
   },
@@ -7245,13 +7232,13 @@
   "dermot mee": {
    "name": "Dermot Mee",
    "team": "Manchester United",
-   "jersey": 45,
+   "jersey": 1,
    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p461537.png",
    "dob": "2002-11-20",
    "nat": "Northern Ireland",
    "natCode": "GB-NIR",
    "height": 183,
-   "joined": "2023-07-24",
+   "joined": "2024-10-05",
    "birthPlace": "Birmingham",
    "posInfo": "Goalkeeper"
   },
@@ -7268,29 +7255,16 @@
    "birthPlace": null,
    "posInfo": "Centre Central Defender"
   },
-  "jim thwaites": {
-   "name": "Jim Thwaites",
-   "team": "Manchester United",
-   "jersey": 77,
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p576634.png",
-   "dob": "2007-12-20",
-   "nat": "England",
-   "natCode": "GB-ENG",
-   "height": null,
-   "joined": "2024-02-28",
-   "birthPlace": null,
-   "posInfo": "Centre Central Midfielder"
-  },
   "shea lacey": {
    "name": "Shea Lacey",
    "team": "Manchester United",
-   "jersey": 31,
+   "jersey": 61,
    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p576628.png",
    "dob": "2007-04-14",
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 167,
-   "joined": "2025-05-26",
+   "joined": "2023-01-23",
    "birthPlace": "Liverpool",
    "posInfo": "Right Winger"
   },
@@ -7758,7 +7732,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-02-05",
+   "joined": "2026-09-18",
    "birthPlace": null,
    "posInfo": "Left Winger"
   },
@@ -9113,19 +9087,6 @@
    "joined": "2026-07-06",
    "birthPlace": "Lodi",
    "posInfo": "Centre Defensive Midfielder"
-  },
-  "dylan thompson": {
-   "name": "Dylan Thompson",
-   "team": "Tottenham Hotspur",
-   "jersey": null,
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p656151.png",
-   "dob": "2007-09-09",
-   "nat": "England",
-   "natCode": "GB-ENG",
-   "height": null,
-   "joined": "2026-07-01",
-   "birthPlace": "Norwich",
-   "posInfo": "Goalkeeper"
   },
   "savio": {
    "name": "Sávio",

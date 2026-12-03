@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:42:38Z",
+ "updatedAt": "2026-12-03T11:21:28Z",
  "id": "103",
  "name": "AC Milan",
  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
@@ -270,6 +270,15 @@
    "photoSrc": null
   },
   {
+   "id": "5335148",
+   "name": "Fabio Pandolfi",
+   "jersey": "50",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
    "id": "228298",
    "name": "Samuel Chukwueze",
    "jersey": "21",
@@ -318,6 +327,15 @@
    "id": "377563",
    "name": "Francesco Camarda",
    "jersey": "73",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "414987",
+   "name": "Emanuele Borsani",
+   "jersey": "45",
    "pos": "F",
    "photo": null,
    "injuries": [],

@@ -1,0 +1,38 @@
+{
+ "eventId": "401879222",
+ "date": "2026-12-02T19:30:00Z",
+ "opponent": {
+  "name": "Chelsea",
+  "abbr": "CHE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Jean-Philippe Mateta",
+   "assist": null,
+   "minute": "49'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Levi Colwill",
+   "assist": "Josh Acheampong",
+   "minute": "90'+4'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Estêvão",
+   "assist": "Valentín Barco",
+   "minute": "90'+6'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

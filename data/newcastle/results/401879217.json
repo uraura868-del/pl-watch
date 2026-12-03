@@ -1,0 +1,38 @@
+{
+ "eventId": "401879217",
+ "date": "2026-12-02T20:15:00Z",
+ "opponent": {
+  "name": "Manchester United",
+  "abbr": "MAN"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Harvey Barnes",
+   "assist": "Malick Thiaw",
+   "minute": "30'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Harvey Barnes",
+   "assist": "Anthony Elanga",
+   "minute": "85'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Luke Shaw",
+   "assist": "Bryan Mbeumo",
+   "minute": "88'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

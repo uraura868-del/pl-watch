@@ -1,0 +1,78 @@
+{
+ "eventId": "401879222",
+ "date": "2026-12-02T19:30:00Z",
+ "opponent": {
+  "name": "Chelsea",
+  "abbr": "CHE"
+ },
+ "ht": {
+  "us": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 3,
+   "blocked": 0,
+   "corners": 0,
+   "fouls": 16,
+   "offsides": 0,
+   "yellow": 2,
+   "red": 0
+  },
+  "opp": {
+   "shots": 9,
+   "onTarget": 4,
+   "offTarget": 2,
+   "blocked": 3,
+   "corners": 2,
+   "fouls": 4,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 8,
+   "onTarget": 1,
+   "offTarget": 4,
+   "blocked": 3,
+   "corners": 1,
+   "fouls": 24,
+   "offsides": 2,
+   "yellow": 4,
+   "red": 0,
+   "possession": "26.8",
+   "passesAccurate": "184",
+   "passes": "263",
+   "passAcc": "0.7",
+   "crossesAccurate": "3",
+   "crosses": "8",
+   "tacklesWon": "9",
+   "tackles": "13",
+   "interceptions": "12",
+   "clearances": "48"
+  },
+  "opp": {
+   "shots": 22,
+   "onTarget": 8,
+   "offTarget": 7,
+   "blocked": 7,
+   "corners": 12,
+   "fouls": 8,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 0,
+   "possession": "73.2",
+   "passesAccurate": "619",
+   "passes": "716",
+   "passAcc": "0.9",
+   "crossesAccurate": "12",
+   "crosses": "37",
+   "tacklesWon": "8",
+   "tackles": "15",
+   "interceptions": "3",
+   "clearances": "11"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

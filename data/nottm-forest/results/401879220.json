@@ -1,0 +1,31 @@
+{
+ "eventId": "401879220",
+ "date": "2026-12-02T19:30:00Z",
+ "opponent": {
+  "name": "Hull City",
+  "abbr": "HUL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Ryan Yates",
+   "assist": "Morgan Gibbs-White",
+   "minute": "43'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Oliver McBurnie",
+   "assist": null,
+   "minute": "45'+10'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,0 +1,31 @@
+{
+ "eventId": "401879220",
+ "date": "2026-12-02T19:30:00Z",
+ "opponent": {
+  "name": "Nottingham Forest",
+  "abbr": "NFO"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Ryan Yates",
+   "assist": "Morgan Gibbs-White",
+   "minute": "43'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Oliver McBurnie",
+   "assist": null,
+   "minute": "45'+10'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

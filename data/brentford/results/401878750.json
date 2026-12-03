@@ -1,0 +1,31 @@
+{
+ "eventId": "401878750",
+ "date": "2026-12-02T20:15:00Z",
+ "opponent": {
+  "name": "Arsenal",
+  "abbr": "ARS"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Eberechi Eze",
+   "assist": null,
+   "minute": "29'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Dango Ouattara",
+   "assist": "Fábio Carvalho",
+   "minute": "88'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:54:13Z",
+ "updatedAt": "2026-12-04T23:50:07Z",
  "fetchedOk": true,
  "players": [
   {
@@ -30,10 +30,10 @@
    "reasonJa": "ハムストリング負傷",
    "type": "負傷",
    "since": "2026-11-05",
-   "until": "2026-11-25",
+   "until": "2027-01-02",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-25",
-   "active": false
+   "lastSeen": "2026-12-04",
+   "active": true
   },
   {
    "name": "Xaver Schlager",

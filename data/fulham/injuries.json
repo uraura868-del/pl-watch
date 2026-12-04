@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:54:13Z",
+ "updatedAt": "2026-12-04T23:50:07Z",
  "fetchedOk": true,
  "players": [
   {
@@ -25,15 +25,37 @@
    "active": false
   },
   {
+   "name": "Joachim Andersen",
+   "reason": "Knee injury",
+   "reasonJa": "膝の負傷",
+   "type": "負傷",
+   "since": "2026-11-18",
+   "until": null,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "active": true
+  },
+  {
    "name": "Benjamin Lecomte",
    "reason": "Achilles tendon rupture",
    "reasonJa": "アキレス腱の負傷",
    "type": "負傷",
    "since": "2026-11-20",
-   "until": "2026-11-25",
+   "until": "2027-06-30",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
-   "active": false
+   "lastSeen": "2026-12-04",
+   "active": true
+  },
+  {
+   "name": "Oscar Bobb",
+   "reason": "Groin injury",
+   "reasonJa": "鼠径部の負傷",
+   "type": "負傷",
+   "since": "2026-11-27",
+   "until": "2027-02-05",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "active": true
   }
  ]
 }

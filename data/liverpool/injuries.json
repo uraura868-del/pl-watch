@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:54:13Z",
+ "updatedAt": "2026-12-04T23:50:07Z",
  "fetchedOk": true,
  "players": [
   {
@@ -8,10 +8,10 @@
    "reasonJa": "十字靭帯損傷",
    "type": "負傷",
    "since": "2025-09-24",
-   "until": "2026-11-25",
+   "until": "2027-01-01",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-11-25",
-   "active": false
+   "lastSeen": "2026-12-04",
+   "active": true
   },
   {
    "name": "Conor Bradley",
@@ -30,10 +30,10 @@
    "reasonJa": "膝の負傷",
    "type": "負傷",
    "since": "2026-02-20",
-   "until": "2026-11-25",
+   "until": null,
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-11-25",
-   "active": false
+   "lastSeen": "2026-12-04",
+   "active": true
   },
   {
    "name": "Hugo Ekitiké",
@@ -41,10 +41,10 @@
    "reasonJa": "アキレス腱の負傷",
    "type": "負傷",
    "since": "2026-04-15",
-   "until": "2026-11-25",
+   "until": "2026-12-31",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-11-25",
-   "active": false
+   "lastSeen": "2026-12-04",
+   "active": true
   },
   {
    "name": "Dominik Szoboszlai",
@@ -74,10 +74,10 @@
    "reasonJa": "Heel injury",
    "type": "負傷",
    "since": "2026-11-03",
-   "until": "2026-11-19",
+   "until": null,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-19",
-   "active": false
+   "lastSeen": "2026-12-04",
+   "active": true
   },
   {
    "name": "Dominik Szoboszlai",
@@ -89,6 +89,17 @@
    "firstSeen": "2026-11-13",
    "lastSeen": "2026-11-14",
    "active": false
+  },
+  {
+   "name": "Cody Gakpo",
+   "reason": "Muscle injury",
+   "reasonJa": "筋肉系の負傷",
+   "type": "負傷",
+   "since": "2026-11-21",
+   "until": null,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "active": true
   }
  ]
 }

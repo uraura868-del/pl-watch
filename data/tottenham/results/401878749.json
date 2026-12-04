@@ -1,0 +1,31 @@
+{
+ "eventId": "401878749",
+ "date": "2026-12-03T20:00:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Rodrigo Muniz",
+   "assist": "Antonee Robinson",
+   "minute": "21'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Lucas Bergvall",
+   "assist": "Omar Marmoush",
+   "minute": "60'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

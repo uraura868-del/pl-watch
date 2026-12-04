@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:21:28Z",
+ "updatedAt": "2026-12-04T07:49:23Z",
  "fixtures": [
   {
    "eventId": "401879321",
@@ -294,12 +294,12 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
    },
    "venue": "Tottenham Hotspur Stadium",
-   "status": "scheduled",
+   "status": "played",
    "league": "eng.1",
    "compShort": "PL",
-   "hasStats": false,
-   "hasResult": false,
-   "hasLineup": false
+   "hasStats": true,
+   "hasResult": true,
+   "hasLineup": true
   },
   {
    "eventId": "401879209",

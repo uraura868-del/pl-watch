@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:50:07Z",
+ "updatedAt": "2026-12-05T07:30:06Z",
  "fetchedOk": true,
  "players": [
   {
@@ -85,10 +85,10 @@
    "reasonJa": "膝の負傷",
    "type": "負傷",
    "since": "2026-11-21",
-   "until": null,
+   "until": "2026-12-04",
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "name": "Olivier Boscagli",
@@ -96,10 +96,10 @@
    "reasonJa": "体調不良",
    "type": "負傷",
    "since": "2026-11-25",
-   "until": null,
+   "until": "2026-12-04",
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04",
-   "active": true
+   "active": false
   }
  ]
 }

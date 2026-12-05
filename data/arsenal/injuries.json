@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:50:07Z",
+ "updatedAt": "2026-12-05T07:30:06Z",
  "fetchedOk": true,
  "players": [
   {
@@ -30,10 +30,10 @@
    "reasonJa": "ハムストリング負傷",
    "type": "負傷",
    "since": "2026-10-23",
-   "until": "2026-12-18",
+   "until": "2026-12-04",
    "firstSeen": "2026-11-13",
    "lastSeen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "name": "Ezri Konsa",
@@ -52,10 +52,10 @@
    "reasonJa": "太ももの負傷",
    "type": "負傷",
    "since": "2026-11-16",
-   "until": "2026-12-11",
+   "until": "2026-12-04",
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-04",
-   "active": true
+   "active": false
   },
   {
    "name": "David Raya",

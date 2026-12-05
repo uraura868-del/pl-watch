@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:30:06Z",
+ "updatedAt": "2026-12-05T17:05:17Z",
  "fixtures": [
   {
    "eventId": "401879298",
@@ -299,7 +299,7 @@
    "compShort": "PL",
    "hasStats": false,
    "hasResult": false,
-   "hasLineup": false
+   "hasLineup": true
   },
   {
    "eventId": "401878741",

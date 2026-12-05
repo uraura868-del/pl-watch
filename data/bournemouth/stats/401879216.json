@@ -1,0 +1,78 @@
+{
+ "eventId": "401879216",
+ "date": "2026-12-05T15:00:00Z",
+ "opponent": {
+  "name": "Hull City",
+  "abbr": "HUL"
+ },
+ "ht": {
+  "us": {
+   "shots": 11,
+   "onTarget": 4,
+   "offTarget": 2,
+   "blocked": 5,
+   "corners": 8,
+   "fouls": 10,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 2,
+   "onTarget": 1,
+   "offTarget": 1,
+   "blocked": 0,
+   "corners": 2,
+   "fouls": 6,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 23,
+   "onTarget": 8,
+   "offTarget": 7,
+   "blocked": 8,
+   "corners": 13,
+   "fouls": 20,
+   "offsides": 4,
+   "yellow": 1,
+   "red": 0,
+   "possession": "72.8",
+   "passesAccurate": "512",
+   "passes": "596",
+   "passAcc": "0.9",
+   "crossesAccurate": "8",
+   "crosses": "34",
+   "tacklesWon": "7",
+   "tackles": "10",
+   "interceptions": "7",
+   "clearances": "12"
+  },
+  "opp": {
+   "shots": 4,
+   "onTarget": 2,
+   "offTarget": 2,
+   "blocked": 0,
+   "corners": 2,
+   "fouls": 16,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "27.2",
+   "passesAccurate": "136",
+   "passes": "220",
+   "passAcc": "0.6",
+   "crossesAccurate": "3",
+   "crosses": "13",
+   "tacklesWon": "11",
+   "tackles": "23",
+   "interceptions": "13",
+   "clearances": "41"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

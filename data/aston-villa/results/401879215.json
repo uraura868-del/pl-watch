@@ -1,0 +1,59 @@
+{
+ "eventId": "401879215",
+ "date": "2026-12-05T15:00:00Z",
+ "opponent": {
+  "name": "Crystal Palace",
+  "abbr": "CRY"
+ },
+ "isHome": true,
+ "score": {
+  "us": 3,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Jean-Philippe Mateta",
+   "assist": "Axel Disasi",
+   "minute": "13'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Yéremy Pino",
+   "assist": "Darío Osorio",
+   "minute": "35'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jean-Philippe Mateta",
+   "assist": "Yéremy Pino",
+   "minute": "42'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Alysson",
+   "assist": null,
+   "minute": "79'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Brian Madjo",
+   "assist": "Ibrahim Mbaye",
+   "minute": "84'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Ibrahim Mbaye",
+   "assist": null,
+   "minute": "90'+5'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

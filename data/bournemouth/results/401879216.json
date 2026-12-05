@@ -1,0 +1,31 @@
+{
+ "eventId": "401879216",
+ "date": "2026-12-05T15:00:00Z",
+ "opponent": {
+  "name": "Hull City",
+  "abbr": "HUL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Lucas Gourna-Douath",
+   "assist": null,
+   "minute": "29'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Mohamed Belloumi",
+   "assist": null,
+   "minute": "67'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,0 +1,44 @@
+{
+ "eventId": "401879213",
+ "date": "2026-12-05T12:30:00Z",
+ "opponent": {
+  "name": "Chelsea",
+  "abbr": "CHE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Moisés Caicedo",
+   "assist": "Pedro Neto",
+   "minute": "17'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Emmanuel Emegha",
+   "assist": null,
+   "minute": "82'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Estêvão",
+   "assist": "Moisés Caicedo",
+   "minute": "87'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "us",
+   "name": "Bradley Barcola",
+   "minute": "60'"
+  }
+ ],
+ "source": "ESPN"
+}

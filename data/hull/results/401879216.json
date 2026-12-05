@@ -1,0 +1,31 @@
+{
+ "eventId": "401879216",
+ "date": "2026-12-05T15:00:00Z",
+ "opponent": {
+  "name": "AFC Bournemouth",
+  "abbr": "BOU"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Lucas Gourna-Douath",
+   "assist": null,
+   "minute": "29'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Mohamed Belloumi",
+   "assist": null,
+   "minute": "67'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

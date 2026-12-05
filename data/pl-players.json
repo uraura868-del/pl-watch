@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:30:06Z",
+ "updatedAt": "2026-12-05T17:05:17Z",
  "players": {
   "david raya": {
    "name": "David Raya",
@@ -4460,19 +4460,6 @@
    "birthPlace": "Manchester",
    "posInfo": "Centre Defensive Midfielder"
   },
-  "bradley slade": {
-   "name": "Bradley Slade",
-   "team": "Fulham",
-   "jersey": 40,
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p590032.png",
-   "dob": "2007-06-30",
-   "nat": "England",
-   "natCode": "GB-ENG",
-   "height": null,
-   "joined": "2026-08-26",
-   "birthPlace": null,
-   "posInfo": "Left Full Back"
-  },
   "chibby nwoko": {
    "name": "Chibby Nwoko",
    "team": "Fulham",
@@ -8151,6 +8138,19 @@
    "joined": "2026-08-31",
    "birthPlace": "Amalfi",
    "posInfo": "Right Full Back"
+  },
+  "grady mcdonnell": {
+   "name": "Grady McDonnell",
+   "team": "Nottingham Forest",
+   "jersey": 49,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p595085.png",
+   "dob": "2008-02-17",
+   "nat": "Ireland",
+   "natCode": "IE",
+   "height": 186,
+   "joined": "2026-12-04",
+   "birthPlace": null,
+   "posInfo": "Midfielder"
   },
   "simon moore": {
    "name": "Simon Moore",

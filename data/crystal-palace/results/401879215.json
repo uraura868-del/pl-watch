@@ -1,0 +1,59 @@
+{
+ "eventId": "401879215",
+ "date": "2026-12-05T15:00:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 3,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Jean-Philippe Mateta",
+   "assist": "Axel Disasi",
+   "minute": "13'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Yéremy Pino",
+   "assist": "Darío Osorio",
+   "minute": "35'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Jean-Philippe Mateta",
+   "assist": "Yéremy Pino",
+   "minute": "42'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Alysson",
+   "assist": null,
+   "minute": "79'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Brian Madjo",
+   "assist": "Ibrahim Mbaye",
+   "minute": "84'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Ibrahim Mbaye",
+   "assist": null,
+   "minute": "90'+5'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

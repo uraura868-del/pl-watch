@@ -1,0 +1,38 @@
+{
+ "eventId": "401879211",
+ "date": "2026-12-05T15:00:00Z",
+ "opponent": {
+  "name": "Ipswich Town",
+  "abbr": "IPS"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": "Nico Elvedi",
+   "minute": "4'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Florentino",
+   "assist": "Jack Clarke",
+   "minute": "68'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": "Lukas Nmecha",
+   "minute": "90'+1'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

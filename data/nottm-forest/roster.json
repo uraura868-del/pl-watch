@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:05:17Z",
+ "updatedAt": "2026-12-05T23:11:11Z",
  "manager": {
   "name": "Vítor Manuel de Oliveira Lopes Pereira",
   "role": "Manager",
@@ -296,6 +296,22 @@
    "birthPlace": "Salford",
    "posInfo": "Centre/Right Attacking Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p432714.png"
+  },
+  {
+   "id": "413887",
+   "name": "Grady Mcdonnell",
+   "jersey": "49",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p595085.png",
+   "injuries": [],
+   "dob": "2008-02-17",
+   "nat": "Ireland",
+   "natCode": "IE",
+   "height": 186,
+   "joined": "2026-12-04",
+   "birthPlace": null,
+   "posInfo": "Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p595085.png"
   },
   {
    "id": "134190",

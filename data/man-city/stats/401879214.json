@@ -1,0 +1,78 @@
+{
+ "eventId": "401879214",
+ "date": "2026-12-05T20:00:00Z",
+ "opponent": {
+  "name": "Brentford",
+  "abbr": "BRE"
+ },
+ "ht": {
+  "us": {
+   "shots": 10,
+   "onTarget": 4,
+   "offTarget": 2,
+   "blocked": 4,
+   "corners": 2,
+   "fouls": 10,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 7,
+   "onTarget": 2,
+   "offTarget": 4,
+   "blocked": 1,
+   "corners": 5,
+   "fouls": 18,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 16,
+   "onTarget": 6,
+   "offTarget": 2,
+   "blocked": 8,
+   "corners": 4,
+   "fouls": 30,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0,
+   "possession": "45.9",
+   "passesAccurate": "341",
+   "passes": "406",
+   "passAcc": "0.8",
+   "crossesAccurate": "1",
+   "crosses": "15",
+   "tacklesWon": "8",
+   "tackles": "12",
+   "interceptions": "11",
+   "clearances": "30"
+  },
+  "opp": {
+   "shots": 13,
+   "onTarget": 3,
+   "offTarget": 8,
+   "blocked": 2,
+   "corners": 7,
+   "fouls": 38,
+   "offsides": 3,
+   "yellow": 1,
+   "red": 0,
+   "possession": "54.1",
+   "passesAccurate": "403",
+   "passes": "467",
+   "passAcc": "0.9",
+   "crossesAccurate": "4",
+   "crosses": "26",
+   "tacklesWon": "6",
+   "tackles": "6",
+   "interceptions": "4",
+   "clearances": "19"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

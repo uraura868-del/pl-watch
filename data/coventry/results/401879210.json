@@ -1,0 +1,45 @@
+{
+ "eventId": "401879210",
+ "date": "2026-12-05T16:35:00Z",
+ "opponent": {
+  "name": "Manchester United",
+  "abbr": "MAN"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Matheus Cunha",
+   "assist": "Bruno Fernandes",
+   "minute": "8'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Matheus Cunha",
+   "assist": "Bruno Fernandes",
+   "minute": "10'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Bruno Fernandes",
+   "assist": "Diogo Dalot",
+   "minute": "30'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Jack Rudoni",
+   "assist": null,
+   "minute": "53'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

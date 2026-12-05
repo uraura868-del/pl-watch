@@ -1,8 +1,8 @@
 {
  "eventId": "401878747",
  "date": "2026-12-05T17:30:00Z",
- "final": false,
- "updatedAt": "2026-12-05T17:05:17Z",
+ "final": true,
+ "updatedAt": "2026-12-05T23:11:11Z",
  "team": {
   "formation": "4-2-3-1",
   "rows": [
@@ -10,19 +10,19 @@
     "291609"
    ],
    [
-    "274285",
     "238318",
+    "246771",
     "364962",
-    "246771"
-   ],
-   [
-    "304242",
-    "301327"
+    "274285"
    ],
    [
     "387489",
-    "192278",
     "132659"
+   ],
+   [
+    "301327",
+    "304242",
+    "192278"
    ],
    [
     "278061"
@@ -39,82 +39,64 @@
     "photo": "data/photos/15de637778b9902f.jpg"
    },
    {
-    "id": "364962",
-    "name": "Luka Vuskovic",
-    "jersey": "44",
-    "pos": "D",
-    "starter": true,
-    "place": "5",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p610799.png"
-   },
-   {
-    "id": "274285",
-    "name": "Costinha",
-    "jersey": "20",
-    "pos": "D",
-    "starter": true,
-    "place": "2",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p451490.png"
-   },
-   {
     "id": "246771",
     "name": "Pascal Struijk",
     "jersey": "4",
-    "pos": "D",
+    "pos": "CD-L",
     "starter": true,
     "place": "6",
     "photo": "data/photos/e6b8cb47520cf4b3.jpg"
    },
    {
+    "id": "364962",
+    "name": "Luka Vuskovic",
+    "jersey": "44",
+    "pos": "CD-R",
+    "starter": true,
+    "place": "5",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p610799.png"
+   },
+   {
     "id": "238318",
     "name": "Ferdi Kadioglu",
     "jersey": "24",
-    "pos": "D",
+    "pos": "LB",
     "starter": true,
     "place": "3",
     "photo": "data/photos/929ab56abf7e4319.jpg"
    },
    {
-    "id": "192278",
-    "name": "Diego Gómez",
-    "jersey": "25",
-    "pos": "M",
+    "id": "274285",
+    "name": "Costinha",
+    "jersey": "20",
+    "pos": "RB",
     "starter": true,
-    "place": "7",
-    "photo": "data/photos/f83e97a028bc383a.jpg"
-   },
-   {
-    "id": "301327",
-    "name": "Maxim De Cuyper",
-    "jersey": "29",
-    "pos": "M",
-    "starter": true,
-    "place": "11",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p465730.png"
-   },
-   {
-    "id": "387489",
-    "name": "Chema Andrés",
-    "jersey": "14",
-    "pos": "M",
-    "starter": true,
-    "place": "4",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p592984.png"
+    "place": "2",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p451490.png"
    },
    {
     "id": "304242",
     "name": "Yasin Ayari",
     "jersey": "26",
-    "pos": "M",
+    "pos": "AM",
     "starter": true,
     "place": "10",
     "photo": "data/photos/9f91f3f2517b16e8.jpg"
    },
    {
+    "id": "387489",
+    "name": "Chema Andrés",
+    "jersey": "14",
+    "pos": "LM",
+    "starter": true,
+    "place": "4",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p592984.png"
+   },
+   {
     "id": "132659",
     "name": "Pascal Gross",
     "jersey": "13",
-    "pos": "M",
+    "pos": "RM",
     "starter": true,
     "place": "8",
     "photo": "data/photos/55ccd86b58f087da.jpg"
@@ -127,6 +109,24 @@
     "starter": true,
     "place": "9",
     "photo": "data/photos/e6a0ee0fcf700bff.jpg"
+   },
+   {
+    "id": "301327",
+    "name": "Maxim De Cuyper",
+    "jersey": "29",
+    "pos": "AM-L",
+    "starter": true,
+    "place": "11",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p465730.png"
+   },
+   {
+    "id": "192278",
+    "name": "Diego Gómez",
+    "jersey": "25",
+    "pos": "AM-R",
+    "starter": true,
+    "place": "7",
+    "photo": "data/photos/f83e97a028bc383a.jpg"
    }
   ],
   "bench": [
@@ -227,14 +227,14 @@
     "338876"
    ],
    [
-    "275842",
-    "243396",
-    "146679",
-    "291638"
+    "241253",
+    "238886",
+    "291638",
+    "146679"
    ],
    [
-    "241253",
-    "238886"
+    "243396",
+    "275842"
    ],
    [
     "287869"
@@ -252,82 +252,42 @@
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p85633.png"
    },
    {
-    "id": "338876",
-    "name": "Jair Cunha",
-    "jersey": "23",
-    "pos": "D",
-    "starter": true,
-    "place": "6",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p575458.png",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p575458.png"
-   },
-   {
-    "id": "338894",
-    "name": "Murillo",
-    "jersey": "5",
-    "pos": "D",
-    "starter": true,
-    "place": "4",
-    "photo": "data/photos/43e17b8edbaa7a01.jpg",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p575476.png"
-   },
-   {
     "id": "343964",
     "name": "Ousmane Diomande",
     "jersey": "2",
-    "pos": "D",
+    "pos": "CD",
     "starter": true,
     "place": "5",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p568420.png",
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p568420.png"
    },
    {
-    "id": "146679",
-    "name": "Daniel Muñoz",
-    "jersey": "27",
-    "pos": "M",
+    "id": "338894",
+    "name": "Murillo",
+    "jersey": "5",
+    "pos": "CD-L",
     "starter": true,
-    "place": "2",
-    "photo": "data/photos/c2decfc5e34fcf96.jpg",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p247348.png"
+    "place": "4",
+    "photo": "data/photos/43e17b8edbaa7a01.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p575476.png"
    },
    {
-    "id": "243396",
-    "name": "Morgan Gibbs-White",
-    "jersey": "10",
-    "pos": "M",
+    "id": "338876",
+    "name": "Jair Cunha",
+    "jersey": "23",
+    "pos": "CD-R",
     "starter": true,
-    "place": "11",
-    "photo": "data/photos/fead871d324bc3b5.jpg",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p222531.png"
-   },
-   {
-    "id": "291638",
-    "name": "Neco Williams",
-    "jersey": "3",
-    "pos": "M",
-    "starter": true,
-    "place": "3",
-    "photo": "data/photos/c502ee01f8872191.jpg",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p215136.png"
-   },
-   {
-    "id": "275842",
-    "name": "Dan Ndoye",
-    "jersey": "14",
-    "pos": "M",
-    "starter": true,
-    "place": "10",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p456512.png",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p456512.png"
+    "place": "6",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p575458.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p575458.png"
    },
    {
     "id": "241253",
     "name": "Ryan Yates",
     "jersey": "22",
-    "pos": "M",
+    "pos": "CM-L",
     "starter": true,
-    "place": "7",
+    "place": "8",
     "photo": "data/photos/631bbf4965d98ae0.jpg",
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p204968.png"
    },
@@ -335,11 +295,31 @@
     "id": "238886",
     "name": "Xaver Schlager",
     "jersey": "21",
-    "pos": "M",
+    "pos": "CM-R",
     "starter": true,
-    "place": "8",
+    "place": "7",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p204561.png",
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p204561.png"
+   },
+   {
+    "id": "291638",
+    "name": "Neco Williams",
+    "jersey": "3",
+    "pos": "LM",
+    "starter": true,
+    "place": "3",
+    "photo": "data/photos/c502ee01f8872191.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p215136.png"
+   },
+   {
+    "id": "146679",
+    "name": "Daniel Muñoz",
+    "jersey": "27",
+    "pos": "RM",
+    "starter": true,
+    "place": "2",
+    "photo": "data/photos/c2decfc5e34fcf96.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p247348.png"
    },
    {
     "id": "287869",
@@ -350,6 +330,26 @@
     "place": "9",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p482973.png",
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p482973.png"
+   },
+   {
+    "id": "243396",
+    "name": "Morgan Gibbs-White",
+    "jersey": "10",
+    "pos": "CF-L",
+    "starter": true,
+    "place": "11",
+    "photo": "data/photos/fead871d324bc3b5.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p222531.png"
+   },
+   {
+    "id": "275842",
+    "name": "Dan Ndoye",
+    "jersey": "14",
+    "pos": "CF-R",
+    "starter": true,
+    "place": "10",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p456512.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p456512.png"
    }
   ],
   "bench": [

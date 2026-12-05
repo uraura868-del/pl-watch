@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:05:17Z",
+ "updatedAt": "2026-12-05T23:11:11Z",
  "enabled": true,
  "players": {
   "179497": {
@@ -645,6 +645,31 @@
    "query": "Jaxon Tomak skills",
    "videos": [],
    "fetchedAt": "2026-11-10T22:18:21Z"
+  },
+  "413887": {
+   "name": "Grady Mcdonnell",
+   "query": "Grady Mcdonnell skills",
+   "videos": [
+    {
+     "id": "_-eOWPpJam0",
+     "title": "Grady McDonnell | Cinematic Off Season Training 2026",
+     "channel": "Jawn",
+     "publishedAt": "2026-05-21"
+    },
+    {
+     "id": "I5tOt8ErLeI",
+     "title": "VFC's Grady McDonnell Mic'd Up at Training! #Micdup #IrelandFootball #canadasoccer",
+     "channel": "Vancouver FC",
+     "publishedAt": "2024-10-07"
+    },
+    {
+     "id": "gco73hzs-ms",
+     "title": "Vancouver FC Set to Make History with €350k Sale of Grady McDonnell to Club NXT#footballunbound",
+     "channel": "Football Unbound",
+     "publishedAt": "2025-01-16"
+    }
+   ],
+   "fetchedAt": "2026-12-05T23:11:11Z"
   }
  }
 }

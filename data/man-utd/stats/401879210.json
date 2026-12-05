@@ -1,0 +1,78 @@
+{
+ "eventId": "401879210",
+ "date": "2026-12-05T16:35:00Z",
+ "opponent": {
+  "name": "Coventry City",
+  "abbr": "COV"
+ },
+ "ht": {
+  "us": {
+   "shots": 12,
+   "onTarget": 4,
+   "offTarget": 6,
+   "blocked": 2,
+   "corners": 2,
+   "fouls": 12,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 3,
+   "onTarget": 2,
+   "offTarget": 0,
+   "blocked": 1,
+   "corners": 1,
+   "fouls": 12,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 21,
+   "onTarget": 7,
+   "offTarget": 10,
+   "blocked": 4,
+   "corners": 4,
+   "fouls": 28,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 0,
+   "possession": "56.5",
+   "passesAccurate": "435",
+   "passes": "529",
+   "passAcc": "0.8",
+   "crossesAccurate": "4",
+   "crosses": "5",
+   "tacklesWon": "16",
+   "tackles": "22",
+   "interceptions": "7",
+   "clearances": "26"
+  },
+  "opp": {
+   "shots": 9,
+   "onTarget": 5,
+   "offTarget": 0,
+   "blocked": 4,
+   "corners": 5,
+   "fouls": 20,
+   "offsides": 1,
+   "yellow": 2,
+   "red": 0,
+   "possession": "43.5",
+   "passesAccurate": "307",
+   "passes": "382",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "22",
+   "tacklesWon": "9",
+   "tackles": "11",
+   "interceptions": "7",
+   "clearances": "26"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

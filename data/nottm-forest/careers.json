@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:05:17Z",
+ "updatedAt": "2026-12-05T23:11:11Z",
  "players": {
   "179497": {
    "name": "Matz Sels",
@@ -1578,6 +1578,12 @@
    "qid": null,
    "career": [],
    "fetchedAt": "2026-11-12T01:28:50Z"
+  },
+  "413887": {
+   "name": "Grady Mcdonnell",
+   "qid": "Q124429026",
+   "career": [],
+   "fetchedAt": "2026-12-05T23:11:11Z"
   }
  }
 }

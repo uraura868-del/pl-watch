@@ -1,0 +1,31 @@
+{
+ "eventId": "401879214",
+ "date": "2026-12-05T20:00:00Z",
+ "opponent": {
+  "name": "Manchester City",
+  "abbr": "MNC"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Erling Haaland",
+   "assist": null,
+   "minute": "45'",
+   "kind": "pen"
+  },
+  {
+   "side": "us",
+   "scorer": "Igor Thiago",
+   "assist": null,
+   "minute": "88'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

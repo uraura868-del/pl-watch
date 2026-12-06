@@ -1,0 +1,78 @@
+{
+ "eventId": "401879209",
+ "date": "2026-12-06T16:30:00Z",
+ "opponent": {
+  "name": "Arsenal",
+  "abbr": "ARS"
+ },
+ "ht": {
+  "us": {
+   "shots": 3,
+   "onTarget": 2,
+   "offTarget": 1,
+   "blocked": 0,
+   "corners": 2,
+   "fouls": 14,
+   "offsides": 1,
+   "yellow": 2,
+   "red": 0
+  },
+  "opp": {
+   "shots": 4,
+   "onTarget": 1,
+   "offTarget": 2,
+   "blocked": 1,
+   "corners": 1,
+   "fouls": 12,
+   "offsides": 4,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 10,
+   "onTarget": 3,
+   "offTarget": 3,
+   "blocked": 4,
+   "corners": 3,
+   "fouls": 28,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "38.9",
+   "passesAccurate": "273",
+   "passes": "330",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "11",
+   "tacklesWon": "7",
+   "tackles": "16",
+   "interceptions": "4",
+   "clearances": "25"
+  },
+  "opp": {
+   "shots": 9,
+   "onTarget": 3,
+   "offTarget": 4,
+   "blocked": 2,
+   "corners": 3,
+   "fouls": 22,
+   "offsides": 4,
+   "yellow": 1,
+   "red": 0,
+   "possession": "61.1",
+   "passesAccurate": "477",
+   "passes": "522",
+   "passAcc": "0.9",
+   "crossesAccurate": "4",
+   "crosses": "17",
+   "tacklesWon": "11",
+   "tackles": "20",
+   "interceptions": "9",
+   "clearances": "20"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

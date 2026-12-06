@@ -1,0 +1,31 @@
+{
+ "eventId": "401879209",
+ "date": "2026-12-06T16:30:00Z",
+ "opponent": {
+  "name": "Arsenal",
+  "abbr": "ARS"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Mohammed Kudus",
+   "assist": "Andy Robertson",
+   "minute": "37'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Gabriel Magalhães",
+   "assist": "Declan Rice",
+   "minute": "74'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

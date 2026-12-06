@@ -1,0 +1,78 @@
+{
+ "eventId": "401878748",
+ "date": "2026-12-06T14:00:00Z",
+ "opponent": {
+  "name": "Newcastle United",
+  "abbr": "NEW"
+ },
+ "ht": {
+  "us": {
+   "shots": 0,
+   "onTarget": 0,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 0,
+   "fouls": 20,
+   "offsides": 0,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 7,
+   "onTarget": 2,
+   "offTarget": 2,
+   "blocked": 3,
+   "corners": 7,
+   "fouls": 16,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 1
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 4,
+   "onTarget": 2,
+   "offTarget": 2,
+   "blocked": 0,
+   "corners": 0,
+   "fouls": 32,
+   "offsides": 0,
+   "yellow": 3,
+   "red": 0,
+   "possession": "31",
+   "passesAccurate": "136",
+   "passes": "232",
+   "passAcc": "0.6",
+   "crossesAccurate": "2",
+   "crosses": "8",
+   "tacklesWon": "6",
+   "tackles": "13",
+   "interceptions": "11",
+   "clearances": "65"
+  },
+  "opp": {
+   "shots": 20,
+   "onTarget": 4,
+   "offTarget": 8,
+   "blocked": 8,
+   "corners": 16,
+   "fouls": 26,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 1,
+   "possession": "69",
+   "passesAccurate": "382",
+   "passes": "491",
+   "passAcc": "0.8",
+   "crossesAccurate": "7",
+   "crosses": "49",
+   "tacklesWon": "10",
+   "tackles": "15",
+   "interceptions": "7",
+   "clearances": "13"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

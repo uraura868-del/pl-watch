@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:17:58Z",
+ "updatedAt": "2026-12-06T16:59:47Z",
  "fixtures": [
   {
    "eventId": "401879299",
@@ -414,12 +414,12 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
    },
    "venue": "St. James' Park",
-   "status": "scheduled",
+   "status": "played",
    "league": "eng.1",
    "compShort": "PL",
-   "hasStats": false,
-   "hasResult": false,
-   "hasLineup": false
+   "hasStats": true,
+   "hasResult": true,
+   "hasLineup": true
   },
   {
    "eventId": "401915493",

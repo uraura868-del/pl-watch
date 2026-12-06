@@ -1,0 +1,45 @@
+{
+ "eventId": "401879212",
+ "date": "2026-12-06T14:00:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Thierno Barry",
+   "assist": null,
+   "minute": "19'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Hugo Larsson",
+   "assist": "Rodrigo Muniz",
+   "minute": "22'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Kiernan Dewsbury-Hall",
+   "assist": null,
+   "minute": "68'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Kenny Tete",
+   "assist": "Shea Charles",
+   "minute": "82'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

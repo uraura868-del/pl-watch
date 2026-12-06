@@ -1,0 +1,30 @@
+{
+ "eventId": "401878748",
+ "date": "2026-12-06T14:00:00Z",
+ "opponent": {
+  "name": "Newcastle United",
+  "abbr": "NEW"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Trai Hume",
+   "assist": null,
+   "minute": "45'+5'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "Amar Dedic",
+   "minute": "45'+7'"
+  }
+ ],
+ "source": "ESPN"
+}

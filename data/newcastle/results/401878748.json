@@ -1,0 +1,30 @@
+{
+ "eventId": "401878748",
+ "date": "2026-12-06T14:00:00Z",
+ "opponent": {
+  "name": "Sunderland",
+  "abbr": "SUN"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Trai Hume",
+   "assist": null,
+   "minute": "45'+5'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "us",
+   "name": "Amar Dedic",
+   "minute": "45'+7'"
+  }
+ ],
+ "source": "ESPN"
+}

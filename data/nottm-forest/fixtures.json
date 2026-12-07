@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T07:52:09Z",
+ "updatedAt": "2026-12-07T21:45:51Z",
  "fixtures": [
   {
    "eventId": "401879298",
@@ -417,6 +417,26 @@
    "status": "scheduled",
    "league": "eng.1",
    "compShort": "PL",
+   "hasStats": false,
+   "hasResult": false,
+   "hasLineup": false
+  },
+  {
+   "eventId": "401939112",
+   "date": "2027-01-09T15:00:00Z",
+   "competition": "FA杯",
+   "matchday": null,
+   "isHome": true,
+   "opponent": {
+    "id": "364",
+    "name": "Liverpool",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+   },
+   "venue": "The City Ground",
+   "status": "scheduled",
+   "league": "eng.fa",
+   "compShort": "FA",
    "hasStats": false,
    "hasResult": false,
    "hasLineup": false

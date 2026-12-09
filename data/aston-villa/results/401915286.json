@@ -1,0 +1,31 @@
+{
+ "eventId": "401915286",
+ "date": "2026-12-08T20:00:00Z",
+ "opponent": {
+  "name": "Paris Saint-Germain",
+  "abbr": "PSG"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Leon Goretzka",
+   "assist": "Johan Manzambi",
+   "minute": "35'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Willian Pacho",
+   "assist": "Vitinha",
+   "minute": "88'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

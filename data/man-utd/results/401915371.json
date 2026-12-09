@@ -1,0 +1,31 @@
+{
+ "eventId": "401915371",
+ "date": "2026-12-08T20:00:00Z",
+ "opponent": {
+  "name": "RB Leipzig",
+  "abbr": "RBL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Mason Mount",
+   "assist": "Joshua Zirkzee",
+   "minute": "33'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Ridle Baku",
+   "assist": "Brajan Gruda",
+   "minute": "63'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

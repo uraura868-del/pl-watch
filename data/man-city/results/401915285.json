@@ -1,0 +1,38 @@
+{
+ "eventId": "401915285",
+ "date": "2026-12-08T20:00:00Z",
+ "opponent": {
+  "name": "Barcelona",
+  "abbr": "BAR"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Fermín López",
+   "assist": null,
+   "minute": "34'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Erling Haaland",
+   "assist": null,
+   "minute": "73'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Raphinha",
+   "assist": "Dani Olmo",
+   "minute": "78'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

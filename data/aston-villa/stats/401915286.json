@@ -1,0 +1,78 @@
+{
+ "eventId": "401915286",
+ "date": "2026-12-08T20:00:00Z",
+ "opponent": {
+  "name": "Paris Saint-Germain",
+  "abbr": "PSG"
+ },
+ "ht": {
+  "us": {
+   "shots": 10,
+   "onTarget": 3,
+   "offTarget": 2,
+   "blocked": 5,
+   "corners": 1,
+   "fouls": 6,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 6,
+   "onTarget": 0,
+   "offTarget": 4,
+   "blocked": 2,
+   "corners": 3,
+   "fouls": 10,
+   "offsides": 4,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 19,
+   "onTarget": 6,
+   "offTarget": 5,
+   "blocked": 8,
+   "corners": 7,
+   "fouls": 20,
+   "offsides": 4,
+   "yellow": 2,
+   "red": 0,
+   "possession": "36.8",
+   "passesAccurate": "271",
+   "passes": "340",
+   "passAcc": "0.8",
+   "crossesAccurate": "2",
+   "crosses": "14",
+   "tacklesWon": "14",
+   "tackles": "21",
+   "interceptions": "11",
+   "clearances": "10"
+  },
+  "opp": {
+   "shots": 12,
+   "onTarget": 0,
+   "offTarget": 7,
+   "blocked": 5,
+   "corners": 5,
+   "fouls": 18,
+   "offsides": 6,
+   "yellow": 2,
+   "red": 0,
+   "possession": "63.2",
+   "passesAccurate": "517",
+   "passes": "591",
+   "passAcc": "0.9",
+   "crossesAccurate": "1",
+   "crosses": "12",
+   "tacklesWon": "14",
+   "tackles": "20",
+   "interceptions": "7",
+   "clearances": "27"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

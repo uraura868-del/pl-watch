@@ -1,0 +1,78 @@
+{
+ "eventId": "401915285",
+ "date": "2026-12-08T20:00:00Z",
+ "opponent": {
+  "name": "Barcelona",
+  "abbr": "BAR"
+ },
+ "ht": {
+  "us": {
+   "shots": 2,
+   "onTarget": 2,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 3,
+   "fouls": 18,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0
+  },
+  "opp": {
+   "shots": 9,
+   "onTarget": 3,
+   "offTarget": 3,
+   "blocked": 3,
+   "corners": 3,
+   "fouls": 14,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 7,
+   "onTarget": 4,
+   "offTarget": 2,
+   "blocked": 1,
+   "corners": 4,
+   "fouls": 33,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "42.5",
+   "passesAccurate": "339",
+   "passes": "402",
+   "passAcc": "0.8",
+   "crossesAccurate": "2",
+   "crosses": "12",
+   "tacklesWon": "14",
+   "tackles": "23",
+   "interceptions": "5",
+   "clearances": "17"
+  },
+  "opp": {
+   "shots": 14,
+   "onTarget": 4,
+   "offTarget": 6,
+   "blocked": 4,
+   "corners": 5,
+   "fouls": 28,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0,
+   "possession": "57.5",
+   "passesAccurate": "491",
+   "passes": "556",
+   "passAcc": "0.9",
+   "crossesAccurate": "0",
+   "crosses": "7",
+   "tacklesWon": "11",
+   "tackles": "18",
+   "interceptions": "7",
+   "clearances": "21"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

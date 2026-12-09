@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T20:17:18Z",
+ "updatedAt": "2026-12-09T05:35:40Z",
  "manager": {
   "name": "Mauricio Pochettino",
   "role": "Manager",
@@ -266,6 +266,22 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p564509.png"
   },
   {
+   "id": "397133",
+   "name": "Reece Munro",
+   "jersey": "65",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p606713.png",
+   "injuries": [],
+   "dob": "2006-12-16",
+   "nat": "Wales",
+   "natCode": "GB-WLS",
+   "height": null,
+   "joined": "2025-05-26",
+   "birthPlace": "London",
+   "posInfo": "Centre Central Defender",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p606713.png"
+  },
+  {
    "id": "124091",
    "name": "Bruno Fernandes",
    "jersey": "8",
@@ -392,6 +408,15 @@
    "birthPlace": "Douala",
    "posInfo": "Centre Defensive Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p535301.png"
+  },
+  {
+   "id": "381057",
+   "name": "Jim Thwaites",
+   "jersey": "0",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
   },
   {
    "id": "393138",

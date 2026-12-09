@@ -1,0 +1,78 @@
+{
+ "eventId": "401915371",
+ "date": "2026-12-08T20:00:00Z",
+ "opponent": {
+  "name": "RB Leipzig",
+  "abbr": "RBL"
+ },
+ "ht": {
+  "us": {
+   "shots": 2,
+   "onTarget": 2,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 0,
+   "fouls": 14,
+   "offsides": 3,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 12,
+   "onTarget": 3,
+   "offTarget": 4,
+   "blocked": 5,
+   "corners": 4,
+   "fouls": 16,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 7,
+   "onTarget": 4,
+   "offTarget": 2,
+   "blocked": 1,
+   "corners": 2,
+   "fouls": 34,
+   "offsides": 4,
+   "yellow": 2,
+   "red": 0,
+   "possession": "51.4",
+   "passesAccurate": "402",
+   "passes": "479",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "13",
+   "tacklesWon": "12",
+   "tackles": "24",
+   "interceptions": "18",
+   "clearances": "22"
+  },
+  "opp": {
+   "shots": 25,
+   "onTarget": 6,
+   "offTarget": 10,
+   "blocked": 9,
+   "corners": 5,
+   "fouls": 29,
+   "offsides": 2,
+   "yellow": 3,
+   "red": 0,
+   "possession": "48.6",
+   "passesAccurate": "389",
+   "passes": "451",
+   "passAcc": "0.9",
+   "crossesAccurate": "3",
+   "crosses": "14",
+   "tacklesWon": "9",
+   "tackles": "13",
+   "interceptions": "11",
+   "clearances": "11"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

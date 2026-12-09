@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T20:17:18Z",
+ "updatedAt": "2026-12-09T05:35:40Z",
  "players": {
   "david raya": {
    "name": "David Raya",
@@ -7267,6 +7267,19 @@
    "joined": "2025-04-09",
    "birthPlace": null,
    "posInfo": "Right Full Back"
+  },
+  "reece munro": {
+   "name": "Reece Munro",
+   "team": "Manchester United",
+   "jersey": 65,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p606713.png",
+   "dob": "2006-12-16",
+   "nat": "Wales",
+   "natCode": "GB-WLS",
+   "height": null,
+   "joined": "2025-05-26",
+   "birthPlace": "London",
+   "posInfo": "Centre Central Defender"
   },
   "nick pope": {
    "name": "Nick Pope",

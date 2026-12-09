@@ -1,8 +1,8 @@
 {
  "eventId": "401915371",
  "date": "2026-12-08T20:00:00Z",
- "final": false,
- "updatedAt": "2026-12-08T20:17:18Z",
+ "final": true,
+ "updatedAt": "2026-12-09T05:35:40Z",
  "team": {
   "formation": "4-2-3-1",
   "rows": [
@@ -20,12 +20,12 @@
     "314858"
    ],
    [
-    "259902",
     "124091",
+    "276327",
     "271170"
    ],
    [
-    "276327"
+    "259902"
    ]
   ],
   "starters": [
@@ -75,13 +75,13 @@
     "photo": "data/photos/0764789126f0958a.jpg"
    },
    {
-    "id": "124091",
-    "name": "Bruno Fernandes",
-    "jersey": "8",
+    "id": "276327",
+    "name": "Joshua Zirkzee",
+    "jersey": "11",
     "pos": "AM",
     "starter": true,
     "place": "10",
-    "photo": "data/photos/9614c86890387228.jpg"
+    "photo": "data/photos/d6db3cc49f43f38c.jpg"
    },
    {
     "id": "231167",
@@ -102,22 +102,22 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p532605.png"
    },
    {
-    "id": "276327",
-    "name": "Joshua Zirkzee",
-    "jersey": "11",
-    "pos": "F",
-    "starter": true,
-    "place": "9",
-    "photo": "data/photos/d6db3cc49f43f38c.jpg"
-   },
-   {
     "id": "259902",
     "name": "Matheus Cunha",
     "jersey": "10",
+    "pos": "F",
+    "starter": true,
+    "place": "9",
+    "photo": "data/photos/247e4f5b0afd7c4f.jpg"
+   },
+   {
+    "id": "124091",
+    "name": "Bruno Fernandes",
+    "jersey": "8",
     "pos": "AM-L",
     "starter": true,
     "place": "11",
-    "photo": "data/photos/247e4f5b0afd7c4f.jpg"
+    "photo": "data/photos/9614c86890387228.jpg"
    },
    {
     "id": "271170",
@@ -191,7 +191,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p606713.png"
    },
    {
     "id": "393138",

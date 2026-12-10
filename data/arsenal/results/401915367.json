@@ -1,0 +1,59 @@
+{
+ "eventId": "401915367",
+ "date": "2026-12-09T20:00:00Z",
+ "opponent": {
+  "name": "Real Madrid",
+  "abbr": "RMA"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 4
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Kylian Mbappé",
+   "assist": "Yan Diomande",
+   "minute": "2'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Yan Diomande",
+   "assist": "Eduardo Camavinga",
+   "minute": "4'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Martin Ødegaard",
+   "assist": "Myles Lewis-Skelly",
+   "minute": "13'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Kylian Mbappé",
+   "assist": "Federico Valverde",
+   "minute": "19'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Viktor Gyökeres",
+   "assist": "Declan Rice",
+   "minute": "38'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jude Bellingham",
+   "assist": "Dean Huijsen",
+   "minute": "45'+3'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

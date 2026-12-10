@@ -1,0 +1,78 @@
+{
+ "eventId": "401915367",
+ "date": "2026-12-09T20:00:00Z",
+ "opponent": {
+  "name": "Real Madrid",
+  "abbr": "RMA"
+ },
+ "ht": {
+  "us": {
+   "shots": 5,
+   "onTarget": 1,
+   "offTarget": 2,
+   "blocked": 2,
+   "corners": 3,
+   "fouls": 14,
+   "offsides": 0,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 2,
+   "blocked": 1,
+   "corners": 3,
+   "fouls": 6,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 14,
+   "onTarget": 1,
+   "offTarget": 8,
+   "blocked": 5,
+   "corners": 9,
+   "fouls": 26,
+   "offsides": 1,
+   "yellow": 3,
+   "red": 0,
+   "possession": "50.1",
+   "passesAccurate": "435",
+   "passes": "479",
+   "passAcc": "0.9",
+   "crossesAccurate": "6",
+   "crosses": "30",
+   "tacklesWon": "9",
+   "tackles": "12",
+   "interceptions": "9",
+   "clearances": "7"
+  },
+  "opp": {
+   "shots": 6,
+   "onTarget": 1,
+   "offTarget": 3,
+   "blocked": 2,
+   "corners": 4,
+   "fouls": 8,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "49.9",
+   "passesAccurate": "441",
+   "passes": "502",
+   "passAcc": "0.9",
+   "crossesAccurate": "3",
+   "crosses": "7",
+   "tacklesWon": "10",
+   "tackles": "14",
+   "interceptions": "11",
+   "clearances": "22"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

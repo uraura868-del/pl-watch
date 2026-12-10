@@ -1,0 +1,78 @@
+{
+ "eventId": "401915369",
+ "date": "2026-12-09T20:00:00Z",
+ "opponent": {
+  "name": "FC Porto",
+  "abbr": "FCP"
+ },
+ "ht": {
+  "us": {
+   "shots": 11,
+   "onTarget": 4,
+   "offTarget": 2,
+   "blocked": 5,
+   "corners": 4,
+   "fouls": 10,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 4,
+   "onTarget": 0,
+   "offTarget": 1,
+   "blocked": 3,
+   "corners": 2,
+   "fouls": 14,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 20,
+   "onTarget": 5,
+   "offTarget": 7,
+   "blocked": 8,
+   "corners": 8,
+   "fouls": 28,
+   "offsides": 2,
+   "yellow": 3,
+   "red": 0,
+   "possession": "58.8",
+   "passesAccurate": "358",
+   "passes": "421",
+   "passAcc": "0.9",
+   "crossesAccurate": "4",
+   "crosses": "25",
+   "tacklesWon": "13",
+   "tackles": "19",
+   "interceptions": "11",
+   "clearances": "18"
+  },
+  "opp": {
+   "shots": 12,
+   "onTarget": 1,
+   "offTarget": 5,
+   "blocked": 6,
+   "corners": 3,
+   "fouls": 18,
+   "offsides": 2,
+   "yellow": 4,
+   "red": 0,
+   "possession": "41.2",
+   "passesAccurate": "230",
+   "passes": "297",
+   "passAcc": "0.8",
+   "crossesAccurate": "1",
+   "crosses": "13",
+   "tacklesWon": "12",
+   "tackles": "18",
+   "interceptions": "11",
+   "clearances": "23"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:18:55Z",
+ "updatedAt": "2026-12-11T20:43:49Z",
  "manager": {
   "name": "Régis Le Bris",
   "role": "Manager",
@@ -68,7 +68,7 @@
    "nat": "Sweden",
    "natCode": "SE",
    "height": 191,
-   "joined": "2026-02-01",
+   "joined": "2026-11-01",
    "birthPlace": "Kalmar",
    "posInfo": "Goalkeeper",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p515046.png"
@@ -148,7 +148,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 182,
-   "joined": "2025-08-24",
+   "joined": "2022-07-01",
    "birthPlace": null,
    "posInfo": "Right Full Back",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p232356.png"
@@ -218,6 +218,15 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p638411.png"
   },
   {
+   "id": "3111011",
+   "name": "Archie Lightfoot",
+   "jersey": null,
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
    "id": "149981",
    "name": "Granit Xhaka",
    "jersey": "34",
@@ -244,7 +253,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 174,
-   "joined": "2018-07-30",
+   "joined": "2023-01-29",
    "birthPlace": "Hemel Hempstead",
    "posInfo": "Centre Central Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167512.png"
@@ -276,7 +285,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2025-08-24",
+   "joined": "2023-09-28",
    "birthPlace": null,
    "posInfo": "Centre Attacking Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p570929.png"
@@ -372,7 +381,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-07-24",
+   "joined": "2025-08-27",
    "birthPlace": null,
    "posInfo": "Attacking Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p629583.png"
@@ -461,7 +470,7 @@
    "id": "340645",
    "name": "Malick Fofana",
    "jersey": "39",
-   "pos": "D",
+   "pos": "F",
    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p549940.png",
    "injuries": [],
    "dob": "2005-03-31",
@@ -500,9 +509,9 @@
    "nat": "Ukraine",
    "natCode": "UA",
    "height": 183,
-   "joined": "2024-08-30",
+   "joined": "2023-04-13",
    "birthPlace": "Bakhchysaray",
-   "posInfo": "Left Winger",
+   "posInfo": "Centre Striker",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p604211.png"
   },
   {
@@ -548,7 +557,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-07-24",
+   "joined": "2024-09-26",
    "birthPlace": null,
    "posInfo": "Winger",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p610820.png"

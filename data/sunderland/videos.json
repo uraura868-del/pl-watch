@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:18:55Z",
+ "updatedAt": "2026-12-11T20:43:49Z",
  "enabled": true,
  "players": {
   "138481": {
@@ -845,6 +845,31 @@
     }
    ],
    "fetchedAt": "2026-11-27T08:11:58Z"
+  },
+  "3111011": {
+   "name": "Archie Lightfoot",
+   "query": "Archie Lightfoot skills",
+   "videos": [
+    {
+     "id": "Tsc6wMiUWo0",
+     "title": "Who IS Fleetway Sonic?!",
+     "channel": "Johnny Vector",
+     "publishedAt": "2026-03-28"
+    },
+    {
+     "id": "tZU4sbO948A",
+     "title": "When Ray Leonard Confronted Mentally Unstable Ecklund",
+     "channel": "Boxing After Dark",
+     "publishedAt": "2025-06-06"
+    },
+    {
+     "id": "l11oCvBxnQ0",
+     "title": "Vince Gill and Patty Loveless Perform \"Go Rest High On That Mountain\" at George Jones' Funeral",
+     "channel": "RIC DOLPHIN",
+     "publishedAt": "2013-05-07"
+    }
+   ],
+   "fetchedAt": "2026-12-11T20:43:49Z"
   }
  }
 }

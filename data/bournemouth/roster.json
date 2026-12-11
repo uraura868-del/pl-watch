@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:18:55Z",
+ "updatedAt": "2026-12-11T20:43:49Z",
  "manager": {
   "name": "Marco Rose",
   "role": "Manager",
@@ -218,6 +218,15 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p620487.png"
   },
   {
+   "id": "5336099",
+   "name": "Harold Ikenna William",
+   "jersey": "56",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
    "id": "72487",
    "name": "David Brooks",
    "jersey": "7",
@@ -346,6 +355,38 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p614574.png"
   },
   {
+   "id": "415281",
+   "name": "Malcom Dacosta",
+   "jersey": "51",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p678552.png",
+   "injuries": [],
+   "dob": "2008-04-17",
+   "nat": "Ecuador",
+   "natCode": "EC",
+   "height": 193,
+   "joined": "2024-11-08",
+   "birthPlace": "Alicante",
+   "posInfo": "Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p678552.png"
+  },
+  {
+   "id": "417995",
+   "name": "Charlie Stevens",
+   "jersey": "53",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p658013.png",
+   "injuries": [],
+   "dob": "2007-05-31",
+   "nat": "Wales",
+   "natCode": "GB-WLS",
+   "height": null,
+   "joined": "2026-01-18",
+   "birthPlace": null,
+   "posInfo": "Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p658013.png"
+  },
+  {
    "id": "102368",
    "name": "Evanilson",
    "jersey": "9",
@@ -404,7 +445,7 @@
    "nat": "Canada",
    "natCode": "CA",
    "height": 188,
-   "joined": "2024-07-10",
+   "joined": "2026-11-01",
    "birthPlace": "Oakville",
    "posInfo": "Centre Striker",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p523700.png"

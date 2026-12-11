@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:18:55Z",
+ "updatedAt": "2026-12-11T20:43:49Z",
  "players": {
   "138481": {
    "name": "Simon Moore",
@@ -1347,6 +1347,12 @@
    "qid": null,
    "career": [],
    "fetchedAt": "2026-12-11T03:18:55Z"
+  },
+  "3111011": {
+   "name": "Archie Lightfoot",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-11T20:43:49Z"
   }
  }
 }

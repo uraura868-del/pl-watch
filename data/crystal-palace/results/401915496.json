@@ -1,0 +1,45 @@
+{
+ "eventId": "401915496",
+ "date": "2026-12-10T17:45:00Z",
+ "opponent": {
+  "name": "Jagiellonia Bialystok",
+  "abbr": "JAG"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Jørgen Strand Larsen",
+   "assist": "Quinten Timber",
+   "minute": "16'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Ousmane Sow",
+   "assist": "Kamil Jozwiak",
+   "minute": "22'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Kajetan Szmyt",
+   "assist": null,
+   "minute": "45'+5'",
+   "kind": "pen"
+  },
+  {
+   "side": "us",
+   "scorer": "Eddie Nketiah",
+   "assist": "Jean-Philippe Mateta",
+   "minute": "64'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

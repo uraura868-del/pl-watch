@@ -1,0 +1,52 @@
+{
+ "eventId": "401915488",
+ "date": "2026-12-10T20:00:00Z",
+ "opponent": {
+  "name": "Viktoria Plzen",
+  "abbr": "PLZ"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Junior Kroupi",
+   "assist": "David Brooks",
+   "minute": "7'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Christophe Kabongo",
+   "assist": null,
+   "minute": "17'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Amine Adli",
+   "assist": null,
+   "minute": "40'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Filip Prebsl",
+   "assist": null,
+   "minute": "46'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Tobiás Paliscák",
+   "assist": "Matej Vydra",
+   "minute": "66'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

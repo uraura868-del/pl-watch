@@ -1,0 +1,45 @@
+{
+ "eventId": "401915732",
+ "date": "2026-12-10T20:00:00Z",
+ "opponent": {
+  "name": "AS Monaco",
+  "abbr": "MON"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Ibrahim Osman",
+   "assist": "Georginio Rutter",
+   "minute": "6'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Yasin Ayari",
+   "assist": "Pascal Gross",
+   "minute": "54'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Edan Diop",
+   "assist": "Vanderson",
+   "minute": "73'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Edan Diop",
+   "assist": "Denis Zakaria",
+   "minute": "75'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

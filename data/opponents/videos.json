@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T09:26:40Z",
+ "updatedAt": "2026-12-11T03:18:55Z",
  "enabled": true,
  "players": {
   "336794": {
@@ -32017,6 +32017,56 @@
     }
    ],
    "fetchedAt": "2026-12-09T20:39:38Z"
+  },
+  "309111": {
+   "name": "Adam Gabriel",
+   "query": "Adam Gabriel skills",
+   "videos": [
+    {
+     "id": "1s9tyPMzYuw",
+     "title": "Gabriel Mizner Speaks: The Hidden Depth of Taiji Training",
+     "channel": "Embodied Men",
+     "publishedAt": "2026-05-05"
+    },
+    {
+     "id": "aN-JGe_uwuk",
+     "title": "Adam Gabriel – 4. díl píseckého deníku",
+     "channel": "FC Hradec Králové",
+     "publishedAt": "2022-07-07"
+    },
+    {
+     "id": "CT7t362HENY",
+     "title": "What am i Watching here JJ Gabriel Videos! Total EMBARRASSMENT!",
+     "channel": "ADAM FC",
+     "publishedAt": "2026-11-17"
+    }
+   ],
+   "fetchedAt": "2026-12-11T03:18:55Z"
+  },
+  "387865": {
+   "name": "Alexandr Sojka",
+   "query": "Alexandr Sojka skills",
+   "videos": [
+    {
+     "id": "nSdo2CpxSH8",
+     "title": "How to pronounce Alexandr Sojka (CORRECTLY!)",
+     "channel": "Dr. Franz Lang",
+     "publishedAt": "2026-06-05"
+    },
+    {
+     "id": "UxAIqmzAFhE",
+     "title": "Alexandr Sojka: 23letý středopolař Plzně, který dobývá českou ligu | Talent na MS 2026",
+     "channel": "Hit the Goal",
+     "publishedAt": "2026-06-01"
+    },
+    {
+     "id": "dZvABTMyQB8",
+     "title": "Střelec úvodní branky Sojka: Museli jsme si hrábnout na dno",
+     "channel": "Oneplay Sport",
+     "publishedAt": "2025-07-20"
+    }
+   ],
+   "fetchedAt": "2026-12-11T03:18:55Z"
   }
  }
 }

@@ -1,0 +1,78 @@
+{
+ "eventId": "401915493",
+ "date": "2026-12-10T20:00:00Z",
+ "opponent": {
+  "name": "AC Milan",
+  "abbr": "MIL"
+ },
+ "ht": {
+  "us": {
+   "shots": 6,
+   "onTarget": 4,
+   "offTarget": 2,
+   "blocked": 0,
+   "corners": 2,
+   "fouls": 12,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 6,
+   "onTarget": 2,
+   "offTarget": 2,
+   "blocked": 2,
+   "corners": 1,
+   "fouls": 8,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 8,
+   "onTarget": 4,
+   "offTarget": 4,
+   "blocked": 0,
+   "corners": 4,
+   "fouls": 20,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 0,
+   "possession": "42.3",
+   "passesAccurate": "364",
+   "passes": "425",
+   "passAcc": "0.9",
+   "crossesAccurate": "4",
+   "crosses": "15",
+   "tacklesWon": "15",
+   "tackles": "23",
+   "interceptions": "11",
+   "clearances": "16"
+  },
+  "opp": {
+   "shots": 11,
+   "onTarget": 4,
+   "offTarget": 4,
+   "blocked": 3,
+   "corners": 2,
+   "fouls": 14,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0,
+   "possession": "57.7",
+   "passesAccurate": "516",
+   "passes": "591",
+   "passAcc": "0.9",
+   "crossesAccurate": "1",
+   "crosses": "5",
+   "tacklesWon": "9",
+   "tackles": "15",
+   "interceptions": "12",
+   "clearances": "27"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

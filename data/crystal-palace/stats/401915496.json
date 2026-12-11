@@ -1,0 +1,78 @@
+{
+ "eventId": "401915496",
+ "date": "2026-12-10T17:45:00Z",
+ "opponent": {
+  "name": "Jagiellonia Bialystok",
+  "abbr": "JAG"
+ },
+ "ht": {
+  "us": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 0,
+   "blocked": 3,
+   "corners": 2,
+   "fouls": 10,
+   "offsides": 0,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 5,
+   "onTarget": 0,
+   "offTarget": 3,
+   "blocked": 2,
+   "corners": 2,
+   "fouls": 8,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 7,
+   "onTarget": 1,
+   "offTarget": 1,
+   "blocked": 5,
+   "corners": 2,
+   "fouls": 18,
+   "offsides": 0,
+   "yellow": 1,
+   "red": 0,
+   "possession": "55.4",
+   "passesAccurate": "447",
+   "passes": "551",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "10",
+   "tacklesWon": "13",
+   "tackles": "25",
+   "interceptions": "13",
+   "clearances": "25"
+  },
+  "opp": {
+   "shots": 7,
+   "onTarget": 0,
+   "offTarget": 5,
+   "blocked": 2,
+   "corners": 3,
+   "fouls": 18,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0,
+   "possession": "44.6",
+   "passesAccurate": "330",
+   "passes": "439",
+   "passAcc": "0.8",
+   "crossesAccurate": "5",
+   "crosses": "17",
+   "tacklesWon": "13",
+   "tackles": "19",
+   "interceptions": "9",
+   "clearances": "20"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

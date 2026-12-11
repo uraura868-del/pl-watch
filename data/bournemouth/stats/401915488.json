@@ -1,0 +1,78 @@
+{
+ "eventId": "401915488",
+ "date": "2026-12-10T20:00:00Z",
+ "opponent": {
+  "name": "Viktoria Plzen",
+  "abbr": "PLZ"
+ },
+ "ht": {
+  "us": {
+   "shots": 4,
+   "onTarget": 2,
+   "offTarget": 1,
+   "blocked": 1,
+   "corners": 3,
+   "fouls": 20,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 1,
+   "onTarget": 0,
+   "offTarget": 1,
+   "blocked": 0,
+   "corners": 1,
+   "fouls": 12,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 17,
+   "onTarget": 3,
+   "offTarget": 9,
+   "blocked": 5,
+   "corners": 10,
+   "fouls": 30,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 0,
+   "possession": "64.8",
+   "passesAccurate": "447",
+   "passes": "519",
+   "passAcc": "0.9",
+   "crossesAccurate": "4",
+   "crosses": "30",
+   "tacklesWon": "12",
+   "tackles": "16",
+   "interceptions": "8",
+   "clearances": "13"
+  },
+  "opp": {
+   "shots": 5,
+   "onTarget": 1,
+   "offTarget": 4,
+   "blocked": 0,
+   "corners": 2,
+   "fouls": 26,
+   "offsides": 3,
+   "yellow": 2,
+   "red": 0,
+   "possession": "35.2",
+   "passesAccurate": "208",
+   "passes": "284",
+   "passAcc": "0.7",
+   "crossesAccurate": "2",
+   "crosses": "8",
+   "tacklesWon": "14",
+   "tackles": "19",
+   "interceptions": "9",
+   "clearances": "42"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

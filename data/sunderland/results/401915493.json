@@ -1,0 +1,38 @@
+{
+ "eventId": "401915493",
+ "date": "2026-12-10T20:00:00Z",
+ "opponent": {
+  "name": "AC Milan",
+  "abbr": "MIL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Gonçalo Ramos",
+   "assist": "Ardon Jashari",
+   "minute": "12'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Ardon Jashari",
+   "assist": null,
+   "minute": "34'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Francesco Camarda",
+   "assist": "Omari Hutchinson",
+   "minute": "38'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

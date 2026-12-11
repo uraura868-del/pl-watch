@@ -1,0 +1,78 @@
+{
+ "eventId": "401915732",
+ "date": "2026-12-10T20:00:00Z",
+ "opponent": {
+  "name": "AS Monaco",
+  "abbr": "MON"
+ },
+ "ht": {
+  "us": {
+   "shots": 5,
+   "onTarget": 1,
+   "offTarget": 2,
+   "blocked": 2,
+   "corners": 2,
+   "fouls": 18,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 0,
+   "onTarget": 0,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 1,
+   "fouls": 6,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 16,
+   "onTarget": 5,
+   "offTarget": 7,
+   "blocked": 4,
+   "corners": 5,
+   "fouls": 27,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0,
+   "possession": "60.8",
+   "passesAccurate": "482",
+   "passes": "570",
+   "passAcc": "0.8",
+   "crossesAccurate": "8",
+   "crosses": "26",
+   "tacklesWon": "9",
+   "tackles": "19",
+   "interceptions": "14",
+   "clearances": "18"
+  },
+  "opp": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 0,
+   "blocked": 3,
+   "corners": 2,
+   "fouls": 10,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 0,
+   "possession": "39.2",
+   "passesAccurate": "284",
+   "passes": "372",
+   "passAcc": "0.8",
+   "crossesAccurate": "2",
+   "crosses": "9",
+   "tacklesWon": "8",
+   "tackles": "14",
+   "interceptions": "22",
+   "clearances": "25"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

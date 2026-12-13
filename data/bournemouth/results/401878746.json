@@ -1,0 +1,52 @@
+{
+ "eventId": "401878746",
+ "date": "2026-12-13T14:00:00Z",
+ "opponent": {
+  "name": "Arsenal",
+  "abbr": "ARS"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 4
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Kai Havertz",
+   "assist": null,
+   "minute": "9'",
+   "kind": "pen"
+  },
+  {
+   "side": "us",
+   "scorer": "James Hill",
+   "assist": "Justin Kluivert",
+   "minute": "32'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Martin Ødegaard",
+   "assist": null,
+   "minute": "52'",
+   "kind": "pen"
+  },
+  {
+   "side": "opp",
+   "scorer": "Bruno Guimarães",
+   "assist": null,
+   "minute": "56'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Martin Ødegaard",
+   "assist": "Christos Tzolis",
+   "minute": "75'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

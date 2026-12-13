@@ -1,0 +1,45 @@
+{
+ "eventId": "401878741",
+ "date": "2026-12-13T14:00:00Z",
+ "opponent": {
+  "name": "Nottingham Forest",
+  "abbr": "NFO"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Wilson Isidor",
+   "assist": "Trai Hume",
+   "minute": "4'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Dan Ndoye",
+   "assist": null,
+   "minute": "45'+2'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Liam Delap",
+   "assist": "Dan Ndoye",
+   "minute": "52'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Luke O'Nien",
+   "assist": "Nordi Mukiele",
+   "minute": "61'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

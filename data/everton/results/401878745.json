@@ -1,0 +1,38 @@
+{
+ "eventId": "401878745",
+ "date": "2026-12-13T14:00:00Z",
+ "opponent": {
+  "name": "Brighton & Hove Albion",
+  "abbr": "BHA"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Pascal Gross",
+   "assist": "Diego Gómez",
+   "minute": "21'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Charalambos Kostoulas",
+   "assist": "Diego Gómez",
+   "minute": "61'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Tyler Dibling",
+   "assist": "Merlin Röhl",
+   "minute": "72'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

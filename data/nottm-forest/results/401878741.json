@@ -1,0 +1,45 @@
+{
+ "eventId": "401878741",
+ "date": "2026-12-13T14:00:00Z",
+ "opponent": {
+  "name": "Sunderland",
+  "abbr": "SUN"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Wilson Isidor",
+   "assist": "Trai Hume",
+   "minute": "4'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Dan Ndoye",
+   "assist": null,
+   "minute": "45'+2'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Liam Delap",
+   "assist": "Dan Ndoye",
+   "minute": "52'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Luke O'Nien",
+   "assist": "Nordi Mukiele",
+   "minute": "61'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

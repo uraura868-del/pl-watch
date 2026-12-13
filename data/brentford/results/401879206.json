@@ -1,0 +1,31 @@
+{
+ "eventId": "401879206",
+ "date": "2026-12-12T15:00:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Jaidon Anthony",
+   "assist": null,
+   "minute": "5'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Keane Lewis-Potter",
+   "assist": null,
+   "minute": "12'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,0 +1,38 @@
+{
+ "eventId": "401878744",
+ "date": "2026-12-12T15:00:00Z",
+ "opponent": {
+  "name": "Newcastle United",
+  "abbr": "NEW"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Matias Fernandez-Pardo",
+   "assist": "Jacob Murphy",
+   "minute": "1'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Matias Fernandez-Pardo",
+   "assist": "Jacob Murphy",
+   "minute": "7'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Dara O'Shea",
+   "assist": null,
+   "minute": "9'",
+   "kind": "og"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

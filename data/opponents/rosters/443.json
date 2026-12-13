@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T20:39:38Z",
+ "updatedAt": "2026-12-13T02:46:40Z",
  "id": "443",
  "name": "Panathinaikos",
  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
@@ -240,7 +240,7 @@
   {
    "id": "5335301",
    "name": "Stavros Ioannou",
-   "jersey": null,
+   "jersey": "36",
    "pos": "M",
    "photo": null,
    "injuries": [],
@@ -328,7 +328,7 @@
   {
    "id": "415169",
    "name": "Sotiris Terzis",
-   "jersey": null,
+   "jersey": "47",
    "pos": "F",
    "photo": null,
    "injuries": [],

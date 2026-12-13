@@ -1,0 +1,78 @@
+{
+ "eventId": "401878743",
+ "date": "2026-12-12T15:00:00Z",
+ "opponent": {
+  "name": "Liverpool",
+  "abbr": "LIV"
+ },
+ "ht": {
+  "us": {
+   "shots": 4,
+   "onTarget": 1,
+   "offTarget": 2,
+   "blocked": 1,
+   "corners": 1,
+   "fouls": 9,
+   "offsides": 6,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 6,
+   "onTarget": 3,
+   "offTarget": 1,
+   "blocked": 2,
+   "corners": 4,
+   "fouls": 14,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 12,
+   "onTarget": 1,
+   "offTarget": 9,
+   "blocked": 2,
+   "corners": 3,
+   "fouls": 15,
+   "offsides": 7,
+   "yellow": 1,
+   "red": 0,
+   "possession": "48.6",
+   "passesAccurate": "324",
+   "passes": "416",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "18",
+   "tacklesWon": "9",
+   "tackles": "16",
+   "interceptions": "11",
+   "clearances": "28"
+  },
+  "opp": {
+   "shots": 18,
+   "onTarget": 6,
+   "offTarget": 6,
+   "blocked": 6,
+   "corners": 9,
+   "fouls": 34,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "51.4",
+   "passesAccurate": "344",
+   "passes": "439",
+   "passAcc": "0.8",
+   "crossesAccurate": "5",
+   "crosses": "20",
+   "tacklesWon": "7",
+   "tackles": "13",
+   "interceptions": "8",
+   "clearances": "33"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

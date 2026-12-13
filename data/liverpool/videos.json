@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:58:56Z",
+ "updatedAt": "2026-12-13T02:46:40Z",
  "enabled": true,
  "players": {
   "194121": {
@@ -851,6 +851,31 @@
     }
    ],
    "fetchedAt": "2026-11-30T07:58:33Z"
+  },
+  "414255": {
+   "name": "Talla Ndiaye",
+   "query": "Talla Ndiaye skills",
+   "videos": [
+    {
+     "id": "ChrWV_dngMg",
+     "title": "Mor Ndiaye ● Welcome to Liverpool 2026 🔴🇸🇳 El Hadji Mor Talla Ndiaye",
+     "channel": "SVMM",
+     "publishedAt": "2026-01-08"
+    },
+    {
+     "id": "-l0P3eZjyx0",
+     "title": "Liverpool’s newest CB signing Talla Ndiaye just made his DEBUT — look at his skills!",
+     "channel": "ARMOIA",
+     "publishedAt": "2026-03-17"
+    },
+    {
+     "id": "lk42CcSnvjo",
+     "title": "Talla Ndiaye - Beast in the Making",
+     "channel": "Brazil Scout ",
+     "publishedAt": "2026-01-04"
+    }
+   ],
+   "fetchedAt": "2026-12-13T02:46:40Z"
   }
  }
 }

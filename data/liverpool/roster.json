@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:58:56Z",
+ "updatedAt": "2026-12-13T02:46:40Z",
  "manager": {
   "name": "Andoni Iraola",
   "role": "Manager",
@@ -259,6 +259,22 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p647681.png"
   },
   {
+   "id": "414255",
+   "name": "Talla Ndiaye",
+   "jersey": "75",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p718875.png",
+   "injuries": [],
+   "dob": "2008-01-06",
+   "nat": "Senegal",
+   "natCode": "SN",
+   "height": null,
+   "joined": "2026-05-02",
+   "birthPlace": null,
+   "posInfo": "Defender",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p718875.png"
+  },
+  {
    "id": "152479",
    "name": "Wataru Endo",
    "jersey": "3",
@@ -349,7 +365,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 175,
-   "joined": "2026-02-02",
+   "joined": "2023-07-18",
    "birthPlace": "Morpeth",
    "posInfo": "Centre Defensive Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p491501.png"

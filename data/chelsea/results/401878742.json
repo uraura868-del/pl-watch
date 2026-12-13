@@ -1,0 +1,59 @@
+{
+ "eventId": "401878742",
+ "date": "2026-12-12T17:30:00Z",
+ "opponent": {
+  "name": "Manchester City",
+  "abbr": "MNC"
+ },
+ "isHome": false,
+ "score": {
+  "us": 3,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Levi Colwill",
+   "assist": "Pedro Neto",
+   "minute": "20'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Erling Haaland",
+   "assist": "Jérémy Doku",
+   "minute": "52'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Iliman Ndiaye",
+   "assist": "Elliot Anderson",
+   "minute": "62'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Morgan Rogers",
+   "assist": "Pedro Neto",
+   "minute": "74'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Cole Palmer",
+   "assist": null,
+   "minute": "78'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Levi Colwill",
+   "assist": null,
+   "minute": "84'",
+   "kind": "og"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

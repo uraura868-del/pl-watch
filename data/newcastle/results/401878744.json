@@ -1,0 +1,38 @@
+{
+ "eventId": "401878744",
+ "date": "2026-12-12T15:00:00Z",
+ "opponent": {
+  "name": "Ipswich Town",
+  "abbr": "IPS"
+ },
+ "isHome": false,
+ "score": {
+  "us": 3,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Matias Fernandez-Pardo",
+   "assist": "Jacob Murphy",
+   "minute": "1'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Matias Fernandez-Pardo",
+   "assist": "Jacob Murphy",
+   "minute": "7'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Dara O'Shea",
+   "assist": null,
+   "minute": "9'",
+   "kind": "og"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

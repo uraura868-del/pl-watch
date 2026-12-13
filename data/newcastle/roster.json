@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:58:56Z",
+ "updatedAt": "2026-12-13T02:46:40Z",
  "manager": {
   "name": "Matthias Jaissle",
   "role": "Manager",
@@ -484,10 +484,26 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-02-05",
+   "joined": "2026-09-18",
    "birthPlace": null,
    "posInfo": "Left Winger",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p655585.png"
+  },
+  {
+   "id": "3129126",
+   "name": "Afner Bernardinho Cá",
+   "jersey": "54",
+   "pos": "F",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p749271.png",
+   "injuries": [],
+   "dob": "2007-07-08",
+   "nat": "Guinea-Bissau",
+   "natCode": "GW",
+   "height": null,
+   "joined": "2026-12-11",
+   "birthPlace": null,
+   "posInfo": "Forward",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p749271.png"
   }
  ]
 }

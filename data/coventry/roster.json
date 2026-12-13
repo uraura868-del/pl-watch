@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-12T10:58:56Z",
+ "updatedAt": "2026-12-13T02:46:40Z",
  "manager": {
   "name": "Frank Lampard",
   "role": "Manager",
-  "nat": "England",
-  "natCode": "GB-ENG",
+  "nat": "United Kingdom",
+  "natCode": null,
   "dob": "1978-06-20",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {
@@ -68,7 +68,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 183,
-   "joined": "2022-01-17",
+   "joined": "2026-10-12",
    "birthPlace": null,
    "posInfo": "Left Full Back",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p80178.png"
@@ -132,7 +132,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 193,
-   "joined": "2025-09-01",
+   "joined": "2026-12-06",
    "birthPlace": null,
    "posInfo": "Centre Central Defender",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p220583.png"

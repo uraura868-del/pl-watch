@@ -1,0 +1,78 @@
+{
+ "eventId": "401879208",
+ "date": "2026-12-13T16:30:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "ht": {
+  "us": {
+   "shots": 7,
+   "onTarget": 0,
+   "offTarget": 6,
+   "blocked": 1,
+   "corners": 3,
+   "fouls": 7,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 9,
+   "onTarget": 1,
+   "offTarget": 2,
+   "blocked": 6,
+   "corners": 4,
+   "fouls": 8,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 14,
+   "onTarget": 0,
+   "offTarget": 10,
+   "blocked": 4,
+   "corners": 4,
+   "fouls": 19,
+   "offsides": 5,
+   "yellow": 2,
+   "red": 0,
+   "possession": "53.8",
+   "passesAccurate": "329",
+   "passes": "417",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "22",
+   "tacklesWon": "9",
+   "tackles": "14",
+   "interceptions": "12",
+   "clearances": "21"
+  },
+  "opp": {
+   "shots": 11,
+   "onTarget": 2,
+   "offTarget": 2,
+   "blocked": 7,
+   "corners": 6,
+   "fouls": 17,
+   "offsides": 5,
+   "yellow": 2,
+   "red": 0,
+   "possession": "46.2",
+   "passesAccurate": "280",
+   "passes": "374",
+   "passAcc": "0.7",
+   "crossesAccurate": "2",
+   "crosses": "7",
+   "tacklesWon": "11",
+   "tackles": "17",
+   "interceptions": "5",
+   "clearances": "41"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

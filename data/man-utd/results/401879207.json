@@ -1,0 +1,38 @@
+{
+ "eventId": "401879207",
+ "date": "2026-12-13T19:00:00Z",
+ "opponent": {
+  "name": "Crystal Palace",
+  "abbr": "CRY"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Jean-Philippe Mateta",
+   "assist": "Darío Osorio",
+   "minute": "35'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jean-Philippe Mateta",
+   "assist": "Darío Osorio",
+   "minute": "59'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Bryan Mbeumo",
+   "assist": "Marcus Rashford",
+   "minute": "81'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

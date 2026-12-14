@@ -1,0 +1,78 @@
+{
+ "eventId": "401879207",
+ "date": "2026-12-13T19:00:00Z",
+ "opponent": {
+  "name": "Crystal Palace",
+  "abbr": "CRY"
+ },
+ "ht": {
+  "us": {
+   "shots": 7,
+   "onTarget": 2,
+   "offTarget": 4,
+   "blocked": 1,
+   "corners": 1,
+   "fouls": 12,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 6,
+   "onTarget": 2,
+   "offTarget": 3,
+   "blocked": 1,
+   "corners": 0,
+   "fouls": 6,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 24,
+   "onTarget": 7,
+   "offTarget": 10,
+   "blocked": 7,
+   "corners": 10,
+   "fouls": 21,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0,
+   "possession": "64",
+   "passesAccurate": "556",
+   "passes": "638",
+   "passAcc": "0.9",
+   "crossesAccurate": "7",
+   "crosses": "27",
+   "tacklesWon": "10",
+   "tackles": "11",
+   "interceptions": "2",
+   "clearances": "16"
+  },
+  "opp": {
+   "shots": 7,
+   "onTarget": 2,
+   "offTarget": 4,
+   "blocked": 1,
+   "corners": 0,
+   "fouls": 20,
+   "offsides": 3,
+   "yellow": 2,
+   "red": 0,
+   "possession": "36",
+   "passesAccurate": "289",
+   "passes": "366",
+   "passAcc": "0.8",
+   "crossesAccurate": "2",
+   "crosses": "5",
+   "tacklesWon": "9",
+   "tackles": "19",
+   "interceptions": "14",
+   "clearances": "39"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

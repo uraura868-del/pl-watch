@@ -1,0 +1,59 @@
+{
+ "eventId": "401879208",
+ "date": "2026-12-13T16:30:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 6
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Nicolas Jackson",
+   "assist": "John McGinn",
+   "minute": "13'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Johan Manzambi",
+   "assist": null,
+   "minute": "18'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Nicolas Jackson",
+   "assist": "Johan Manzambi",
+   "minute": "49'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Alysson",
+   "assist": null,
+   "minute": "78'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Alysson",
+   "assist": null,
+   "minute": "80'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Nicolas Jackson",
+   "assist": "Emiliano Buendía",
+   "minute": "89'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

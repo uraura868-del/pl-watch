@@ -1,0 +1,31 @@
+{
+ "eventId": "401879205",
+ "date": "2026-12-14T20:00:00Z",
+ "opponent": {
+  "name": "Hull City",
+  "abbr": "HUL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Antonín Kinsky",
+   "assist": null,
+   "minute": "10'",
+   "kind": "og"
+  },
+  {
+   "side": "opp",
+   "scorer": "Oliver McBurnie",
+   "assist": null,
+   "minute": "21'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

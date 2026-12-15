@@ -1,0 +1,31 @@
+{
+ "eventId": "401879205",
+ "date": "2026-12-14T20:00:00Z",
+ "opponent": {
+  "name": "Tottenham Hotspur",
+  "abbr": "TOT"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Antonín Kinsky",
+   "assist": null,
+   "minute": "10'",
+   "kind": "og"
+  },
+  {
+   "side": "us",
+   "scorer": "Oliver McBurnie",
+   "assist": null,
+   "minute": "21'",
+   "kind": "pen"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

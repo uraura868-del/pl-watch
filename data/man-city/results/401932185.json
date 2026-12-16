@@ -1,0 +1,58 @@
+{
+ "eventId": "401932185",
+ "date": "2026-12-15T20:00:00Z",
+ "opponent": {
+  "name": "Bradford City",
+  "abbr": "BRA"
+ },
+ "isHome": true,
+ "score": {
+  "us": 5,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Nico O'Reilly",
+   "assist": "Rayan Cherki",
+   "minute": "3'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Rico Lewis",
+   "assist": "Rayan Cherki",
+   "minute": "33'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Rayan Aït-Nouri",
+   "assist": "Rayan Cherki",
+   "minute": "47'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Rayan Cherki",
+   "assist": "Rico Lewis",
+   "minute": "51'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Macaulay Gillesphey",
+   "assist": null,
+   "minute": "53'",
+   "kind": "og"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "Matthew Pennington",
+   "minute": "7'"
+  }
+ ],
+ "source": "ESPN"
+}

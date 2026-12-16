@@ -1,0 +1,78 @@
+{
+ "eventId": "401932185",
+ "date": "2026-12-15T20:00:00Z",
+ "opponent": {
+  "name": "Bradford City",
+  "abbr": "BRA"
+ },
+ "ht": {
+  "us": {
+   "shots": 8,
+   "onTarget": 1,
+   "offTarget": 3,
+   "blocked": 4,
+   "corners": 4,
+   "fouls": 6,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 3,
+   "blocked": 0,
+   "corners": 1,
+   "fouls": 8,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 1
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 15,
+   "onTarget": 2,
+   "offTarget": 8,
+   "blocked": 5,
+   "corners": 7,
+   "fouls": 18,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0,
+   "possession": "87.1",
+   "passesAccurate": "855",
+   "passes": "901",
+   "passAcc": "0.9",
+   "crossesAccurate": "6",
+   "crosses": "16",
+   "tacklesWon": "5",
+   "tackles": "7",
+   "interceptions": "2",
+   "clearances": "15"
+  },
+  "opp": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 3,
+   "blocked": 0,
+   "corners": 1,
+   "fouls": 14,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 1,
+   "possession": "12.9",
+   "passesAccurate": "75",
+   "passes": "129",
+   "passAcc": "0.6",
+   "crossesAccurate": "0",
+   "crosses": "7",
+   "tacklesWon": "18",
+   "tackles": "21",
+   "interceptions": "8",
+   "clearances": "32"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

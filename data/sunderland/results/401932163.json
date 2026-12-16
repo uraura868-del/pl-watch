@@ -1,0 +1,24 @@
+{
+ "eventId": "401932163",
+ "date": "2026-12-16T19:30:00Z",
+ "opponent": {
+  "name": "Crystal Palace",
+  "abbr": "CRY"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Quinten Timber",
+   "assist": "Eddie Nketiah",
+   "minute": "42'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

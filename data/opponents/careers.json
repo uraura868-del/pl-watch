@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T16:28:18Z",
+ "updatedAt": "2026-12-17T21:08:27Z",
  "players": {
   "336794": {
    "name": "Abdoul Ouattara",
@@ -23007,6 +23007,190 @@
    "qid": null,
    "career": [],
    "fetchedAt": "2026-12-17T02:16:15Z"
+  },
+  "402292": {
+   "name": "Adriano Jagusic",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "365703": {
+   "name": "Andrews Tetteh",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "415170": {
+   "name": "Christos Geitonas",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "212250": {
+   "name": "Cyriel Dessers",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "194747": {
+   "name": "Davide Calabria",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "320850": {
+   "name": "Elmin Rastoder",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "191847": {
+   "name": "Erik Palmer-Brown",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "312550": {
+   "name": "Etienne Camara",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "290538": {
+   "name": "Facundo Pellistri",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "366064": {
+   "name": "Georgios Katris",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "213207": {
+   "name": "Georgios Kyriakopoulos",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "416234": {
+   "name": "Iason Nempis",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "283699": {
+   "name": "Imran Louza",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "282680": {
+   "name": "Iñaki Peña",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "388546": {
+   "name": "Kayden Hughes",
+   "qid": "Q133920",
+   "career": [
+    {
+     "club": "ダービー・カウンティFC",
+     "clubEn": "Derby County F.C.",
+     "start": "2011",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
+    },
+    {
+     "club": "U-17サッカーイングランド代表",
+     "clubEn": "England national under-17 association football team",
+     "start": "2012",
+     "end": "2012",
+     "apps": 6,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
+    },
+    {
+     "club": "サッカーイングランドU-21代表",
+     "clubEn": "England national under-21 association football team",
+     "start": "2012",
+     "end": null,
+     "apps": null,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
+    }
+   ],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "289073": {
+   "name": "Kings Kangwa",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "214534": {
+   "name": "Konstantinos Kotsaris",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "224632": {
+   "name": "Levi García",
+   "qid": "Q118869601",
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "276105": {
+   "name": "Lewis Mccann",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "222212": {
+   "name": "Pedro Chirivella",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "368536": {
+   "name": "Sotiris Kontouris",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "141443": {
+   "name": "Stefan de Vrij",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "346306": {
+   "name": "Triantafyllos Tsapras",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "324043": {
+   "name": "Vicente Taborda",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
+  },
+  "310991": {
+   "name": "Victor Kristiansen",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-17T21:08:27Z"
   }
  }
 }

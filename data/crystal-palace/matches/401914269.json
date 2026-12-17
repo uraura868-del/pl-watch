@@ -34,7 +34,7 @@
     "pos": "G",
     "starter": true,
     "place": "1",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p121709.png"
+    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/195738.png"
    },
    {
     "id": "231718",
@@ -97,7 +97,7 @@
     "pos": "CM-R",
     "starter": true,
     "place": "8",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p450063.png"
+    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/282230.png"
    },
    {
     "id": "297370",
@@ -124,7 +124,7 @@
     "pos": "F",
     "starter": true,
     "place": "9",
-    "photo": "data/photos/9cde04325ffb89dd.jpg"
+    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/252747.png"
    }
   ],
   "bench": [
@@ -491,7 +491,7 @@
    "name": "Chris Richards",
    "jersey": "26",
    "pos": "D",
-   "photo": "data/photos/ac9c23bcca8be5db.jpg",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/272585.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"

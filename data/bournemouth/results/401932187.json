@@ -1,0 +1,59 @@
+{
+ "eventId": "401932187",
+ "date": "2026-12-16T20:00:00Z",
+ "opponent": {
+  "name": "Liverpool",
+  "abbr": "LIV"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 4
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "James McConnell",
+   "assist": "Víctor Muñoz",
+   "minute": "36'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Víctor Muñoz",
+   "assist": "James McConnell",
+   "minute": "40'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Víctor Muñoz",
+   "assist": "Alexis Mac Allister",
+   "minute": "50'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Trey Nyoni",
+   "assist": null,
+   "minute": "58'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Bafodé Diakité",
+   "assist": null,
+   "minute": "62'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Amine Adli",
+   "assist": null,
+   "minute": "73'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

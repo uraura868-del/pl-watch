@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T21:39:41Z",
+ "updatedAt": "2026-12-17T02:16:15Z",
  "fixtures": [
   {
    "eventId": "401879319",
@@ -477,8 +477,8 @@
    "status": "played",
    "league": "eng.league_cup",
    "compShort": "EFL",
-   "hasStats": false,
-   "hasResult": false,
+   "hasStats": true,
+   "hasResult": true,
    "hasLineup": true
   },
   {

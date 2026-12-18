@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:03:10Z",
+ "updatedAt": "2026-12-18T14:56:35Z",
  "fetchedOk": true,
  "players": [
   {
@@ -8,10 +8,10 @@
    "reasonJa": "十字靭帯損傷",
    "type": "負傷",
    "since": "2026-04-25",
-   "until": "2026-12-04",
+   "until": "2027-02-19",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-04",
-   "active": false
+   "lastSeen": "2026-12-18",
+   "active": true
   },
   {
    "name": "Charlie Hughes",
@@ -74,10 +74,10 @@
    "reasonJa": "足首の負傷",
    "type": "負傷",
    "since": "2026-10-09",
-   "until": "2026-12-04",
+   "until": "2026-12-19",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-04",
-   "active": false
+   "lastSeen": "2026-12-18",
+   "active": true
   },
   {
    "name": "Hidemasa Morita",
@@ -122,6 +122,17 @@
    "firstSeen": "2026-11-13",
    "lastSeen": "2026-12-04",
    "active": false
+  },
+  {
+   "name": "Hidemasa Morita",
+   "reason": "Calf problems",
+   "reasonJa": "ふくらはぎの負傷",
+   "type": "負傷",
+   "since": "2026-11-23",
+   "until": "2027-01-09",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "active": true
   }
  ]
 }

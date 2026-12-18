@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:03:10Z",
+ "updatedAt": "2026-12-18T14:56:35Z",
  "fetchedOk": true,
  "players": [
   {
@@ -8,10 +8,10 @@
    "reasonJa": "十字靭帯損傷",
    "type": "負傷",
    "since": "2026-07-07",
-   "until": "2026-12-04",
+   "until": "2027-06-01",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-04",
-   "active": false
+   "lastSeen": "2026-12-18",
+   "active": true
   },
   {
    "name": "Matteo Ruggeri",

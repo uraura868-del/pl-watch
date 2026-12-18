@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:03:10Z",
+ "updatedAt": "2026-12-18T14:56:35Z",
  "fetchedOk": true,
  "players": [
   {
@@ -67,6 +67,39 @@
    "firstSeen": "2026-11-13",
    "lastSeen": "2026-11-22",
    "active": false
+  },
+  {
+   "name": "Aaron Hickey",
+   "reason": "Hamstring injury",
+   "reasonJa": "ハムストリング負傷",
+   "type": "負傷",
+   "since": "2026-11-16",
+   "until": "2027-01-03",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "active": true
+  },
+  {
+   "name": "Nathan Collins",
+   "reason": "Knee injury",
+   "reasonJa": "膝の負傷",
+   "type": "負傷",
+   "since": "2026-11-16",
+   "until": "2026-12-25",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "active": true
+  },
+  {
+   "name": "Callum Wilson",
+   "reason": "Thigh problems",
+   "reasonJa": "太ももの負傷",
+   "type": "負傷",
+   "since": "2026-11-29",
+   "until": "2026-12-26",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "active": true
   }
  ]
 }

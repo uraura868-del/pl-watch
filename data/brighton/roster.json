@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T01:25:26Z",
+ "updatedAt": "2026-12-18T08:03:10Z",
  "manager": {
   "name": "Fabian Hürzeler",
   "role": "Manager",
@@ -218,6 +218,22 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p610799.png"
   },
   {
+   "id": "401431",
+   "name": "Tate Ferdinand",
+   "jersey": "69",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p661012.png",
+   "injuries": [],
+   "dob": "2008-08-02",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": null,
+   "joined": "2025-03-10",
+   "birthPlace": null,
+   "posInfo": "Centre Central Defender",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p661012.png"
+  },
+  {
    "id": "132659",
    "name": "Pascal Gross",
    "jersey": "13",
@@ -429,7 +445,7 @@
    "id": "289645",
    "name": "Evan Ferguson",
    "jersey": "28",
-   "pos": "M",
+   "pos": "F",
    "photo": "data/photos/c71af92fadba4ca6.jpg",
    "injuries": [],
    "dob": "2004-10-19",

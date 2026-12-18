@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T01:25:26Z",
+ "updatedAt": "2026-12-18T08:03:10Z",
  "players": {
   "111114": {
    "name": "Jason Steele",
@@ -1671,6 +1671,12 @@
     }
    ],
    "fetchedAt": "2026-11-26T04:56:56Z"
+  },
+  "401431": {
+   "name": "Tate Ferdinand",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-18T08:03:10Z"
   }
  }
 }

@@ -1,0 +1,332 @@
+{
+ "updatedAt": "2026-12-18T19:41:45Z",
+ "id": "380",
+ "name": "Wolverhampton Wanderers",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+ "manager": {
+  "name": "César Peixoto",
+  "role": "Manager",
+  "nat": "Portugal",
+  "natCode": null,
+  "dob": "1980-05-12",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "42359",
+   "name": "John Ruddy",
+   "jersey": "26",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "181278",
+   "name": "José Sá",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "274284",
+   "name": "João Virgínia",
+   "jersey": "13",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "396100",
+   "name": "Josh Gracey",
+   "jersey": "70",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "143637",
+   "name": "Kieran Trippier",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "151714",
+   "name": "Ladislav Krejcí",
+   "jersey": "37",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "189777",
+   "name": "Hugo Bueno",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "250888",
+   "name": "Ghislain Konan",
+   "jersey": "33",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "301462",
+   "name": "Yerson Mosquera",
+   "jersey": "15",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p500040.png",
+   "injuries": [],
+   "dob": "2004-06-27",
+   "nat": "Spain",
+   "natCode": "ES",
+   "height": 191,
+   "joined": "2025-07-24",
+   "birthPlace": "Alicante",
+   "posInfo": "Central Defender",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p500040.png"
+  },
+  {
+   "id": "312186",
+   "name": "Jackson Tchatchoua",
+   "jersey": "38",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "319987",
+   "name": "Nasser Djiga",
+   "jersey": "34",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "320848",
+   "name": "Toti Gomes",
+   "jersey": "24",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "379587",
+   "name": "Saheed Olagunju",
+   "jersey": "59",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "97867",
+   "name": "Jordan James",
+   "jersey": "8",
+   "pos": "M",
+   "photo": "data/photos/3f25ccb238b062b2.jpg",
+   "injuries": [],
+   "dob": "1999-12-08",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 180,
+   "joined": "2019-05-15",
+   "birthPlace": "London",
+   "posInfo": "Right Full Back",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p225796.png"
+  },
+  {
+   "id": "228563",
+   "name": "Boubacar Traoré",
+   "jersey": "12",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "240369",
+   "name": "Jean-Ricner Bellegarde",
+   "jersey": "27",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "266096",
+   "name": "Marshall Munetsi",
+   "jersey": "5",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "284641",
+   "name": "Tommy Doyle",
+   "jersey": "20",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "304216",
+   "name": "André",
+   "jersey": "7",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "381539",
+   "name": "Luke Rawlings",
+   "jersey": "62",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "395625",
+   "name": "Fernando López",
+   "jersey": "28",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "410685",
+   "name": "Jerome Abbey",
+   "jersey": "50",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "167060",
+   "name": "Raúl Jiménez",
+   "jersey": "9",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "169661",
+   "name": "Bertrand Traoré",
+   "jersey": "11",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "194116",
+   "name": "Adam Armstrong",
+   "jersey": "10",
+   "pos": "F",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p609873.png",
+   "injuries": [],
+   "dob": "2007-01-19",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 185,
+   "joined": "2024-08-09",
+   "birthPlace": "Liverpool",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p609873.png"
+  },
+  {
+   "id": "298938",
+   "name": "Tawanda Chirewa",
+   "jersey": "23",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "305692",
+   "name": "Rafiki Said",
+   "jersey": "19",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "308456",
+   "name": "Rodrigo Gomes",
+   "jersey": "21",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "349723",
+   "name": "Enso González",
+   "jersey": "30",
+   "pos": "F",
+   "photo": "data/photos/98457564eba3a310.jpg",
+   "injuries": [],
+   "dob": "2002-01-03",
+   "nat": "Spain",
+   "natCode": "ES",
+   "height": 189,
+   "joined": "2026-08-26",
+   "birthPlace": "La Coruña",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p465694.png"
+  },
+  {
+   "id": "355915",
+   "name": "Tom Edozie",
+   "jersey": "74",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "358245",
+   "name": "Sean Neave",
+   "jersey": "14",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "380196",
+   "name": "Mateus Mané",
+   "jersey": "36",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
  "eventId": "401915616",
  "date": "2026-12-17T20:00:00Z",
- "final": false,
- "updatedAt": "2026-12-17T21:08:27Z",
+ "final": true,
+ "updatedAt": "2026-12-18T01:25:26Z",
  "team": {
   "formation": "4-2-3-1",
   "rows": [
@@ -191,7 +191,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p661012.png"
    },
    {
     "id": "192278",

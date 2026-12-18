@@ -1,0 +1,45 @@
+{
+ "eventId": "401932186",
+ "date": "2026-12-17T20:00:00Z",
+ "opponent": {
+  "name": "Fleetwood Town",
+  "abbr": "FLE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 4,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "James Tarkowski",
+   "assist": null,
+   "minute": "26'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Thierno Barry",
+   "assist": "James Garner",
+   "minute": "49'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Thierno Barry",
+   "assist": "Kiernan Dewsbury-Hall",
+   "minute": "55'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Tyrique George",
+   "assist": "Jack Grealish",
+   "minute": "90'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

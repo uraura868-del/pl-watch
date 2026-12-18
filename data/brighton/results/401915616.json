@@ -1,0 +1,31 @@
+{
+ "eventId": "401915616",
+ "date": "2026-12-17T20:00:00Z",
+ "opponent": {
+  "name": "Panathinaikos",
+  "abbr": "PAO"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Charalambos Kostoulas",
+   "assist": "Pascal Gross",
+   "minute": "32'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Facundo Pellistri",
+   "assist": "Andrews Tetteh",
+   "minute": "62'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

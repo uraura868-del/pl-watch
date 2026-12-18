@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T21:08:27Z",
+ "updatedAt": "2026-12-18T01:25:26Z",
  "fixtures": [
   {
    "eventId": "401879320",
@@ -602,6 +602,26 @@
    "hasLineup": false
   },
   {
+   "eventId": "401945365",
+   "date": "2027-01-12T20:00:00Z",
+   "competition": "カラバオ杯",
+   "matchday": null,
+   "isHome": false,
+   "opponent": {
+    "id": "368",
+    "name": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+   },
+   "venue": "Hill Dickinson Stadium",
+   "status": "scheduled",
+   "league": "eng.league_cup",
+   "compShort": "EFL",
+   "hasStats": false,
+   "hasResult": false,
+   "hasLineup": false
+  },
+  {
    "eventId": "401878722",
    "date": "2027-01-16T15:00:00Z",
    "competition": "プレミアリーグ",
@@ -697,6 +717,26 @@
    "status": "scheduled",
    "league": "eng.1",
    "compShort": "PL",
+   "hasStats": false,
+   "hasResult": false,
+   "hasLineup": false
+  },
+  {
+   "eventId": "401945377",
+   "date": "2027-02-02T20:00:00Z",
+   "competition": "カラバオ杯",
+   "matchday": null,
+   "isHome": true,
+   "opponent": {
+    "id": "368",
+    "name": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+   },
+   "venue": "Etihad Stadium",
+   "status": "scheduled",
+   "league": "eng.league_cup",
+   "compShort": "EFL",
    "hasStats": false,
    "hasResult": false,
    "hasLineup": false

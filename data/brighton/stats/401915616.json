@@ -1,0 +1,78 @@
+{
+ "eventId": "401915616",
+ "date": "2026-12-17T20:00:00Z",
+ "opponent": {
+  "name": "Panathinaikos",
+  "abbr": "PAO"
+ },
+ "ht": {
+  "us": {
+   "shots": 11,
+   "onTarget": 2,
+   "offTarget": 5,
+   "blocked": 4,
+   "corners": 3,
+   "fouls": 22,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  },
+  "opp": {
+   "shots": 8,
+   "onTarget": 0,
+   "offTarget": 6,
+   "blocked": 2,
+   "corners": 2,
+   "fouls": 8,
+   "offsides": 1,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 18,
+   "onTarget": 3,
+   "offTarget": 8,
+   "blocked": 7,
+   "corners": 6,
+   "fouls": 41,
+   "offsides": 3,
+   "yellow": 2,
+   "red": 0,
+   "possession": "56",
+   "passesAccurate": "384",
+   "passes": "472",
+   "passAcc": "0.8",
+   "crossesAccurate": "7",
+   "crosses": "16",
+   "tacklesWon": "9",
+   "tackles": "19",
+   "interceptions": "16",
+   "clearances": "18"
+  },
+  "opp": {
+   "shots": 18,
+   "onTarget": 3,
+   "offTarget": 10,
+   "blocked": 5,
+   "corners": 6,
+   "fouls": 19,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "44",
+   "passesAccurate": "296",
+   "passes": "370",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "15",
+   "tacklesWon": "6",
+   "tackles": "13",
+   "interceptions": "18",
+   "clearances": "25"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

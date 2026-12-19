@@ -1,0 +1,550 @@
+{
+ "eventId": "401879201",
+ "date": "2026-12-19T15:00:00Z",
+ "final": false,
+ "updatedAt": "2026-12-19T15:49:57Z",
+ "team": {
+  "formation": "3-4-2-1",
+  "rows": [
+   [
+    "153765"
+   ],
+   [
+    "263110",
+    "313230",
+    "190974"
+   ],
+   [
+    "324164",
+    "218998",
+    "222396",
+    "197163"
+   ],
+   [
+    "175063",
+    "140033"
+   ],
+   [
+    "301525"
+   ]
+  ],
+  "starters": [
+   {
+    "id": "153765",
+    "name": "Bernd Leno",
+    "jersey": "1",
+    "pos": "G",
+    "starter": true,
+    "place": "1",
+    "photo": "data/photos/df7efa3d68241acc.jpg"
+   },
+   {
+    "id": "313230",
+    "name": "David Affengruber",
+    "jersey": "22",
+    "pos": "CD",
+    "starter": true,
+    "place": "5",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p442299.png"
+   },
+   {
+    "id": "263110",
+    "name": "Calvin Bassey",
+    "jersey": "3",
+    "pos": "CD-L",
+    "starter": true,
+    "place": "4",
+    "photo": "data/photos/75acf8a36a82c4ed.jpg"
+   },
+   {
+    "id": "190974",
+    "name": "Kenny Tete",
+    "jersey": "2",
+    "pos": "CD-R",
+    "starter": true,
+    "place": "6",
+    "photo": "data/photos/0e781774f0d68679.jpg"
+   },
+   {
+    "id": "324164",
+    "name": "Shea Charles",
+    "jersey": "19",
+    "pos": "CM-L",
+    "starter": true,
+    "place": "8",
+    "photo": "data/photos/ebba4f7d40b032b0.jpg"
+   },
+   {
+    "id": "218998",
+    "name": "Sander Berge",
+    "jersey": "16",
+    "pos": "CM-R",
+    "starter": true,
+    "place": "7",
+    "photo": "data/photos/9b9397d1ae68457f.jpg"
+   },
+   {
+    "id": "222396",
+    "name": "Antonee Robinson",
+    "jersey": "33",
+    "pos": "LM",
+    "starter": true,
+    "place": "3",
+    "photo": "data/photos/7fce09c40ecf11f6.jpg"
+   },
+   {
+    "id": "197163",
+    "name": "Timothy Castagne",
+    "jersey": "21",
+    "pos": "RM",
+    "starter": true,
+    "place": "2",
+    "photo": "data/photos/de08c477a005fdbf.jpg"
+   },
+   {
+    "id": "301525",
+    "name": "Rodrigo Muniz",
+    "jersey": "9",
+    "pos": "F",
+    "starter": true,
+    "place": "9",
+    "photo": "data/photos/bfdec2e61817d182.jpg"
+   },
+   {
+    "id": "175063",
+    "name": "Alex Iwobi",
+    "jersey": "17",
+    "pos": "CF-L",
+    "starter": true,
+    "place": "11",
+    "photo": "data/photos/b717c9eb88e63e46.jpg"
+   },
+   {
+    "id": "140033",
+    "name": "Tom Cairney",
+    "jersey": "10",
+    "pos": "CF-R",
+    "starter": true,
+    "place": "10",
+    "photo": "data/photos/99ce9aef25390412.jpg"
+   }
+  ],
+  "bench": [
+   {
+    "id": "196081",
+    "name": "Joachim Andersen",
+    "jersey": "5",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "data/photos/61a29f73087917c1.jpg"
+   },
+   {
+    "id": "127035",
+    "name": "Dan Casey",
+    "jersey": "47",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p628799.png"
+   },
+   {
+    "id": "392697",
+    "name": "Macauley Zepa",
+    "jersey": "35",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p616069.png"
+   },
+   {
+    "id": "379392",
+    "name": "Dino Kaiser",
+    "jersey": "37",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p605845.png"
+   },
+   {
+    "id": "193246",
+    "name": "Harrison Reed",
+    "jersey": "6",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p153366.png"
+   },
+   {
+    "id": "87297",
+    "name": "Gonzalo García",
+    "jersey": "7",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p551466.png"
+   },
+   {
+    "id": "330764",
+    "name": "Kevin",
+    "jersey": "11",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p560552.png"
+   },
+   {
+    "id": "364812",
+    "name": "Manuel Ángel",
+    "jersey": "20",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p500033.png"
+   },
+   {
+    "id": "12172",
+    "name": "César Palacios",
+    "jersey": "8",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p571779.png"
+   }
+  ]
+ },
+ "opponent": {
+  "id": "357",
+  "name": "Leeds United",
+  "formation": "4-2-3-1",
+  "rows": [
+   [
+    "307118"
+   ],
+   [
+    "250166",
+    "318390",
+    "212237",
+    "231863"
+   ],
+   [
+    "253173",
+    "241317"
+   ],
+   [
+    "194801",
+    "251658",
+    "243408"
+   ],
+   [
+    "197717"
+   ]
+  ],
+  "starters": [
+   {
+    "id": "307118",
+    "name": "James Trafford",
+    "jersey": "1",
+    "pos": "G",
+    "starter": true,
+    "place": "1",
+    "photo": "data/photos/a6bbefa170d41446.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p432720.png"
+   },
+   {
+    "id": "318390",
+    "name": "Tarik Muharemovic",
+    "jersey": "5",
+    "pos": "CD-L",
+    "starter": true,
+    "place": "6",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p522047.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p522047.png"
+   },
+   {
+    "id": "212237",
+    "name": "Nico Elvedi",
+    "jersey": "30",
+    "pos": "CD-R",
+    "starter": true,
+    "place": "5",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p173774.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p173774.png"
+   },
+   {
+    "id": "250166",
+    "name": "Gabriel Gudmundsson",
+    "jersey": "3",
+    "pos": "LB",
+    "starter": true,
+    "place": "3",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p243526.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p243526.png"
+   },
+   {
+    "id": "231863",
+    "name": "James Justin",
+    "jersey": "24",
+    "pos": "RB",
+    "starter": true,
+    "place": "2",
+    "photo": "data/photos/0d88bb5fd1fb750d.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p220627.png"
+   },
+   {
+    "id": "251658",
+    "name": "Sean Longstaff",
+    "jersey": "8",
+    "pos": "AM",
+    "starter": true,
+    "place": "10",
+    "photo": "data/photos/881121fa0502fa4d.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p180135.png"
+   },
+   {
+    "id": "253173",
+    "name": "Ao Tanaka",
+    "jersey": "22",
+    "pos": "LM",
+    "starter": true,
+    "place": "4",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p248056.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p248056.png"
+   },
+   {
+    "id": "241317",
+    "name": "Ethan Ampadu",
+    "jersey": "4",
+    "pos": "RM",
+    "starter": true,
+    "place": "8",
+    "photo": "data/photos/c56fd6cecd10ce41.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p199598.png"
+   },
+   {
+    "id": "197717",
+    "name": "Dominic Calvert-Lewin",
+    "jersey": "9",
+    "pos": "F",
+    "starter": true,
+    "place": "9",
+    "photo": "data/photos/4e9f82bb9b230006.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p177815.png"
+   },
+   {
+    "id": "194801",
+    "name": "Harry Wilson",
+    "jersey": "10",
+    "pos": "AM-L",
+    "starter": true,
+    "place": "11",
+    "photo": "data/photos/e6f750848411adf6.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p153682.png"
+   },
+   {
+    "id": "243408",
+    "name": "Jayden Bogle",
+    "jersey": "2",
+    "pos": "AM-R",
+    "starter": true,
+    "place": "7",
+    "photo": "data/photos/0794f5c78642dd2d.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p226182.png"
+   }
+  ],
+  "bench": [
+   {
+    "id": "346662",
+    "name": "Jean-Mattéo Bahoya",
+    "jersey": "23",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p587982.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p587982.png"
+   },
+   {
+    "id": "304802",
+    "name": "Anton Stach",
+    "jersey": "18",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p466525.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p466525.png"
+   },
+   {
+    "id": "184550",
+    "name": "Michael Zetterer",
+    "jersey": "16",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p155465.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p155465.png"
+   },
+   {
+    "id": "274649",
+    "name": "Jaka Bijol",
+    "jersey": "15",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p434752.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p434752.png"
+   },
+   {
+    "id": "258956",
+    "name": "Lukas Nmecha",
+    "jersey": "14",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "data/photos/0fa848809379247b.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p174594.png"
+   },
+   {
+    "id": "203072",
+    "name": "Daniel James",
+    "jersey": "7",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "data/photos/bb36161c283a066c.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p200617.png"
+   },
+   {
+    "id": "232325",
+    "name": "Joe Rodon",
+    "jersey": "6",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "data/photos/d87a48dd781dfa7f.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p214225.png"
+   },
+   {
+    "id": "30116",
+    "name": "Ilia Gruev",
+    "jersey": "44",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p486520.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p486520.png"
+   },
+   {
+    "id": "265923",
+    "name": "Melvin Bard",
+    "jersey": "26",
+    "pos": "SUB",
+    "starter": false,
+    "place": "0",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p437497.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p437497.png"
+   }
+  ]
+ },
+ "absentees": [
+  {
+   "id": "252031",
+   "name": "Jorge Cuenca",
+   "jersey": "4",
+   "pos": "D",
+   "photo": "data/photos/91d2531b2f67bdf8.jpg",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "307111",
+   "name": "Oscar Bobb",
+   "jersey": "14",
+   "pos": "M",
+   "photo": "data/photos/ee35858b58d250b2.jpg",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "336460",
+   "name": "Hugo Larsson",
+   "jersey": "15",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p551050.png",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "369363",
+   "name": "Jonah Kusi-Asare",
+   "jersey": "18",
+   "pos": "F",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p631786.png",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "149517",
+   "name": "Benjamin Lecomte",
+   "jersey": "23",
+   "pos": "G",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p86873.png",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "409541",
+   "name": "Josh King",
+   "jersey": "24",
+   "pos": "M",
+   "photo": "data/photos/f0b9a46aac89dc94.jpg",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "241328",
+   "name": "Ryan Sessegnon",
+   "jersey": "30",
+   "pos": "M",
+   "photo": "data/photos/7d0277ef7c8e9407.jpg",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "266697",
+   "name": "Emile Smith Rowe",
+   "jersey": "32",
+   "pos": "M",
+   "photo": "data/photos/a804ca36e947031f.jpg",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "365351",
+   "name": "Chibuzo Nwoko",
+   "jersey": "34",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p552006.png",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  },
+  {
+   "id": "362553",
+   "name": "Alex Borto",
+   "jersey": "36",
+   "pos": "G",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p468682.png",
+   "type": "理由不明",
+   "reason": "",
+   "source": "none"
+  }
+ ]
+}

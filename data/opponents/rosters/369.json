@@ -1,0 +1,292 @@
+{
+ "updatedAt": "2026-12-19T15:49:57Z",
+ "id": "369",
+ "name": "Middlesbrough",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+ "manager": {
+  "name": "Kim Hellberg",
+  "role": "Manager",
+  "nat": "Sweden",
+  "natCode": null,
+  "dob": "1988-02-01",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "223544",
+   "name": "Jon McLaughlin",
+   "jersey": "33",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "243685",
+   "name": "Solomon Brynn",
+   "jersey": "31",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "325556",
+   "name": "Radek Vítek",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "136380",
+   "name": "Luke Ayling",
+   "jersey": "12",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "223454",
+   "name": "Sam Byram",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "223919",
+   "name": "Sam Edmundson",
+   "jersey": "25",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "232311",
+   "name": "Callum Brittain",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "272281",
+   "name": "Neto Borges",
+   "jersey": "30",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "273628",
+   "name": "Ashley Phillips",
+   "jersey": "4",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167825.png",
+   "injuries": [],
+   "dob": "1995-06-11",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 188,
+   "joined": "2025-07-01",
+   "posInfo": "Goalkeeper",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167825.png"
+  },
+  {
+   "id": "284035",
+   "name": "Alex Bangura",
+   "jersey": "24",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "312130",
+   "name": "Adilson Malanda",
+   "jersey": "29",
+   "pos": "D",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/312130.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/312130.png"
+  },
+  {
+   "id": "359542",
+   "name": "Max Arfsten",
+   "jersey": "17",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "235096",
+   "name": "Riley McGree",
+   "jersey": "8",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "291455",
+   "name": "Connor Barron",
+   "jersey": "18",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "293826",
+   "name": "Aidan Morris",
+   "jersey": "10",
+   "pos": "M",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/293826.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/293826.png"
+  },
+  {
+   "id": "295771",
+   "name": "Sebastian Berhalter",
+   "jersey": "6",
+   "pos": "M",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/295771.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/295771.png"
+  },
+  {
+   "id": "306541",
+   "name": "Myles Peart-Harris",
+   "jersey": "14",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "327170",
+   "name": "Amario Cozier-Duberry",
+   "jersey": "11",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "345748",
+   "name": "Rokas Pukstas",
+   "jersey": "21",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "347314",
+   "name": "Leo Castledine",
+   "jersey": "19",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "373375",
+   "name": "Law Mccabe",
+   "jersey": "28",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "415129",
+   "name": "Cruz Ibeh",
+   "jersey": "44",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "5335535",
+   "name": "Isaac Greenup",
+   "jersey": "48",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "289637",
+   "name": "David Strelec",
+   "jersey": "13",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "306812",
+   "name": "Kyle Joseph",
+   "jersey": "22",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "310597",
+   "name": "Micah Hamilton",
+   "jersey": "17",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "314791",
+   "name": "Tommy Conway",
+   "jersey": "9",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "328013",
+   "name": "Jeremy Sarmiento",
+   "jersey": "16",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "348324",
+   "name": "Josh Dede",
+   "jersey": "49",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "349181",
+   "name": "Will Lankshear",
+   "jersey": "7",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "updatedAt": "2026-12-19T22:57:14Z",
+ "id": "324",
+ "name": "Exeter City",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
+ "manager": {
+  "name": "Gary Caldwell",
+  "role": "Manager",
+  "nat": "United Kingdom",
+  "natCode": null,
+  "dob": "1982-04-12",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "290573",
+   "name": "Jack Bycroft",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "403301",
+   "name": "Frankie Phillips",
+   "jersey": "22",
+   "pos": "G",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167825.png",
+   "injuries": [],
+   "dob": "1995-06-11",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 188,
+   "joined": "2025-07-01",
+   "posInfo": "Goalkeeper",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167825.png"
+  },
+  {
+   "id": "139744",
+   "name": "Jack Taylor",
+   "jersey": "6",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p231899.png",
+   "injuries": [],
+   "dob": "1998-06-23",
+   "nat": "Ireland",
+   "natCode": "IE",
+   "height": 185,
+   "joined": "2026-10-05",
+   "birthPlace": "London",
+   "posInfo": "Centre Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p231899.png"
+  },
+  {
+   "id": "227016",
+   "name": "Jack Fitzwater",
+   "jersey": "5",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "277179",
+   "name": "Ed Turns",
+   "jersey": "4",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "309797",
+   "name": "Luca Woodhouse",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "327990",
+   "name": "Vincent Harper",
+   "jersey": "24",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "345845",
+   "name": "Ethan Sutherland",
+   "jersey": "23",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "349734",
+   "name": "Lakyle Samuel",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "351377",
+   "name": "Edward James",
+   "jersey": "40",
+   "pos": "D",
+   "photo": "data/photos/3f25ccb238b062b2.jpg",
+   "injuries": [],
+   "dob": "1999-12-08",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 180,
+   "joined": "2019-05-15",
+   "birthPlace": "London",
+   "posInfo": "Right Full Back",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p225796.png"
+  },
+  {
+   "id": "372594",
+   "name": "Liam Oakes",
+   "jersey": "18",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "388661",
+   "name": "Daniel Watts",
+   "jersey": "21",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "390969",
+   "name": "Louie Cayless",
+   "jersey": "46",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3124609",
+   "name": "Liam Cartwright",
+   "jersey": "47",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3144561",
+   "name": "Ben Lang",
+   "jersey": "42",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "5882",
+   "name": "Taylor Perry",
+   "jersey": "8",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "164512",
+   "name": "Gwion Edwards",
+   "jersey": "7",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "235814",
+   "name": "Reece Cole",
+   "jersey": "12",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "261107",
+   "name": "Jake Doyle-Hayes",
+   "jersey": "31",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "263130",
+   "name": "Harry Kite",
+   "jersey": "14",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "338643",
+   "name": "Pedro Borges",
+   "jersey": "41",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "380062",
+   "name": "Charlie Cummins",
+   "jersey": "16",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "392674",
+   "name": "George Birch",
+   "jersey": "20",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3135318",
+   "name": "Tobias Alsop",
+   "jersey": "43",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3140140",
+   "name": "George Williams",
+   "jersey": "44",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p577729.png",
+   "injuries": [],
+   "dob": "2007-01-10",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 185,
+   "joined": "2024-02-25",
+   "posInfo": "Attacking Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p577729.png"
+  },
+  {
+   "id": "183335",
+   "name": "Danny Rose",
+   "jersey": "32",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "233840",
+   "name": "Josh Gordon",
+   "jersey": "10",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "243550",
+   "name": "Anthony Scully",
+   "jersey": "25",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "307106",
+   "name": "Sonny Cox",
+   "jersey": "19",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "330005",
+   "name": "Andrew Oluwabori",
+   "jersey": "11",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "384065",
+   "name": "Ajay Matthews",
+   "jersey": "15",
+   "pos": "F",
+   "photo": "data/photos/39304f7010d324fa.jpg",
+   "injuries": [],
+   "dob": "1994-02-10",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 184,
+   "joined": "2021-07-13",
+   "posInfo": "Goalkeeper",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p169593.png"
+  }
+ ]
+}

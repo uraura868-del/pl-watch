@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T19:45:21Z",
+ "updatedAt": "2026-12-19T22:57:14Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -573,6 +573,13 @@
    "slug": "club",
    "name": "Bristol City F.C.",
    "fetchedAt": "2026-12-19T19:45:21Z",
+   "players": {}
+  },
+  "exeter city": {
+   "id": 6699,
+   "slug": "club",
+   "name": "Exeter City F.C.",
+   "fetchedAt": "2026-12-19T22:57:14Z",
    "players": {}
   }
  }

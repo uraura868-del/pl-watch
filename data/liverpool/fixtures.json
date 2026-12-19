@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:49:57Z",
+ "updatedAt": "2026-12-19T19:45:21Z",
  "fixtures": [
   {
    "eventId": "401879319",
@@ -494,12 +494,12 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
    },
    "venue": "Anfield",
-   "status": "scheduled",
+   "status": "played",
    "league": "eng.1",
    "compShort": "PL",
-   "hasStats": false,
-   "hasResult": false,
-   "hasLineup": false
+   "hasStats": true,
+   "hasResult": true,
+   "hasLineup": true
   },
   {
    "eventId": "401878733",

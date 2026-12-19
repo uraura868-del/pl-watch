@@ -1,0 +1,78 @@
+{
+ "eventId": "401879201",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "ht": {
+  "us": {
+   "shots": 5,
+   "onTarget": 1,
+   "offTarget": 2,
+   "blocked": 2,
+   "corners": 1,
+   "fouls": 4,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 3,
+   "onTarget": 0,
+   "offTarget": 1,
+   "blocked": 2,
+   "corners": 1,
+   "fouls": 17,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 1
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 11,
+   "onTarget": 3,
+   "offTarget": 4,
+   "blocked": 4,
+   "corners": 5,
+   "fouls": 16,
+   "offsides": 3,
+   "yellow": 3,
+   "red": 0,
+   "possession": "54.2",
+   "passesAccurate": "440",
+   "passes": "509",
+   "passAcc": "0.9",
+   "crossesAccurate": "2",
+   "crosses": "25",
+   "tacklesWon": "6",
+   "tackles": "11",
+   "interceptions": "5",
+   "clearances": "18"
+  },
+  "opp": {
+   "shots": 5,
+   "onTarget": 2,
+   "offTarget": 1,
+   "blocked": 2,
+   "corners": 1,
+   "fouls": 19,
+   "offsides": 5,
+   "yellow": 2,
+   "red": 1,
+   "possession": "45.8",
+   "passesAccurate": "364",
+   "passes": "439",
+   "passAcc": "0.8",
+   "crossesAccurate": "1",
+   "crosses": "12",
+   "tacklesWon": "6",
+   "tackles": "8",
+   "interceptions": "10",
+   "clearances": "29"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

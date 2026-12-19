@@ -1,0 +1,31 @@
+{
+ "eventId": "401878740",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "AFC Bournemouth",
+  "abbr": "BOU"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "António Silva",
+   "assist": "James Hill",
+   "minute": "45'+1'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Tatsuhiro Sakamoto",
+   "assist": "Gustavo Hamer",
+   "minute": "89'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

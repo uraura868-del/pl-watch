@@ -1,0 +1,38 @@
+{
+ "eventId": "401879200",
+ "date": "2026-12-19T17:30:00Z",
+ "opponent": {
+  "name": "Tottenham Hotspur",
+  "abbr": "TOT"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Cody Gakpo",
+   "assist": "Florian Wirtz",
+   "minute": "37'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "James Maddison",
+   "assist": "Mohammed Kudus",
+   "minute": "55'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Cody Gakpo",
+   "assist": "Bradley Barcola",
+   "minute": "83'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

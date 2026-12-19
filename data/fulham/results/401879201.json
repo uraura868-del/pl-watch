@@ -1,0 +1,44 @@
+{
+ "eventId": "401879201",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "Leeds United",
+  "abbr": "LEE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": null,
+   "minute": "78'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Daniel James",
+   "assist": "Harry Wilson",
+   "minute": "86'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": "Daniel James",
+   "minute": "90'+2'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "us",
+   "name": "Antonee Robinson",
+   "minute": "45'+3'"
+  }
+ ],
+ "source": "ESPN"
+}

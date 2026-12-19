@@ -1,0 +1,38 @@
+{
+ "eventId": "401879199",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "Manchester City",
+  "abbr": "MNC"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Erling Haaland",
+   "assist": "Josko Gvardiol",
+   "minute": "42'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Erling Haaland",
+   "assist": "Enzo Fernández",
+   "minute": "76'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Ilyas Ansah",
+   "assist": null,
+   "minute": "86'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

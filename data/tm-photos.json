@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:49:57Z",
+ "updatedAt": "2026-12-19T19:45:21Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -566,6 +566,13 @@
    "slug": "club",
    "name": "Bradford City A.F.C.",
    "fetchedAt": "2026-12-16T12:17:44Z",
+   "players": {}
+  },
+  "bristol city": {
+   "id": 698,
+   "slug": "club",
+   "name": "Bristol City F.C.",
+   "fetchedAt": "2026-12-19T19:45:21Z",
    "players": {}
   }
  }

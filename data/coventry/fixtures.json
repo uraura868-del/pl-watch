@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:49:57Z",
+ "updatedAt": "2026-12-19T19:45:21Z",
  "fixtures": [
   {
    "eventId": "401879301",
@@ -357,8 +357,8 @@
    "status": "played",
    "league": "eng.1",
    "compShort": "PL",
-   "hasStats": false,
-   "hasResult": false,
+   "hasStats": true,
+   "hasResult": true,
    "hasLineup": true
   },
   {

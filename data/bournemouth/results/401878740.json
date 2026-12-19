@@ -1,0 +1,31 @@
+{
+ "eventId": "401878740",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "Coventry City",
+  "abbr": "COV"
+ },
+ "isHome": true,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "António Silva",
+   "assist": "James Hill",
+   "minute": "45'+1'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Tatsuhiro Sakamoto",
+   "assist": "Gustavo Hamer",
+   "minute": "89'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

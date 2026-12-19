@@ -1,0 +1,38 @@
+{
+ "eventId": "401879199",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "Hull City",
+  "abbr": "HUL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Erling Haaland",
+   "assist": "Josko Gvardiol",
+   "minute": "42'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Erling Haaland",
+   "assist": "Enzo Fernández",
+   "minute": "76'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Ilyas Ansah",
+   "assist": null,
+   "minute": "86'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

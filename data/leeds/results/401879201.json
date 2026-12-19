@@ -1,0 +1,44 @@
+{
+ "eventId": "401879201",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 3,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": null,
+   "minute": "78'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Daniel James",
+   "assist": "Harry Wilson",
+   "minute": "86'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": "Daniel James",
+   "minute": "90'+2'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "Antonee Robinson",
+   "minute": "45'+3'"
+  }
+ ],
+ "source": "ESPN"
+}

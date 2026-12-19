@@ -1,0 +1,78 @@
+{
+ "eventId": "401879199",
+ "date": "2026-12-19T15:00:00Z",
+ "opponent": {
+  "name": "Manchester City",
+  "abbr": "MNC"
+ },
+ "ht": {
+  "us": {
+   "shots": 2,
+   "onTarget": 1,
+   "offTarget": 1,
+   "blocked": 0,
+   "corners": 3,
+   "fouls": 8,
+   "offsides": 1,
+   "yellow": 2,
+   "red": 0
+  },
+  "opp": {
+   "shots": 9,
+   "onTarget": 2,
+   "offTarget": 4,
+   "blocked": 3,
+   "corners": 1,
+   "fouls": 6,
+   "offsides": 0,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 5,
+   "onTarget": 3,
+   "offTarget": 1,
+   "blocked": 1,
+   "corners": 4,
+   "fouls": 16,
+   "offsides": 1,
+   "yellow": 4,
+   "red": 0,
+   "possession": "21.7",
+   "passesAccurate": "129",
+   "passes": "204",
+   "passAcc": "0.6",
+   "crossesAccurate": "2",
+   "crosses": "12",
+   "tacklesWon": "13",
+   "tackles": "19",
+   "interceptions": "10",
+   "clearances": "13"
+  },
+  "opp": {
+   "shots": 22,
+   "onTarget": 2,
+   "offTarget": 8,
+   "blocked": 12,
+   "corners": 5,
+   "fouls": 22,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0,
+   "possession": "78.3",
+   "passesAccurate": "725",
+   "passes": "791",
+   "passAcc": "0.9",
+   "crossesAccurate": "3",
+   "crosses": "12",
+   "tacklesWon": "8",
+   "tackles": "11",
+   "interceptions": "10",
+   "clearances": "18"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

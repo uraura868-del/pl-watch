@@ -45,7 +45,7 @@
     "pos": "CD",
     "starter": true,
     "place": "5",
-    "photo": "data/photos/ac9c23bcca8be5db.jpg"
+    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/272585.png"
    },
    {
     "id": "388605",
@@ -155,7 +155,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p121709.png"
+    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/195738.png"
    },
    {
     "id": "332648",
@@ -501,7 +501,7 @@
    "name": "Jørgen Strand Larsen",
    "jersey": "22",
    "pos": "F",
-   "photo": "data/photos/9cde04325ffb89dd.jpg",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/252747.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -511,7 +511,7 @@
    "name": "Quinten Timber",
    "jersey": "23",
    "pos": "M",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p450063.png",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/282230.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"

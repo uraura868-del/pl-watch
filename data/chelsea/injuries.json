@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T22:57:14Z",
+ "updatedAt": "2026-12-20T01:49:32Z",
  "fetchedOk": true,
  "players": [
   {
@@ -41,10 +41,10 @@
    "reasonJa": "膝の負傷",
    "type": "負傷",
    "since": "2026-10-16",
-   "until": "2026-12-18",
+   "until": "2027-01-01",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-18",
-   "active": false
+   "lastSeen": "2026-12-20",
+   "active": true
   },
   {
    "name": "Emiliano Martínez",
@@ -118,10 +118,10 @@
    "reasonJa": "足首の負傷",
    "type": "負傷",
    "since": "2026-11-20",
-   "until": "2026-12-18",
+   "until": "2026-12-21",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-18",
-   "active": false
+   "lastSeen": "2026-12-20",
+   "active": true
   }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "eventId": "401878738",
+ "date": "2026-12-20T14:00:00Z",
+ "opponent": {
+  "name": "Crystal Palace",
+  "abbr": "CRY"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Darío Osorio",
+   "assist": "Yéremy Pino",
+   "minute": "18'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Darío Osorio",
+   "assist": "Jefferson Lerma",
+   "minute": "45'+3'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Nordi Mukiele",
+   "assist": "Trai Hume",
+   "minute": "54'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Kevin Danso",
+   "assist": "Trai Hume",
+   "minute": "90'+5'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

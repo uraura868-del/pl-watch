@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:22:55Z",
+ "updatedAt": "2026-12-20T19:15:22Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -580,13 +580,6 @@
    "slug": "club",
    "name": "Exeter City F.C.",
    "fetchedAt": "2026-12-19T22:57:14Z",
-   "players": {}
-  },
-  "barrow": {
-   "id": null,
-   "slug": null,
-   "name": null,
-   "fetchedAt": "2026-12-20T14:22:55Z",
    "players": {}
   },
   "mansfield town": {

@@ -1,0 +1,45 @@
+{
+ "eventId": "401878739",
+ "date": "2026-12-20T14:00:00Z",
+ "opponent": {
+  "name": "Ipswich Town",
+  "abbr": "IPS"
+ },
+ "isHome": true,
+ "score": {
+  "us": 4,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Diego Gómez",
+   "assist": null,
+   "minute": "36'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Diego Gómez",
+   "assist": "Chema Andrés",
+   "minute": "59'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Pascal Gross",
+   "assist": "Maxim De Cuyper",
+   "minute": "68'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Yankuba Minteh",
+   "assist": "Maxim De Cuyper",
+   "minute": "82'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

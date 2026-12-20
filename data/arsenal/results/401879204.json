@@ -1,0 +1,52 @@
+{
+ "eventId": "401879204",
+ "date": "2026-12-20T16:30:00Z",
+ "opponent": {
+  "name": "Manchester United",
+  "abbr": "MAN"
+ },
+ "isHome": true,
+ "score": {
+  "us": 3,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Christos Tzolis",
+   "assist": "Gabriel Magalhães",
+   "minute": "7'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Piero Hincapié",
+   "assist": "Ben White",
+   "minute": "32'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Bruno Fernandes",
+   "assist": null,
+   "minute": "45'+4'",
+   "kind": "pen"
+  },
+  {
+   "side": "us",
+   "scorer": "Kai Havertz",
+   "assist": "Ben White",
+   "minute": "49'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Bruno Fernandes",
+   "assist": "Marcus Rashford",
+   "minute": "52'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

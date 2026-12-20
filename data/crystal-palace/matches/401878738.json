@@ -1,8 +1,8 @@
 {
  "eventId": "401878738",
  "date": "2026-12-20T14:00:00Z",
- "final": false,
- "updatedAt": "2026-12-20T14:22:55Z",
+ "final": true,
+ "updatedAt": "2026-12-20T19:15:22Z",
  "team": {
   "formation": "3-4-2-1",
   "rows": [
@@ -207,27 +207,27 @@
  "opponent": {
   "id": "366",
   "name": "Sunderland",
-  "formation": "3-4-2-1",
+  "formation": "3-1-4-2",
   "rows": [
    [
     "301449"
    ],
    [
-    "191574",
-    "250543",
-    "214188"
+    "410687",
+    "214188",
+    "191574"
    ],
    [
-    "410687",
+    "250543"
+   ],
+   [
     "324991",
+    "290207",
     "230081",
     "166473"
    ],
    [
     "318090",
-    "290207"
-   ],
-   [
     "387460"
    ]
   ],
@@ -243,20 +243,10 @@
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p498016.png"
    },
    {
-    "id": "250543",
-    "name": "Kevin Danso",
-    "jersey": "4",
-    "pos": "CD",
-    "starter": true,
-    "place": "5",
-    "photo": "data/photos/8255a08e04b391d6.jpg",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p135720.png"
-   },
-   {
     "id": "191574",
     "name": "Luke O'Nien",
     "jersey": "13",
-    "pos": "CD-L",
+    "pos": "CD",
     "starter": true,
     "place": "4",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167512.png",
@@ -266,17 +256,27 @@
     "id": "214188",
     "name": "Nordi Mukiele",
     "jersey": "20",
-    "pos": "CD-R",
+    "pos": "CD-L",
     "starter": true,
     "place": "6",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p200834.png",
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p200834.png"
    },
    {
+    "id": "250543",
+    "name": "Kevin Danso",
+    "jersey": "4",
+    "pos": "CD-R",
+    "starter": true,
+    "place": "5",
+    "photo": "data/photos/8255a08e04b391d6.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p135720.png"
+   },
+   {
     "id": "410687",
     "name": "Jules Ahoka",
     "jersey": "29",
-    "pos": "CM-L",
+    "pos": "SW",
     "starter": true,
     "place": "8",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p696104.png",
@@ -286,11 +286,21 @@
     "id": "324991",
     "name": "Habib Diarra",
     "jersey": "19",
+    "pos": "CM-L",
+    "starter": true,
+    "place": "11",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p547027.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p547027.png"
+   },
+   {
+    "id": "290207",
+    "name": "Trai Hume",
+    "jersey": "32",
     "pos": "CM-R",
     "starter": true,
     "place": "7",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p547027.png",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p547027.png"
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p487676.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p487676.png"
    },
    {
     "id": "230081",
@@ -313,34 +323,24 @@
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p93605.png"
    },
    {
-    "id": "387460",
-    "name": "Tymur Tutierov",
-    "jersey": "57",
-    "pos": "F",
-    "starter": true,
-    "place": "9",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p604211.png",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p604211.png"
-   },
-   {
     "id": "318090",
     "name": "Nilson Angulo",
     "jersey": "10",
     "pos": "CF-L",
     "starter": true,
-    "place": "11",
+    "place": "10",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p536661.png",
     "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p536661.png"
    },
    {
-    "id": "290207",
-    "name": "Trai Hume",
-    "jersey": "32",
+    "id": "387460",
+    "name": "Tymur Tutierov",
+    "jersey": "57",
     "pos": "CF-R",
     "starter": true,
-    "place": "10",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p487676.png",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p487676.png"
+    "place": "9",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p604211.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p604211.png"
    }
   ],
   "bench": [
@@ -348,7 +348,7 @@
     "id": "243578",
     "name": "Jenson Arron Jones",
     "jersey": "48",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p232356.png",
@@ -358,7 +358,7 @@
     "id": "307800",
     "name": "Melker Ellborg",
     "jersey": "31",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p515046.png",
@@ -368,7 +368,7 @@
     "id": "236211",
     "name": "Jack Whittaker",
     "jersey": "40",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p570929.png",
@@ -378,7 +378,7 @@
     "id": "3111010",
     "name": "Tom Proctor",
     "jersey": "77",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p629583.png",
@@ -388,7 +388,7 @@
     "id": "340240",
     "name": "Noah Sadiki",
     "jersey": "27",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p577669.png",
@@ -398,7 +398,7 @@
     "id": "388070",
     "name": "Dayann Methalie",
     "jersey": "6",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p638411.png",
@@ -408,7 +408,7 @@
     "id": "340645",
     "name": "Malick Fofana",
     "jersey": "39",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p549940.png",
@@ -418,7 +418,7 @@
     "id": "417825",
     "name": "Jocelin Ta Bi",
     "jersey": "37",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p699989.png",
@@ -428,7 +428,7 @@
     "id": "48106",
     "name": "Juan Angulo",
     "jersey": "50",
-    "pos": "SUB",
+    "pos": null,
     "starter": false,
     "place": "0",
     "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p661313.png",

@@ -1,0 +1,38 @@
+{
+ "eventId": "401879198",
+ "date": "2026-12-20T14:00:00Z",
+ "opponent": {
+  "name": "Nottingham Forest",
+  "abbr": "NFO"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Dan Ndoye",
+   "assist": "Nikola Milenkovic",
+   "minute": "42'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Liam Delap",
+   "assist": "Ibrahim Sangaré",
+   "minute": "60'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Harrison Armstrong",
+   "assist": "James Garner",
+   "minute": "75'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

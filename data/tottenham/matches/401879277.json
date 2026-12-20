@@ -54,7 +54,7 @@
     "pos": "CD-R",
     "starter": true,
     "place": "5",
-    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/282583.png"
+    "photo": "data/photos/756bb8521e29b6f9.jpg"
    },
    {
     "id": "104943",
@@ -164,7 +164,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/266599.png"
+    "photo": "data/photos/27606f29b56654e7.jpg"
    },
    {
     "id": "233945",
@@ -173,7 +173,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/233945.png"
+    "photo": "data/photos/ae40501b45cc446c.jpg"
    },
    {
     "id": "6327",
@@ -451,7 +451,7 @@
    "name": "Xavi Simons",
    "jersey": "7",
    "pos": "M",
-   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/332962.png",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p493362.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"

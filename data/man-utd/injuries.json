@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T01:49:32Z",
+ "updatedAt": "2026-12-20T07:56:26Z",
  "fetchedOk": true,
  "players": [
   {
@@ -8,10 +8,10 @@
    "reasonJa": "十字靭帯損傷",
    "type": "負傷",
    "since": "2026-06-28",
-   "until": "2027-04-03",
+   "until": "2026-12-20",
    "firstSeen": "2026-10-25",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   },
   {
    "name": "Benjamin Šeško",
@@ -19,10 +19,10 @@
    "reasonJa": "Shin injury",
    "type": "負傷",
    "since": "2026-09-16",
-   "until": "2027-01-02",
+   "until": "2026-12-20",
    "firstSeen": "2026-11-13",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   },
   {
    "name": "Noussair Mazraoui",
@@ -96,10 +96,10 @@
    "reasonJa": "膝の負傷",
    "type": "負傷",
    "since": "2026-12-06",
-   "until": "2026-12-28",
+   "until": "2026-12-20",
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   },
   {
    "name": "Lisandro Martínez",
@@ -107,10 +107,10 @@
    "reasonJa": "打撲",
    "type": "負傷",
    "since": "2026-12-06",
-   "until": "2026-12-28",
+   "until": "2026-12-20",
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   }
  ]
 }

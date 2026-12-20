@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T01:49:32Z",
+ "updatedAt": "2026-12-20T07:56:26Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -397,21 +397,21 @@
    "id": 2432,
    "slug": "club",
    "name": "S.C.U. Torreense",
-   "fetchedAt": "2026-12-13T02:46:40Z",
+   "fetchedAt": "2026-12-20T07:56:26Z",
    "players": {}
   },
   "az alkmaar": {
    "id": 1090,
    "slug": "club",
    "name": "AZ Alkmaar",
-   "fetchedAt": "2026-12-13T02:46:40Z",
+   "fetchedAt": "2026-12-20T07:56:26Z",
    "players": {}
   },
   "charlton athletic": {
    "id": 358,
    "slug": "club",
    "name": "Charlton Athletic F.C.",
-   "fetchedAt": "2026-12-13T02:46:40Z",
+   "fetchedAt": "2026-12-20T07:56:26Z",
    "players": {}
   },
   "fleetwood town": {
@@ -474,7 +474,7 @@
    "id": 419,
    "slug": "club",
    "name": "GNK Dinamo Zagreb",
-   "fetchedAt": "2026-12-13T02:46:40Z",
+   "fetchedAt": "2026-12-20T07:56:26Z",
    "players": {}
   },
   "borussia dortmund": {

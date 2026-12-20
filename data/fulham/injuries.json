@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T01:49:32Z",
+ "updatedAt": "2026-12-20T07:56:26Z",
  "fetchedOk": true,
  "players": [
   {
@@ -41,10 +41,10 @@
    "reasonJa": "アキレス腱の負傷",
    "type": "負傷",
    "since": "2026-11-20",
-   "until": "2027-06-30",
+   "until": "2026-12-20",
    "firstSeen": "2026-11-22",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   },
   {
    "name": "Oscar Bobb",
@@ -52,10 +52,10 @@
    "reasonJa": "鼠径部の負傷",
    "type": "負傷",
    "since": "2026-11-27",
-   "until": "2027-02-05",
+   "until": "2026-12-20",
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   },
   {
    "name": "Josh King",
@@ -63,10 +63,10 @@
    "reasonJa": "足首の負傷",
    "type": "負傷",
    "since": "2026-12-07",
-   "until": "2027-01-21",
+   "until": "2026-12-20",
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   },
   {
    "name": "Ryan Sessegnon",
@@ -74,10 +74,10 @@
    "reasonJa": "ハムストリング負傷",
    "type": "負傷",
    "since": "2026-12-07",
-   "until": "2027-02-05",
+   "until": "2026-12-20",
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-20",
-   "active": true
+   "active": false
   }
  ]
 }

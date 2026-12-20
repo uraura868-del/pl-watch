@@ -1,0 +1,341 @@
+{
+ "updatedAt": "2026-12-20T14:22:55Z",
+ "id": "304",
+ "name": "Mansfield Town",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
+ "manager": {
+  "name": "Nigel Clough",
+  "role": "Manager",
+  "nat": "United Kingdom",
+  "natCode": null,
+  "dob": "1966-03-19",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "223596",
+   "name": "Liam Roberts",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "223980",
+   "name": "Harry Lewis",
+   "jersey": "21",
+   "pos": "G",
+   "photo": "data/photos/d7a7896a1af6d03f.jpg",
+   "injuries": [],
+   "dob": "2004-11-21",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 170,
+   "joined": "2022-07-16",
+   "birthPlace": "Bury",
+   "posInfo": "Right Full Back",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p477064.png"
+  },
+  {
+   "id": "385241",
+   "name": "Anthony Núñez",
+   "jersey": null,
+   "pos": "G",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p501390.png",
+   "injuries": [],
+   "dob": "2000-03-01",
+   "nat": "Chile",
+   "natCode": "CL",
+   "height": 173,
+   "joined": "2026-10-19",
+   "birthPlace": "Recoleta",
+   "posInfo": "Centre Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p501390.png"
+  },
+  {
+   "id": "124266",
+   "name": "Jordan Bowery",
+   "jersey": "9",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "157988",
+   "name": "Elliott Hewitt",
+   "jersey": "4",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "158919",
+   "name": "Stephen McLaughlin",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "164778",
+   "name": "Deji Oshilaja",
+   "jersey": "23",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "190939",
+   "name": "Baily Cargill",
+   "jersey": "6",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "214017",
+   "name": "Ryan Sweeney",
+   "jersey": "5",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "221050",
+   "name": "Kyle Knoyle",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "256911",
+   "name": "Luke Bolton",
+   "jersey": "8",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "290875",
+   "name": "Frazer Blake-Tracy",
+   "jersey": "20",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "325364",
+   "name": "Owen Dodgson",
+   "jersey": "39",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "356294",
+   "name": "Taylor Anderson",
+   "jersey": "34",
+   "pos": "D",
+   "photo": "data/photos/bbd9f00b02411348.jpg",
+   "injuries": [],
+   "dob": "2002-11-06",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 179,
+   "joined": "2026-07-02",
+   "birthPlace": "Whitley Bay",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p215379.png"
+  },
+  {
+   "id": "5332442",
+   "name": "Bobby Hassall",
+   "jersey": "36",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "5332443",
+   "name": "Harley Mott",
+   "jersey": "37",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "5338307",
+   "name": "Alan Michael Anthony Sheehan",
+   "jersey": null,
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "199732",
+   "name": "Regan Hendry",
+   "jersey": "24",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "200960",
+   "name": "Louis Reed",
+   "jersey": "25",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p153366.png",
+   "injuries": [],
+   "dob": "1995-01-27",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 181,
+   "joined": "2020-08-30",
+   "birthPlace": "Worthing",
+   "posInfo": "Centre Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p153366.png"
+  },
+  {
+   "id": "205982",
+   "name": "George Maris",
+   "jersey": "10",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "291432",
+   "name": "Jonathan Russell",
+   "jersey": "13",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "312539",
+   "name": "Liam Thompson",
+   "jersey": "16",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p671875.png",
+   "injuries": [],
+   "dob": "2009-09-06",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "joined": "2026-09-18",
+   "posInfo": "Right Winger",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p671875.png"
+  },
+  {
+   "id": "316545",
+   "name": "Nathan Moriah-Welsh",
+   "jersey": "22",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "348265",
+   "name": "George Abbott",
+   "jersey": "40",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "376395",
+   "name": "Ollie Taylor",
+   "jersey": "28",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p231899.png",
+   "injuries": [],
+   "dob": "1998-06-23",
+   "nat": "Ireland",
+   "natCode": "IE",
+   "height": 185,
+   "joined": "2026-10-05",
+   "birthPlace": "London",
+   "posInfo": "Centre Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p231899.png"
+  },
+  {
+   "id": "5332441",
+   "name": "Joshua Walters",
+   "jersey": "35",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "41384",
+   "name": "David McGoldrick",
+   "jersey": "17",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "98512",
+   "name": "Lucas Akins",
+   "jersey": "7",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "180496",
+   "name": "Michael Smith",
+   "jersey": "14",
+   "pos": "F",
+   "photo": "data/photos/da3f2ab42e4b8896.jpg",
+   "injuries": [],
+   "dob": "1991-04-29",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 180,
+   "joined": "2014-01-28",
+   "posInfo": "Right Full Back",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p54469.png"
+  },
+  {
+   "id": "182065",
+   "name": "Rhys Oates",
+   "jersey": "18",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "219391",
+   "name": "Tyler Roberts",
+   "jersey": "19",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

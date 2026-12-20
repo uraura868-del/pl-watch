@@ -1,0 +1,287 @@
+{
+ "updatedAt": "2026-12-20T14:22:55Z",
+ "id": "642",
+ "name": "Barrow",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/642.png",
+ "manager": null,
+ "players": [
+  {
+   "id": "291650",
+   "name": "Ben Winterbottom",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "5331528",
+   "name": "Noah Kailen Cooper",
+   "jersey": "31",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "215262",
+   "name": "Kennedy Digie",
+   "jersey": "6",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "234933",
+   "name": "Paul Kalambayi",
+   "jersey": "25",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "242206",
+   "name": "Danny Amos",
+   "jersey": "22",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "308563",
+   "name": "Thierry Latty-Fairweather",
+   "jersey": "36",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "324614",
+   "name": "Marcel Oakley",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "345186",
+   "name": "George Walker",
+   "jersey": "11",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "352810",
+   "name": "Adam Alimi-Adetoro",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "367362",
+   "name": "Xavier Benjamin",
+   "jersey": "33",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "196675",
+   "name": "Jordan Williams",
+   "jersey": "4",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p577729.png",
+   "injuries": [],
+   "dob": "2007-01-10",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 185,
+   "joined": "2026-09-16",
+   "posInfo": "Attacking Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p577729.png"
+  },
+  {
+   "id": "243435",
+   "name": "Rekeem Harper",
+   "jersey": "26",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "306779",
+   "name": "Keaton Ward",
+   "jersey": "10",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "306824",
+   "name": "Scott Smith",
+   "jersey": "8",
+   "pos": "M",
+   "photo": "data/photos/da3f2ab42e4b8896.jpg",
+   "injuries": [],
+   "dob": "1991-04-29",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 180,
+   "joined": "2014-01-28",
+   "posInfo": "Right Full Back",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p54469.png"
+  },
+  {
+   "id": "332982",
+   "name": "Isaac Marriott",
+   "jersey": "27",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "354399",
+   "name": "Hamish Douglas",
+   "jersey": "28",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "356186",
+   "name": "Kevin Joshua",
+   "jersey": "24",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "378557",
+   "name": "Corey Edwards",
+   "jersey": "5",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "408758",
+   "name": "Arian Allen",
+   "jersey": "19",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "418877",
+   "name": "Raphael-Pijus Otegbayo",
+   "jersey": "20",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "144448",
+   "name": "Alex Reid",
+   "jersey": "9",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "151701",
+   "name": "Tom Barkhuizen",
+   "jersey": "29",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "230235",
+   "name": "Dan Mooney",
+   "jersey": "23",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "240720",
+   "name": "Innes Cameron",
+   "jersey": "18",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "279294",
+   "name": "Kelsey Mooney",
+   "jersey": "16",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "302024",
+   "name": "Oliver Crankshaw",
+   "jersey": "7",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "312536",
+   "name": "Seb Thompson",
+   "jersey": "14",
+   "pos": "F",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p671875.png",
+   "injuries": [],
+   "dob": "2009-09-06",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "joined": "2026-09-18",
+   "posInfo": "Right Winger",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p671875.png"
+  },
+  {
+   "id": "352886",
+   "name": "Siyabonga Ligendza",
+   "jersey": "29",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "359792",
+   "name": "Mikey Lane",
+   "jersey": "32",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

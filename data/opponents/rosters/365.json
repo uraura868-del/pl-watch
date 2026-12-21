@@ -1,0 +1,352 @@
+{
+ "updatedAt": "2026-12-21T22:30:47Z",
+ "id": "365",
+ "name": "Blackburn Rovers",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+ "manager": {
+  "name": "position not filled",
+  "role": "Manager",
+  "nat": null,
+  "natCode": null,
+  "dob": null,
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "243667",
+   "name": "Aynsley Pears",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "305052",
+   "name": "Balazs Toth",
+   "jersey": "22",
+   "pos": "G",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p614574.png",
+   "injuries": [],
+   "dob": "2005-10-23",
+   "nat": "Hungary",
+   "natCode": "HU",
+   "height": 181,
+   "joined": "2026-01-20",
+   "birthPlace": "Budapest",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p614574.png"
+  },
+  {
+   "id": "375981",
+   "name": "Felix Goddard",
+   "jersey": "37",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "227224",
+   "name": "Yuri Ribeiro",
+   "jersey": "4",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "232382",
+   "name": "Scott Wharton",
+   "jersey": "16",
+   "pos": "D",
+   "photo": "data/photos/5f9247a93205d32a.jpg",
+   "injuries": [],
+   "dob": "2004-02-06",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 182,
+   "joined": "2024-02-01",
+   "birthPlace": "Blackburn",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p496221.png"
+  },
+  {
+   "id": "241040",
+   "name": "Harry Pickering",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "243604",
+   "name": "Hayden Carter",
+   "jersey": "17",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "274535",
+   "name": "Sean McLoughlin",
+   "jersey": "15",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "276826",
+   "name": "Lewis Miller",
+   "jersey": "33",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "307162",
+   "name": "Ryan Alebiousu",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "369509",
+   "name": "Tom Atcheson",
+   "jersey": "6",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "388566",
+   "name": "Gady Beyuku",
+   "jersey": "27",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "395895",
+   "name": "Matty Litherland",
+   "jersey": "40",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3133277",
+   "name": "Harvey Pates",
+   "jersey": "39",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3137584",
+   "name": "Michael Decandia",
+   "jersey": "46",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "5336516",
+   "name": "Alfie Rice",
+   "jersey": "52",
+   "pos": "D",
+   "photo": "data/photos/f1d647592972e991.jpg",
+   "injuries": [],
+   "dob": "1999-01-14",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 188,
+   "joined": "2023-07-15",
+   "birthPlace": "London",
+   "posInfo": "Centre Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p204480.png"
+  },
+  {
+   "id": "138879",
+   "name": "Sam Morsy",
+   "jersey": "8",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "143534",
+   "name": "Adam Forshaw",
+   "jersey": "28",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "243380",
+   "name": "Todd Cantwell",
+   "jersey": "10",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "303060",
+   "name": "Ryoya Morishita",
+   "jersey": "25",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "323976",
+   "name": "Dion De Neve",
+   "jersey": "14",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "324693",
+   "name": "Jake Garrett",
+   "jersey": "30",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "355361",
+   "name": "Kristi Montgomery",
+   "jersey": "31",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "367450",
+   "name": "James Edmondson",
+   "jersey": "36",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "387548",
+   "name": "Moussa Baradji",
+   "jersey": "24",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "398712",
+   "name": "Isaac Dunn",
+   "jersey": "48",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "399475",
+   "name": "Frank Vare",
+   "jersey": "53",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3135319",
+   "name": "Harry Lister",
+   "jersey": "42",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3139111",
+   "name": "Harvey Higgins",
+   "jersey": "45",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "252916",
+   "name": "Oladapo Afolayan",
+   "jersey": "21",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "272267",
+   "name": "Mathias Jørgensen",
+   "jersey": "29",
+   "pos": "F",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/272267.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/272267.png"
+  },
+  {
+   "id": "277151",
+   "name": "Augustus Kargbo",
+   "jersey": "7",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "283613",
+   "name": "Yuki Ohashi",
+   "jersey": "23",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "310324",
+   "name": "Jayden Fevrier",
+   "jersey": "11",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "326075",
+   "name": "Andri Gudjohnsen",
+   "jersey": "9",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

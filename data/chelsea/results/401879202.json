@@ -1,0 +1,37 @@
+{
+ "eventId": "401879202",
+ "date": "2026-12-21T20:00:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Alysson",
+   "assist": "Johan Manzambi",
+   "minute": "9'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Alysson",
+   "assist": "Johan Manzambi",
+   "minute": "37'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "João Gomes",
+   "minute": "55'"
+  }
+ ],
+ "source": "ESPN"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:56:31Z",
+ "updatedAt": "2026-12-21T22:30:47Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -587,6 +587,13 @@
    "slug": "club",
    "name": "Mansfield Town F.C.",
    "fetchedAt": "2026-12-20T14:22:55Z",
+   "players": {}
+  },
+  "blackburn rovers": {
+   "id": 164,
+   "slug": "club",
+   "name": "Blackburn Rovers F.C.",
+   "fetchedAt": "2026-12-21T22:30:47Z",
    "players": {}
   }
  }

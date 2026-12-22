@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-22T11:23:35Z",
+ "updatedAt": "2026-12-22T19:12:06Z",
  "fetchedOk": true,
  "players": [
   {
    "name": "Emile Smith Rowe",
-   "reason": "Knock",
-   "reasonJa": "打撲",
+   "reason": "Hip problems",
+   "reasonJa": "股関節の負傷",
    "type": "負傷",
    "since": "2026-10-16",
-   "until": "2026-10-26",
+   "until": "2026-12-25",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-10-26",
-   "active": false
+   "lastSeen": "2026-12-22",
+   "active": true
   },
   {
    "name": "Tom Cairney",
@@ -41,10 +41,10 @@
    "reasonJa": "アキレス腱の負傷",
    "type": "負傷",
    "since": "2026-11-20",
-   "until": "2026-12-20",
+   "until": "2027-06-30",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-20",
-   "active": false
+   "lastSeen": "2026-12-22",
+   "active": true
   },
   {
    "name": "Oscar Bobb",
@@ -52,10 +52,21 @@
    "reasonJa": "鼠径部の負傷",
    "type": "負傷",
    "since": "2026-11-27",
-   "until": "2026-12-20",
+   "until": "2027-02-05",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-20",
-   "active": false
+   "lastSeen": "2026-12-22",
+   "active": true
+  },
+  {
+   "name": "Hugo Larsson",
+   "reason": "Knock",
+   "reasonJa": "打撲",
+   "type": "負傷",
+   "since": "2026-12-07",
+   "until": "2026-12-25",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "active": true
   },
   {
    "name": "Josh King",
@@ -63,10 +74,10 @@
    "reasonJa": "足首の負傷",
    "type": "負傷",
    "since": "2026-12-07",
-   "until": "2026-12-20",
+   "until": "2027-01-21",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-20",
-   "active": false
+   "lastSeen": "2026-12-22",
+   "active": true
   },
   {
    "name": "Ryan Sessegnon",
@@ -74,10 +85,10 @@
    "reasonJa": "ハムストリング負傷",
    "type": "負傷",
    "since": "2026-12-07",
-   "until": "2026-12-20",
+   "until": "2027-02-05",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-20",
-   "active": false
+   "lastSeen": "2026-12-22",
+   "active": true
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:23:35Z",
+ "updatedAt": "2026-12-22T19:12:06Z",
  "fixtures": [
   {
    "eventId": "401879319",
@@ -603,7 +603,7 @@
   },
   {
    "eventId": "401945378",
-   "date": "2027-01-12T20:00:00Z",
+   "date": "2027-01-13T20:00:00Z",
    "competition": "カラバオ杯",
    "matchday": null,
    "isHome": true,
@@ -723,7 +723,7 @@
   },
   {
    "eventId": "401945376",
-   "date": "2027-02-02T20:00:00Z",
+   "date": "2027-02-03T20:00:00Z",
    "competition": "カラバオ杯",
    "matchday": null,
    "isHome": false,
@@ -743,7 +743,7 @@
   },
   {
    "eventId": "401878712",
-   "date": "2027-02-06T15:00:00Z",
+   "date": "2027-02-07T16:30:00Z",
    "competition": "プレミアリーグ",
    "matchday": null,
    "isHome": false,
@@ -763,7 +763,7 @@
   },
   {
    "eventId": "401879145",
-   "date": "2027-02-10T20:00:00Z",
+   "date": "2027-02-10T19:30:00Z",
    "competition": "プレミアリーグ",
    "matchday": null,
    "isHome": false,
@@ -783,7 +783,7 @@
   },
   {
    "eventId": "401878703",
-   "date": "2027-02-20T15:00:00Z",
+   "date": "2027-02-21T14:00:00Z",
    "competition": "プレミアリーグ",
    "matchday": null,
    "isHome": true,
@@ -803,7 +803,7 @@
   },
   {
    "eventId": "401879129",
-   "date": "2027-02-27T15:00:00Z",
+   "date": "2027-02-27T17:30:00Z",
    "competition": "プレミアリーグ",
    "matchday": null,
    "isHome": false,

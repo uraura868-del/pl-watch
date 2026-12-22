@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:23:35Z",
+ "updatedAt": "2026-12-22T19:12:06Z",
  "fetchedOk": true,
  "players": [
   {
@@ -41,10 +41,10 @@
    "reasonJa": "膝の負傷",
    "type": "負傷",
    "since": "2026-10-16",
-   "until": "2026-12-20",
+   "until": "2027-01-01",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-20",
-   "active": false
+   "lastSeen": "2026-12-22",
+   "active": true
   },
   {
    "name": "Emiliano Martínez",
@@ -85,10 +85,10 @@
    "reasonJa": "背中の負傷",
    "type": "負傷",
    "since": "2026-10-25",
-   "until": "2026-12-04",
+   "until": null,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-04",
-   "active": false
+   "lastSeen": "2026-12-22",
+   "active": true
   },
   {
    "name": "Maxence Lacroix",
@@ -122,6 +122,28 @@
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-20",
    "active": false
+  },
+  {
+   "name": "Aarón Anselmino",
+   "reason": "unknown injury",
+   "reasonJa": "負傷（詳細不明）",
+   "type": "負傷",
+   "since": "2026-12-04",
+   "until": null,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "active": true
+  },
+  {
+   "name": "Emmanuel Emegha",
+   "reason": "Hamstring injury",
+   "reasonJa": "ハムストリング負傷",
+   "type": "負傷",
+   "since": "2026-12-12",
+   "until": null,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "active": true
   }
  ]
 }

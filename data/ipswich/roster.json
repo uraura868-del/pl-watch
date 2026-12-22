@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T03:50:44Z",
+ "updatedAt": "2026-12-22T11:23:35Z",
  "manager": {
   "name": "Kieran McKenna",
   "role": "Manager",
@@ -132,7 +132,7 @@
    "nat": "Cote D’Ivoire",
    "natCode": "CI",
    "height": 193,
-   "joined": "2026-10-01",
+   "joined": "2026-07-01",
    "birthPlace": "Paris",
    "posInfo": "Central Defender",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p183015.png"
@@ -340,7 +340,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 180,
-   "joined": "2024-11-08",
+   "joined": "2026-08-24",
    "birthPlace": null,
    "posInfo": "Centre Central Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p678557.png"
@@ -381,7 +381,7 @@
    "id": "269343",
    "name": "Jack Clarke",
    "jersey": "47",
-   "pos": "M",
+   "pos": "F",
    "photo": "data/photos/1fedebbbf2386cce.jpg",
    "injuries": [],
    "dob": "2000-11-23",

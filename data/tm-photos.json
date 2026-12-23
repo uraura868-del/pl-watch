@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:07:29Z",
+ "updatedAt": "2026-12-23T15:42:32Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -145,7 +145,7 @@
    "id": 1198,
    "slug": "club",
    "name": "Lincoln City F.C.",
-   "fetchedAt": "2026-12-16T12:17:44Z",
+   "fetchedAt": "2026-12-23T15:42:32Z",
    "players": {}
   },
   "newcastle united": {
@@ -166,7 +166,7 @@
    "id": 27,
    "slug": "club",
    "name": "FC Bayern Munich",
-   "fetchedAt": "2026-12-16T12:17:44Z",
+   "fetchedAt": "2026-12-23T15:42:32Z",
    "players": {}
   },
   "nottingham forest": {
@@ -558,14 +558,14 @@
    "id": 265,
    "slug": "club",
    "name": "Panathinaikos F.C.",
-   "fetchedAt": "2026-12-16T12:17:44Z",
+   "fetchedAt": "2026-12-23T15:42:32Z",
    "players": {}
   },
   "bradford city": {
    "id": 1027,
    "slug": "club",
    "name": "Bradford City A.F.C.",
-   "fetchedAt": "2026-12-16T12:17:44Z",
+   "fetchedAt": "2026-12-23T15:42:32Z",
    "players": {}
   },
   "bristol city": {
@@ -594,6 +594,13 @@
    "slug": "club",
    "name": "Blackburn Rovers F.C.",
    "fetchedAt": "2026-12-21T22:30:47Z",
+   "players": {}
+  },
+  "barrow": {
+   "id": null,
+   "slug": null,
+   "name": null,
+   "fetchedAt": "2026-12-23T15:42:32Z",
    "players": {}
   }
  }

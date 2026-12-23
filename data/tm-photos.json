@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:42:32Z",
+ "updatedAt": "2026-12-23T21:15:01Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -594,13 +594,6 @@
    "slug": "club",
    "name": "Blackburn Rovers F.C.",
    "fetchedAt": "2026-12-21T22:30:47Z",
-   "players": {}
-  },
-  "barrow": {
-   "id": null,
-   "slug": null,
-   "name": null,
-   "fetchedAt": "2026-12-23T15:42:32Z",
    "players": {}
   }
  }

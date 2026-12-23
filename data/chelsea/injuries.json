@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T19:12:06Z",
+ "updatedAt": "2026-12-23T00:22:38Z",
  "fetchedOk": true,
  "players": [
   {
@@ -41,10 +41,10 @@
    "reasonJa": "膝の負傷",
    "type": "負傷",
    "since": "2026-10-16",
-   "until": "2027-01-01",
+   "until": "2026-12-22",
    "firstSeen": "2026-10-26",
    "lastSeen": "2026-12-22",
-   "active": true
+   "active": false
   },
   {
    "name": "Emiliano Martínez",
@@ -85,10 +85,10 @@
    "reasonJa": "背中の負傷",
    "type": "負傷",
    "since": "2026-10-25",
-   "until": null,
+   "until": "2026-12-22",
    "firstSeen": "2026-11-13",
    "lastSeen": "2026-12-22",
-   "active": true
+   "active": false
   },
   {
    "name": "Maxence Lacroix",
@@ -129,10 +129,10 @@
    "reasonJa": "負傷（詳細不明）",
    "type": "負傷",
    "since": "2026-12-04",
-   "until": null,
+   "until": "2026-12-22",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "active": true
+   "active": false
   },
   {
    "name": "Emmanuel Emegha",
@@ -140,10 +140,10 @@
    "reasonJa": "ハムストリング負傷",
    "type": "負傷",
    "since": "2026-12-12",
-   "until": null,
+   "until": "2026-12-22",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "active": true
+   "active": false
   }
  ]
 }

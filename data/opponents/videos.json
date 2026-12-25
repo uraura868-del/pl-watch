@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:39:11Z",
+ "updatedAt": "2026-12-25T22:45:36Z",
  "enabled": true,
  "players": {
   "336794": {
@@ -28735,19 +28735,19 @@
      "publishedAt": "2023-04-22"
     },
     {
+     "id": "X9ZOTWdKNbg",
+     "title": "16 year old Diego Farinha Is An Absolute Gem!",
+     "channel": "PBcomps",
+     "publishedAt": "2026-11-20"
+    },
+    {
      "id": "L2QOToSp-FQ",
      "title": "Treino de Guarda-Redes - Sporting CP - Franco Israel, Vladan Kovacevic, Diego Callai, Jorge Vital",
      "channel": "O Mundo dos Guarda-redes",
      "publishedAt": "2024-10-31"
-    },
-    {
-     "id": "MQwppUYJTic",
-     "title": "Roberto Carlos x Ronaldinho legendary free kick🥶☠️",
-     "channel": "GoalFX",
-     "publishedAt": "2025-04-22"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "398054": {
    "name": "Eduardo Felicíssimo",
@@ -28772,7 +28772,7 @@
      "publishedAt": "2026-07-26"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "290590": {
    "name": "Eduardo Quaresma",
@@ -28797,7 +28797,7 @@
      "publishedAt": "2026-04-25"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "414123": {
    "name": "Flávio Gonçalves",
@@ -28822,7 +28822,7 @@
      "publishedAt": "2026-10-24"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "266318": {
    "name": "Fotis Ioannidis",
@@ -28847,12 +28847,18 @@
      "publishedAt": "2026-02-24"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "296969": {
    "name": "Geny Catamo",
    "query": "Geny Catamo skills",
    "videos": [
+    {
+     "id": "0DQPt1he8ws",
+     "title": "Geny Catamo Starts Wide. The Damage Usually Happens Inside. 🎯",
+     "channel": "BlazeControl",
+     "publishedAt": "2026-10-16"
+    },
     {
      "id": "x3KF-u4cvrc",
      "title": "Geny Catamo is Destroying Defenders in 2026! 🔥",
@@ -28864,15 +28870,9 @@
      "title": "مهارات واهداف جيني كاتامو Geny Catamo 🔥 جناح سبورتنج لشبونه وصفقة الاتحاد السعودي المحتملة 🔥",
      "channel": "صنايعي كورة 🛠⚽",
      "publishedAt": "2026-09-03"
-    },
-    {
-     "id": "0DQPt1he8ws",
-     "title": "Geny Catamo Starts Wide. The Damage Usually Happens Inside. 🎯",
-     "channel": "BlazeControl",
-     "publishedAt": "2026-10-16"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "300514": {
    "name": "Georgios Vagiannidis",
@@ -28885,19 +28885,19 @@
      "publishedAt": "2025-07-26"
     },
     {
-     "id": "GoEVs956YzA",
-     "title": "Perguntas rápidas ⁉️ com Georgios Vagiannidis 🤔 #SportingCP #Vagiannidis  #football",
-     "channel": "Sporting Clube de Portugal",
-     "publishedAt": "2025-08-06"
-    },
-    {
      "id": "N1cTvRIv318",
      "title": "Georgios Vagiannidis Skills",
      "channel": "365 Edition ",
      "publishedAt": "2025-04-25"
+    },
+    {
+     "id": "GoEVs956YzA",
+     "title": "Perguntas rápidas ⁉️ com Georgios Vagiannidis 🤔 #SportingCP #Vagiannidis  #football",
+     "channel": "Sporting Clube de Portugal",
+     "publishedAt": "2025-08-06"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "304106": {
    "name": "Gonçalo Inácio",
@@ -28922,18 +28922,12 @@
      "publishedAt": "2026-07-04"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "105237": {
    "name": "Ibrahima Ba",
    "query": "Ibrahima Ba skills",
    "videos": [
-    {
-     "id": "X5-uICMdX-0",
-     "title": "Ibrahima Ba - Wall at the Back - 2026ᴴᴰ",
-     "channel": "Brazil Scout ",
-     "publishedAt": "2026-04-16"
-    },
     {
      "id": "LQLCc-MQiLA",
      "title": "Ibrahima Ba - Welcome to Strasbourg? 2026",
@@ -28945,75 +28939,81 @@
      "title": "Ibrahima Ba 2025/2026 - Famalicao",
      "channel": "SENEGAL COMPS",
      "publishedAt": "2026-07-11"
+    },
+    {
+     "id": "X5-uICMdX-0",
+     "title": "Ibrahima Ba - Wall at the Back - 2026ᴴᴰ",
+     "channel": "Brazil Scout ",
+     "publishedAt": "2026-04-16"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "386592": {
    "name": "Issa Doumbia",
    "query": "Issa Doumbia skills",
    "videos": [
     {
-     "id": "LxikwCsbPgU",
-     "title": "Issa Doumbia: A Locomotiva Italiana a Caminho do Sporting! 🦁 | Golos e Skills",
-     "channel": "صنايعي كورة 🛠⚽",
-     "publishedAt": "2026-05-19"
-    },
-    {
-     "id": "lgjHj25i6jg",
-     "title": "Issa Doumbia ● Bem-vindo ao Sporting? 2026 ● Skills, Gols e Assistências | Venezia FC 🟢⚪",
-     "channel": "صنايعي كورة 🛠⚽",
-     "publishedAt": "2026-04-14"
-    },
-    {
      "id": "S2SZTF--cFE",
      "title": "Issa Doumbia Combines Technical Quality With Tremendous Physicality!",
      "channel": "HugoFilmz",
      "publishedAt": "2026-09-26"
+    },
+    {
+     "id": "RNS2eP8K5k0",
+     "title": "Issa Doumbia 2026 • Best Tackles, Skills & Assists • Sporting ᴴᴰ",
+     "channel": "Mega Football",
+     "publishedAt": "2026-10-18"
+    },
+    {
+     "id": "E8ueRo6WUEk",
+     "title": "Issa Doumbia Is a Talented Midfielder - 2026",
+     "channel": "JM Scout",
+     "publishedAt": "2026-05-27"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "333209": {
    "name": "Iván Fresneda",
    "query": "Iván Fresneda skills",
    "videos": [
     {
-     "id": "DvGpKTEg2-Y",
-     "title": "Ivan Fresneda - Barcelona Transfer Target 🇪🇸🔵🔴 Best Skills, Tackles, Assists & Passes",
-     "channel": "ATSS",
-     "publishedAt": "2026-09-30"
-    },
-    {
-     "id": "HKOlfTF_E0I",
-     "title": "Iván Fresneda 2026 • Incredible Skills, Tackles & Assists • Sporting",
-     "channel": "football plus",
-     "publishedAt": "2026-05-22"
-    },
-    {
      "id": "FK29a-WpqV8",
      "title": "Iván Fresneda ▶ Complete Full-Back Skills",
      "channel": "YES Skills Vault",
      "publishedAt": "2026-02-25"
+    },
+    {
+     "id": "IOhCiJbi5l4",
+     "title": "Here Is Why Arsenal Want Iván Fresneda 🇪🇸🔴",
+     "channel": "Tenz HD",
+     "publishedAt": "2026-11-28"
+    },
+    {
+     "id": "DvGpKTEg2-Y",
+     "title": "Ivan Fresneda - Barcelona Transfer Target 🇪🇸🔵🔴 Best Skills, Tackles, Assists & Passes",
+     "channel": "ATSS",
+     "publishedAt": "2026-09-30"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "373759": {
    "name": "Jesse Derry",
    "query": "Jesse Derry skills",
    "videos": [
     {
-     "id": "xWZcV0YCAMA",
-     "title": "JESSE DERRY PERFECT DEBUT",
-     "channel": "BlueLens Football",
-     "publishedAt": "2026-02-14"
-    },
-    {
      "id": "QzdLDi4nV2g",
      "title": "Jessy Derry Debut 😍",
      "channel": "Chelsea Videos HD",
      "publishedAt": "2026-02-23"
+    },
+    {
+     "id": "xWZcV0YCAMA",
+     "title": "JESSE DERRY PERFECT DEBUT",
+     "channel": "BlueLens Football",
+     "publishedAt": "2026-02-14"
     },
     {
      "id": "xOAFTncYCZ4",
@@ -29022,7 +29022,7 @@
      "publishedAt": "2025-12-17"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "392622": {
    "name": "João Simões",
@@ -29035,19 +29035,19 @@
      "publishedAt": "2025-02-24"
     },
     {
-     "id": "HoH5nH_cEKc",
-     "title": "How This 17-Year-Old Wonderkid Midfielder is Quietly Taking Over Liga Portugal",
-     "channel": "Next Generation Scout",
-     "publishedAt": "2024-12-26"
-    },
-    {
      "id": "y5j4QYpD9s0",
      "title": "João Simões-The Newest Midfield Gem at Sporting CP",
      "channel": "BallerzHood Premium",
      "publishedAt": "2026-03-24"
+    },
+    {
+     "id": "Av8rTaNBE9k",
+     "title": "Médio preferido? João Simões não tem dúvidas 👀 #SportingCP #JoãoSimões",
+     "channel": "Sporting Clube de Portugal",
+     "publishedAt": "2025-07-05"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "332352": {
    "name": "Kaique",
@@ -29072,7 +29072,7 @@
      "publishedAt": "2025-08-06"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "361429": {
    "name": "Luis Guilherme",
@@ -29085,19 +29085,19 @@
      "publishedAt": "2026-10-29"
     },
     {
-     "id": "4UGjgdKzEVs",
-     "title": "Guilherme and his FILTHY tricks 🫣",
-     "channel": "West Ham United FC",
-     "publishedAt": "2025-04-09"
-    },
-    {
      "id": "51xxA4XIkMA",
      "title": "Luis Guilherme ● Welcome to West Ham ⚒ 🇧🇷 Best Skills & Speed",
      "channel": "SVMM",
      "publishedAt": "2024-05-30"
+    },
+    {
+     "id": "4UGjgdKzEVs",
+     "title": "Guilherme and his FILTHY tricks 🫣",
+     "channel": "West Ham United FC",
+     "publishedAt": "2025-04-09"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "272722": {
    "name": "Luis Suárez",
@@ -29122,7 +29122,7 @@
      "publishedAt": "2026-04-07"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "331153": {
    "name": "Matteo Dams",
@@ -29147,17 +29147,17 @@
      "publishedAt": "2024-08-15"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "287025": {
    "name": "Maxi Araújo",
    "query": "Maxi Araújo skills",
    "videos": [
     {
-     "id": "eaQYdXLWBCw",
-     "title": "Maxi Araújo - Full Season Show - 2026ᴴᴰ",
-     "channel": "Brazil Scout ",
-     "publishedAt": "2026-07-02"
+     "id": "V9Bjq757sHg",
+     "title": "Maxi Araújo Welcome to AC Milan 2026 Best Defensive Skills Tackles & Assists",
+     "channel": "Football Magic",
+     "publishedAt": "2026-12-21"
     },
     {
      "id": "5u13VD4bQFQ",
@@ -29166,18 +29166,24 @@
      "publishedAt": "2026-04-27"
     },
     {
-     "id": "vOlD5ABMScE",
-     "title": "Maxi Araújo 2026 - Crazy Defensive Skills and Complete Left-Winger Back 🔥 ",
-     "channel": "90 Minutes Football",
-     "publishedAt": "2026-07-05"
+     "id": "eaQYdXLWBCw",
+     "title": "Maxi Araújo - Full Season Show - 2026ᴴᴰ",
+     "channel": "Brazil Scout ",
+     "publishedAt": "2026-07-02"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "328745": {
    "name": "Milan Robberechts",
    "query": "Milan Robberechts skills",
    "videos": [
+    {
+     "id": "gmbpp4wTwRs",
+     "title": "Milan Robberechts🔥🔥 #football #Milanrobberechts #clubbrugge #edit #viral",
+     "channel": "Goalkingzz19",
+     "publishedAt": "2026-11-24"
+    },
     {
      "id": "NOE66lrsHgA",
      "title": "KNVB Beker | Sparta Nijkerk - Fortuna",
@@ -29185,57 +29191,57 @@
      "publishedAt": "2023-11-02"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "328535": {
    "name": "Nestory Irankunda",
    "query": "Nestory Irankunda skills",
    "videos": [
     {
-     "id": "zzQYty8Lxck",
-     "title": "Nestory Irankunda Showed his Talent in 2026! ⚡️",
-     "channel": "HugoFilmz",
-     "publishedAt": "2026-07-21"
+     "id": "S7_sklSUmGg",
+     "title": "👏🇦🇺 Irankunda received a STANDING OVATION",
+     "channel": "SBS Sport ",
+     "publishedAt": "2026-11-21"
     },
     {
-     "id": "G8PQxdXttbw",
-     "title": "Nestory Irankunda Is A SUPER Talent!",
-     "channel": "PBcomps",
-     "publishedAt": "2026-06-17"
+     "id": "PEfo5PXIfX8",
+     "title": "Nestory Irankunda 🌟💎😤 #socceroos #football #shorts",
+     "channel": "Football Australia",
+     "publishedAt": "2024-06-09"
     },
     {
-     "id": "ro4L_hZ2Hyw",
-     "title": "Nestory Irankunda - Full Season Show - 2026ᴴᴰ",
-     "channel": "Brazil Scout ",
-     "publishedAt": "2026-05-06"
+     "id": "p3QMneR7UXY",
+     "title": "Irankunda is pure energy 😤",
+     "channel": "FC Bayern München",
+     "publishedAt": "2024-08-15"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "307930": {
    "name": "Pedro Lima",
    "query": "Pedro Lima skills",
    "videos": [
     {
-     "id": "ktsNfO_5DrA",
-     "title": "Pedro Lima ● Bem Vindo Ao São Paulo FC | 2026 HD",
+     "id": "xmCAfTqRn9M",
+     "title": "O Pedro Lima Não Consegue Marcar 😭",
+     "channel": "Beraldo",
+     "publishedAt": "2026-11-06"
+    },
+    {
+     "id": "tgfunOvPnKE",
+     "title": "ESTRÉIA DE PEDRO LIMA NO SÃO PAULO",
      "channel": "IR Football HD",
-     "publishedAt": "2026-09-11"
+     "publishedAt": "2026-09-20"
     },
     {
-     "id": "HysKSbr9t-c",
-     "title": "The Elegance of Pedro Lima",
-     "channel": "Brazil Scout ",
-     "publishedAt": "2023-01-26"
-    },
-    {
-     "id": "X8H2I7SoPKM",
-     "title": "PEDRO LIMA faz estreia na PREMIER LEAGUE | Wolves 0x3 Nott'm Forest | Todos os Lances (06/01/2025)",
-     "channel": "Higo Football",
-     "publishedAt": "2025-01-07"
+     "id": "HcW7ZKr0aMA",
+     "title": "PEDRO LIMA - MEIA AVANÇADO - 2026",
+     "channel": "Nordeste Editions",
+     "publishedAt": "2026-04-01"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "287494": {
    "name": "Rodrigo Zalazar",
@@ -29248,10 +29254,10 @@
      "publishedAt": "2026-03-10"
     },
     {
-     "id": "PmJZ3itgNck",
-     "title": "Rodrigo Zalazar Sesli Analizi 🟡🔵 Fenerbahçe'nin Transfer Hedefi",
-     "channel": "Fenerbahçe Haber Analiz",
-     "publishedAt": "2026-11-19"
+     "id": "C7EdO1adi3U",
+     "title": "Zalazar Great Freekick Against Galatasaray 🔥",
+     "channel": "Lewangoalski",
+     "publishedAt": "2026-09-09"
     },
     {
      "id": "D1w8XbE02D4",
@@ -29260,12 +29266,18 @@
      "publishedAt": "2026-11-19"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "177898": {
    "name": "Rui Silva",
    "query": "Rui Silva skills",
    "videos": [
+    {
+     "id": "PNcp6bFcfFY",
+     "title": "Rui Silva • Incredible Saves | Betis | HD",
+     "channel": "Mega Football",
+     "publishedAt": "2023-10-11"
+    },
     {
      "id": "hwUcPYoTI5Q",
      "title": "TOP PARADAS Rui Silva LaLiga 2022/2023",
@@ -29277,15 +29289,9 @@
      "title": "Rui Silva - 2025/26 Saves | Sporting",
      "channel": "FM Comps",
      "publishedAt": "2026-06-03"
-    },
-    {
-     "id": "PNcp6bFcfFY",
-     "title": "Rui Silva • Incredible Saves | Betis | HD",
-     "channel": "Mega Football",
-     "publishedAt": "2023-10-11"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "331426": {
    "name": "Sergi Altimira",
@@ -29298,19 +29304,19 @@
      "publishedAt": "2026-06-24"
     },
     {
+     "id": "2tCHh-Jt8bQ",
+     "title": "Sergi Altimira | 26/27 So Far",
+     "channel": "TalkingSporting",
+     "publishedAt": "2026-11-15"
+    },
+    {
      "id": "9qVpJLy6yVs",
      "title": "SERGI ALTIMIRA IS AN AMAZING MIDFIELDER! 24/25 Season",
      "channel": "Football Highlights",
      "publishedAt": "2025-06-01"
-    },
-    {
-     "id": "cJZfud8MZsw",
-     "title": "Sergi Altimira ● Galatasaray Transfer Target 2026 🟡🔴🇪🇸 Best Skills, Passes & Tackles",
-     "channel": "SVMM",
-     "publishedAt": "2026-02-04"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "355408": {
    "name": "Silas Andersen",
@@ -29335,7 +29341,7 @@
      "publishedAt": "2026-05-23"
     }
    ],
-   "fetchedAt": "2026-11-25T22:26:08Z"
+   "fetchedAt": "2026-12-25T22:45:36Z"
   },
   "366886": {
    "name": "Alex Lebarbier",

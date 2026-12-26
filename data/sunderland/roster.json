@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
   "name": "Régis Le Bris",
   "role": "Manager",
   "nat": "France",
-  "natCode": "FR",
+  "natCode": null,
   "dob": "1975-12-06",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {
@@ -519,16 +519,9 @@
    "name": "Trey Ogunsuyi",
    "jersey": "47",
    "pos": "F",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p571088.png",
+   "photo": null,
    "injuries": [],
-   "dob": "2006-11-26",
-   "nat": "Belgium",
-   "natCode": "BE",
-   "height": 190,
-   "joined": "2022-09-13",
-   "birthPlace": "Bradford",
-   "posInfo": "Left/Centre/Right Striker",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p571088.png"
+   "photoSrc": null
   },
   {
    "id": "417825",

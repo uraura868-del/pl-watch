@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
   "name": "Frank Lampard",
   "role": "Manager",
-  "nat": "England",
-  "natCode": "GB-ENG",
+  "nat": "United Kingdom",
+  "natCode": null,
   "dob": "1978-06-20",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {
@@ -29,7 +29,7 @@
    "id": "169619",
    "name": "Ben Wilson",
    "jersey": "13",
-   "pos": "F",
+   "pos": "G",
    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p110690.png",
    "injuries": [],
    "dob": "1992-08-09",
@@ -78,16 +78,9 @@
    "name": "Jay Da Silva",
    "jersey": "3",
    "pos": "D",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p173878.png",
+   "photo": null,
    "injuries": [],
-   "dob": "1998-04-22",
-   "nat": "Wales",
-   "natCode": "GB-WLS",
-   "height": 170,
-   "joined": "2023-07-01",
-   "birthPlace": "Luton",
-   "posInfo": "Left Full Back",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p173878.png"
+   "photoSrc": null
   },
   {
    "id": "241093",

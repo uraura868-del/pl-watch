@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
   "name": "Matthias Jaissle",
   "role": "Manager",
   "nat": "Germany",
-  "natCode": "DE",
+  "natCode": null,
   "dob": "1988-04-05",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {

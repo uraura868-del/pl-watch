@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "fetchedOk": true,
  "players": [
   {
@@ -8,10 +8,10 @@
    "reasonJa": "十字靭帯損傷",
    "type": "負傷",
    "since": "2026-04-08",
-   "until": "2026-12-22",
+   "until": "2027-02-01",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-22",
-   "active": false
+   "lastSeen": "2026-12-26",
+   "active": true
   },
   {
    "name": "Joe Rodon",

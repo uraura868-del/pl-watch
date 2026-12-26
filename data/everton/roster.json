@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
   "name": "David Moyes",
   "role": "Manager",
-  "nat": "Scotland",
-  "natCode": "GB-SCT",
+  "nat": "United Kingdom",
+  "natCode": null,
   "dob": "1963-04-25",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {

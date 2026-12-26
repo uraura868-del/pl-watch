@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "fetchedOk": true,
  "players": [
   {
@@ -26,14 +26,14 @@
   },
   {
    "name": "Bukayo Saka",
-   "reason": "Hamstring injury",
-   "reasonJa": "ハムストリング負傷",
+   "reason": "Thigh problems",
+   "reasonJa": "太ももの負傷",
    "type": "負傷",
    "since": "2026-10-23",
-   "until": "2026-12-04",
+   "until": null,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-04",
-   "active": false
+   "lastSeen": "2026-12-26",
+   "active": true
   },
   {
    "name": "Ezri Konsa",

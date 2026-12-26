@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
-  "name": "Kieran McKenna",
+  "name": "Gary O'Neil",
   "role": "Manager",
-  "nat": "Northern Ireland",
-  "natCode": "GB-NIR",
-  "dob": "1986-05-14",
-  "source": "pl"
+  "nat": "United Kingdom",
+  "natCode": null,
+  "dob": "1983-05-18",
+  "source": "wikidata"
  },
  "players": [
   {

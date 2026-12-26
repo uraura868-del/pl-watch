@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
   "name": "Roberto De Zerbi",
   "role": "Manager",
   "nat": "Italy",
-  "natCode": "IT",
+  "natCode": null,
   "dob": "1979-06-06",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {

@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
-  "name": "Sergej Jakirovic",
+  "name": "Sergej Jakirović",
   "role": "Manager",
-  "nat": "Croatia",
-  "natCode": "HR",
+  "nat": "Bosnia and Herzegovina",
+  "natCode": null,
   "dob": "1976-12-23",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {
@@ -398,16 +398,9 @@
    "name": "Jens Hjerto Dahl",
    "jersey": "14",
    "pos": "M",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p552946.png",
+   "photo": null,
    "injuries": [],
-   "dob": "2005-10-31",
-   "nat": "Norway",
-   "natCode": "NO",
-   "height": 194,
-   "joined": "2026-11-01",
-   "birthPlace": null,
-   "posInfo": "Central Midfielder",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p552946.png"
+   "photoSrc": null
   },
   {
    "id": "357145",

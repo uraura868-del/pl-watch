@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "manager": {
   "name": "Enzo Maresca",
   "role": "Manager",
   "nat": "Italy",
-  "natCode": "IT",
+  "natCode": null,
   "dob": "1980-02-10",
-  "source": "pl"
+  "source": "wikidata"
  },
  "players": [
   {
@@ -430,16 +430,9 @@
    "name": "Allan Elias",
    "jersey": "37",
    "pos": "F",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p624777.png",
+   "photo": null,
    "injuries": [],
-   "dob": "2004-04-19",
-   "nat": "Brazil",
-   "natCode": "BR",
-   "height": 175,
-   "joined": "2026-08-31",
-   "birthPlace": "Florianópolis",
-   "posInfo": "Right Winger",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p624777.png"
+   "photoSrc": null
   },
   {
    "id": "395463",

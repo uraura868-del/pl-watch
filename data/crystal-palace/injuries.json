@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:54:33Z",
+ "updatedAt": "2026-12-26T09:44:47Z",
  "fetchedOk": true,
  "players": [
   {
@@ -8,10 +8,10 @@
    "reasonJa": "十字靭帯損傷",
    "type": "負傷",
    "since": "2026-08-23",
-   "until": "2026-12-22",
+   "until": "2027-06-07",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-22",
-   "active": false
+   "lastSeen": "2026-12-26",
+   "active": true
   },
   {
    "name": "Takehiro Tomiyasu",
@@ -30,10 +30,32 @@
    "reasonJa": "鼠径部の負傷",
    "type": "負傷",
    "since": "2026-10-29",
-   "until": "2026-11-19",
+   "until": null,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-19",
-   "active": false
+   "lastSeen": "2026-12-26",
+   "active": true
+  },
+  {
+   "name": "Ben Chilwell",
+   "reason": "Calf injury",
+   "reasonJa": "ふくらはぎの負傷",
+   "type": "負傷",
+   "since": "2026-12-21",
+   "until": null,
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "active": true
+  },
+  {
+   "name": "Jean-Philippe Mateta",
+   "reason": "Hamstring injury",
+   "reasonJa": "ハムストリング負傷",
+   "type": "負傷",
+   "since": "2026-12-21",
+   "until": null,
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "active": true
   }
  ]
 }

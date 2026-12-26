@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:15:46Z",
+ "updatedAt": "2026-12-26T20:46:59Z",
  "players": {
   "195738": {
    "name": "Walter Benítez",
@@ -1088,7 +1088,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "197399": {
    "name": "Jefferson Lerma",
@@ -1161,7 +1161,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "219362": {
    "name": "Daichi Kamada",
@@ -1234,7 +1234,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "266628": {
    "name": "Cheick Doucouré",
@@ -1263,7 +1263,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "282230": {
    "name": "Quinten Timber",
@@ -1347,7 +1347,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "297370": {
    "name": "Yéremy Pino",
@@ -1387,7 +1387,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "315668": {
    "name": "Darío Osorio",
@@ -1427,7 +1427,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "333419": {
    "name": "Adam Wharton",
@@ -1500,13 +1500,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "380963": {
    "name": "Sebastian Williams",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-25T10:16:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "241012": {
    "name": "Ismaïla Sarr",
@@ -1518,10 +1518,10 @@
      "start": "2015",
      "end": "2015",
      "apps": 3,
-     "national": true,
+     "national": false,
      "youth": false,
      "loan": false,
-     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sen.png"
+     "logo": null
     },
     {
      "club": "FCメス",
@@ -1590,7 +1590,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "241187": {
    "name": "Jean-Philippe Mateta",
@@ -1679,13 +1679,13 @@
      "start": "2024",
      "end": null,
      "apps": 7,
-     "national": true,
+     "national": false,
      "youth": false,
      "loan": false,
-     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+     "logo": null
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "252747": {
    "name": "Jørgen Strand Larsen",
@@ -1725,7 +1725,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "259486": {
    "name": "Eddie Nketiah",
@@ -1776,7 +1776,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     }
    ],
-   "fetchedAt": "2026-11-26T15:00:45Z"
+   "fetchedAt": "2026-12-26T20:46:59Z"
   },
   "273495": {
    "name": "Dwight McNeil",

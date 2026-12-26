@@ -1,0 +1,24 @@
+{
+ "eventId": "401878731",
+ "date": "2026-12-26T15:00:00Z",
+ "opponent": {
+  "name": "Tottenham Hotspur",
+  "abbr": "TOT"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "James Maddison",
+   "assist": null,
+   "minute": "12'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

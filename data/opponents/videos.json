@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:15:46Z",
+ "updatedAt": "2026-12-26T20:46:59Z",
  "enabled": true,
  "players": {
   "336794": {
@@ -34337,6 +34337,31 @@
     }
    ],
    "fetchedAt": "2026-12-26T16:15:46Z"
+  },
+  "395778": {
+   "name": "Will Wright",
+   "query": "Will Wright skills",
+   "videos": [
+    {
+     "id": "e9YgAGBIS6o",
+     "title": "Will Wright 2026/27 - Star In The Making ",
+     "channel": "PBcomps",
+     "publishedAt": "2026-12-17"
+    },
+    {
+     "id": "ZYzC4mjF4Nk",
+     "title": "18 year old Will Wright Is A Star In The Making!",
+     "channel": "PBcomps",
+     "publishedAt": "2026-11-13"
+    },
+    {
+     "id": "8HafplLNxEY",
+     "title": "This is why Liverpool Signed Will Wright",
+     "channel": "Goal 90",
+     "publishedAt": "2025-08-05"
+    }
+   ],
+   "fetchedAt": "2026-12-26T20:46:59Z"
   }
  }
 }

@@ -1,0 +1,78 @@
+{
+ "eventId": "401878731",
+ "date": "2026-12-26T15:00:00Z",
+ "opponent": {
+  "name": "AFC Bournemouth",
+  "abbr": "BOU"
+ },
+ "ht": {
+  "us": {
+   "shots": 8,
+   "onTarget": 3,
+   "offTarget": 0,
+   "blocked": 5,
+   "corners": 2,
+   "fouls": 18,
+   "offsides": 0,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 2,
+   "onTarget": 2,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 1,
+   "fouls": 6,
+   "offsides": 2,
+   "yellow": 0,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 12,
+   "onTarget": 3,
+   "offTarget": 2,
+   "blocked": 7,
+   "corners": 5,
+   "fouls": 36,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "48.9",
+   "passesAccurate": "377",
+   "passes": "437",
+   "passAcc": "0.9",
+   "crossesAccurate": "2",
+   "crosses": "13",
+   "tacklesWon": "10",
+   "tackles": "23",
+   "interceptions": "10",
+   "clearances": "31"
+  },
+  "opp": {
+   "shots": 11,
+   "onTarget": 3,
+   "offTarget": 3,
+   "blocked": 5,
+   "corners": 4,
+   "fouls": 24,
+   "offsides": 3,
+   "yellow": 2,
+   "red": 0,
+   "possession": "51.1",
+   "passesAccurate": "366",
+   "passes": "451",
+   "passAcc": "0.8",
+   "crossesAccurate": "4",
+   "crosses": "19",
+   "tacklesWon": "8",
+   "tackles": "14",
+   "interceptions": "7",
+   "clearances": "18"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:15:46Z",
+ "updatedAt": "2026-12-26T20:46:59Z",
  "players": {
   "david raya": {
    "name": "David Raya",
@@ -6240,6 +6240,19 @@
    "joined": "2024-02-20",
    "birthPlace": "Liverpool",
    "posInfo": "Centre Striker"
+  },
+  "will wright": {
+   "name": "Will Wright",
+   "team": "Liverpool",
+   "jersey": 79,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p677945.png",
+   "dob": "2008-04-03",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 190,
+   "joined": "2025-08-04",
+   "birthPlace": "Preston",
+   "posInfo": "Forward"
   },
   "victor munoz": {
    "name": "Víctor Muñoz",

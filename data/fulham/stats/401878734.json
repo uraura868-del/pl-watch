@@ -1,0 +1,78 @@
+{
+ "eventId": "401878734",
+ "date": "2026-12-26T15:00:00Z",
+ "opponent": {
+  "name": "Brighton & Hove Albion",
+  "abbr": "BHA"
+ },
+ "ht": {
+  "us": {
+   "shots": 0,
+   "onTarget": 0,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 2,
+   "fouls": 6,
+   "offsides": 1,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 11,
+   "onTarget": 2,
+   "offTarget": 3,
+   "blocked": 6,
+   "corners": 7,
+   "fouls": 20,
+   "offsides": 0,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 4,
+   "onTarget": 3,
+   "offTarget": 0,
+   "blocked": 1,
+   "corners": 4,
+   "fouls": 14,
+   "offsides": 3,
+   "yellow": 3,
+   "red": 0,
+   "possession": "49.9",
+   "passesAccurate": "395",
+   "passes": "473",
+   "passAcc": "0.8",
+   "crossesAccurate": "2",
+   "crosses": "17",
+   "tacklesWon": "5",
+   "tackles": "8",
+   "interceptions": "13",
+   "clearances": "33"
+  },
+  "opp": {
+   "shots": 17,
+   "onTarget": 4,
+   "offTarget": 6,
+   "blocked": 7,
+   "corners": 11,
+   "fouls": 32,
+   "offsides": 1,
+   "yellow": 3,
+   "red": 0,
+   "possession": "50.1",
+   "passesAccurate": "382",
+   "passes": "474",
+   "passAcc": "0.8",
+   "crossesAccurate": "6",
+   "crosses": "19",
+   "tacklesWon": "7",
+   "tackles": "11",
+   "interceptions": "8",
+   "clearances": "26"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

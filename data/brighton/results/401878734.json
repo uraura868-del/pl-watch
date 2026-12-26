@@ -1,0 +1,45 @@
+{
+ "eventId": "401878734",
+ "date": "2026-12-26T15:00:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 4,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Jack Hinshelwood",
+   "assist": null,
+   "minute": "6'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Jack Hinshelwood",
+   "assist": "Maxim De Cuyper",
+   "minute": "50'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Charalambos Kostoulas",
+   "assist": "Olivier Boscagli",
+   "minute": "57'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Yasin Ayari",
+   "assist": null,
+   "minute": "90'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

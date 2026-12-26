@@ -1,0 +1,31 @@
+{
+ "eventId": "401879197",
+ "date": "2026-12-26T15:00:00Z",
+ "opponent": {
+  "name": "Everton",
+  "abbr": "EVE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Nilson Angulo",
+   "assist": "Luke O'Nien",
+   "minute": "41'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Noah Sadiki",
+   "assist": "Tymur Tutierov",
+   "minute": "70'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

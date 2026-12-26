@@ -1,0 +1,31 @@
+{
+ "eventId": "401879197",
+ "date": "2026-12-26T15:00:00Z",
+ "opponent": {
+  "name": "Sunderland",
+  "abbr": "SUN"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Nilson Angulo",
+   "assist": "Luke O'Nien",
+   "minute": "41'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Noah Sadiki",
+   "assist": "Tymur Tutierov",
+   "minute": "70'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

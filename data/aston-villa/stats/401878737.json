@@ -1,0 +1,78 @@
+{
+ "eventId": "401878737",
+ "date": "2026-12-26T12:30:00Z",
+ "opponent": {
+  "name": "Leeds United",
+  "abbr": "LEE"
+ },
+ "ht": {
+  "us": {
+   "shots": 7,
+   "onTarget": 0,
+   "offTarget": 3,
+   "blocked": 4,
+   "corners": 2,
+   "fouls": 4,
+   "offsides": 0,
+   "yellow": 1,
+   "red": 0
+  },
+  "opp": {
+   "shots": 1,
+   "onTarget": 1,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 1,
+   "fouls": 14,
+   "offsides": 2,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 18,
+   "onTarget": 5,
+   "offTarget": 6,
+   "blocked": 7,
+   "corners": 5,
+   "fouls": 18,
+   "offsides": 1,
+   "yellow": 3,
+   "red": 0,
+   "possession": "58.9",
+   "passesAccurate": "499",
+   "passes": "570",
+   "passAcc": "0.9",
+   "crossesAccurate": "2",
+   "crosses": "15",
+   "tacklesWon": "7",
+   "tackles": "12",
+   "interceptions": "6",
+   "clearances": "12"
+  },
+  "opp": {
+   "shots": 9,
+   "onTarget": 4,
+   "offTarget": 4,
+   "blocked": 1,
+   "corners": 5,
+   "fouls": 26,
+   "offsides": 2,
+   "yellow": 2,
+   "red": 0,
+   "possession": "41.1",
+   "passesAccurate": "330",
+   "passes": "394",
+   "passAcc": "0.8",
+   "crossesAccurate": "1",
+   "crosses": "18",
+   "tacklesWon": "12",
+   "tackles": "19",
+   "interceptions": "12",
+   "clearances": "19"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

@@ -1,0 +1,31 @@
+{
+ "eventId": "401878737",
+ "date": "2026-12-26T12:30:00Z",
+ "opponent": {
+  "name": "Leeds United",
+  "abbr": "LEE"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 0
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Nicolas Jackson",
+   "assist": "Johan Manzambi",
+   "minute": "16'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Ilia Gruev",
+   "assist": null,
+   "minute": "28'",
+   "kind": "og"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

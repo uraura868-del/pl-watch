@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T09:44:47Z",
+ "updatedAt": "2026-12-26T16:15:46Z",
  "manager": {
   "name": "Álvaro Arbeloa",
   "role": "Manager",
   "nat": "Spain",
-  "natCode": null,
+  "natCode": "ES",
   "dob": "1983-01-17",
-  "source": "wikidata"
+  "source": "pl"
  },
  "players": [
   {
@@ -212,7 +212,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-01-05",
+   "joined": "2026-12-11",
    "birthPlace": "Edgware",
    "posInfo": "Attacking Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p628799.png"
@@ -371,8 +371,8 @@
    "dob": "2005-12-05",
    "nat": "England",
    "natCode": "GB-ENG",
-   "height": null,
-   "joined": "2022-12-15",
+   "height": 178,
+   "joined": "2026-08-26",
    "birthPlace": null,
    "posInfo": "Centre Central Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p552006.png"
@@ -468,7 +468,7 @@
    "nat": "Sweden",
    "natCode": "SE",
    "height": 196,
-   "joined": "2025-11-24",
+   "joined": "2026-06-27",
    "birthPlace": "Solna",
    "posInfo": "Striker",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p631786.png"
@@ -484,7 +484,7 @@
    "nat": "Cameroon",
    "natCode": "CM",
    "height": null,
-   "joined": "2024-09-23",
+   "joined": "2026-07-06",
    "birthPlace": null,
    "posInfo": "Right Winger",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p616069.png"

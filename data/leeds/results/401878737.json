@@ -1,0 +1,31 @@
+{
+ "eventId": "401878737",
+ "date": "2026-12-26T12:30:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Nicolas Jackson",
+   "assist": "Johan Manzambi",
+   "minute": "16'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Ilia Gruev",
+   "assist": null,
+   "minute": "28'",
+   "kind": "og"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

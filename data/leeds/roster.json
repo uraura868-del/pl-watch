@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T09:44:47Z",
+ "updatedAt": "2026-12-26T16:15:46Z",
  "manager": {
   "name": "Daniel Farke",
   "role": "Manager",
   "nat": "Germany",
-  "natCode": null,
+  "natCode": "DE",
   "dob": "1976-10-30",
-  "source": "wikidata"
+  "source": "pl"
  },
  "players": [
   {
@@ -149,7 +149,7 @@
    "natCode": "GB-ENG",
    "height": 178,
    "joined": "2024-07-20",
-   "birthPlace": null,
+   "birthPlace": "Reading",
    "posInfo": "Right Full Back",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p226182.png"
   },

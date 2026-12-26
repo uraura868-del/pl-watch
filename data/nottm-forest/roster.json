@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T09:44:47Z",
+ "updatedAt": "2026-12-26T16:15:46Z",
  "manager": {
-  "name": "Oliver Glasner",
+  "name": "Vítor Manuel de Oliveira Lopes Pereira",
   "role": "Manager",
-  "nat": "Austria",
-  "natCode": null,
-  "dob": "1974-08-28",
-  "source": "wikidata"
+  "nat": "Portugal",
+  "natCode": "PT",
+  "dob": "1968-07-26",
+  "source": "pl"
  },
  "players": [
   {
@@ -308,7 +308,7 @@
    "nat": "Ireland",
    "natCode": "IE",
    "height": 186,
-   "joined": "2026-07-01",
+   "joined": "2026-12-04",
    "birthPlace": null,
    "posInfo": "Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p595085.png"

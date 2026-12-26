@@ -1,6 +1,13 @@
 {
- "updatedAt": "2026-12-26T09:44:47Z",
- "manager": null,
+ "updatedAt": "2026-12-26T16:15:46Z",
+ "manager": {
+  "name": "Calum McFarlane",
+  "role": "Manager",
+  "nat": "England",
+  "natCode": "GB-ENG",
+  "dob": "1985-11-13",
+  "source": "pl"
+ },
  "players": [
   {
    "id": "158626",
@@ -365,7 +372,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 187,
-   "joined": "2025-01-30",
+   "joined": "2026-07-01",
    "birthPlace": "Sydney",
    "posInfo": "Central Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p636846.png"

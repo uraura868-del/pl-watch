@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:03:11Z",
+ "updatedAt": "2026-12-27T14:27:13Z",
  "enabled": true,
  "players": {
   "194121": {
@@ -25,7 +25,7 @@
      "publishedAt": "2025-06-27"
     }
    ],
-   "fetchedAt": "2026-11-27T08:11:58Z"
+   "fetchedAt": "2026-12-27T14:27:13Z"
   },
   "196876": {
    "name": "Alisson Becker",
@@ -876,6 +876,31 @@
     }
    ],
    "fetchedAt": "2026-12-13T02:46:40Z"
+  },
+  "395778": {
+   "name": "Will Wright",
+   "query": "Will Wright skills",
+   "videos": [
+    {
+     "id": "e9YgAGBIS6o",
+     "title": "Will Wright 2026/27 - Star In The Making ",
+     "channel": "PBcomps",
+     "publishedAt": "2026-12-17"
+    },
+    {
+     "id": "ZYzC4mjF4Nk",
+     "title": "18 year old Will Wright Is A Star In The Making!",
+     "channel": "PBcomps",
+     "publishedAt": "2026-11-13"
+    },
+    {
+     "id": "8HafplLNxEY",
+     "title": "This is why Liverpool Signed Will Wright",
+     "channel": "Goal 90",
+     "publishedAt": "2025-08-05"
+    }
+   ],
+   "fetchedAt": "2026-12-27T14:27:13Z"
   }
  }
 }

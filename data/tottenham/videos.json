@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:03:11Z",
+ "updatedAt": "2026-12-27T14:27:13Z",
  "enabled": true,
  "players": {
   "126703": {
@@ -764,6 +764,31 @@
     }
    ],
    "fetchedAt": "2026-12-07T21:45:51Z"
+  },
+  "328042": {
+   "name": "Jacob Knightbridge",
+   "query": "Jacob Knightbridge skills",
+   "videos": [
+    {
+     "id": "mqi23jUw2Y4",
+     "title": "Jacob Wright Plays Like a Young Rodri!",
+     "channel": "HugoFilmz",
+     "publishedAt": "2026-09-18"
+    },
+    {
+     "id": "lb3fJ6TFfLE",
+     "title": "Adding Lights in Pavers | Step by Step Installation of Recessed Lights",
+     "channel": "Hardscape Mentor",
+     "publishedAt": "2026-04-08"
+    },
+    {
+     "id": "A9qkzBooYHg",
+     "title": "Lamborghini Aventador ON THE ROAD IN LONDON!",
+     "channel": "jacob.huracan",
+     "publishedAt": "2011-12-05"
+    }
+   ],
+   "fetchedAt": "2026-12-27T14:27:13Z"
   }
  }
 }

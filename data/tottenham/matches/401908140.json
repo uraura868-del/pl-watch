@@ -52,7 +52,7 @@
     "pos": "CD-R",
     "starter": true,
     "place": "5",
-    "photo": "data/photos/756bb8521e29b6f9.jpg"
+    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/282583.png"
    },
    {
     "id": "290076",
@@ -246,8 +246,8 @@
     "pos": "G",
     "starter": true,
     "place": "1",
-    "photo": "data/photos/741566c8a8ff0cbc.jpg",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p111317.png"
+    "photo": "https://img.a.transfermarkt.technology/portrait/header/814499-1775588700.jpg?lm=4711",
+    "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/814499-1775588700.jpg?lm=4711"
    },
    {
     "id": "296469",
@@ -366,8 +366,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p232356.png",
-    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p232356.png"
+    "photo": "https://img.a.transfermarkt.technology/portrait/header/244040-1792440285.jpg?lm=4711",
+    "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/244040-1792440285.jpg?lm=4711"
    },
    {
     "id": "346449",
@@ -455,7 +455,7 @@
    "name": "Marcos Senesi",
    "jersey": "5",
    "pos": "D",
-   "photo": "data/photos/ae40501b45cc446c.jpg",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/233945.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -465,7 +465,7 @@
    "name": "Xavi Simons",
    "jersey": "7",
    "pos": "M",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p493362.png",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/332962.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -495,7 +495,7 @@
    "name": "Mohammed Kudus",
    "jersey": "20",
    "pos": "M",
-   "photo": "data/photos/27606f29b56654e7.jpg",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/266599.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"

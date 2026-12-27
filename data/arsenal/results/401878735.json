@@ -1,0 +1,31 @@
+{
+ "eventId": "401878735",
+ "date": "2026-12-27T19:00:00Z",
+ "opponent": {
+  "name": "Crystal Palace",
+  "abbr": "CRY"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Kai Havertz",
+   "assist": "Martin Ødegaard",
+   "minute": "71'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Axel Disasi",
+   "assist": "Daichi Kamada",
+   "minute": "80'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

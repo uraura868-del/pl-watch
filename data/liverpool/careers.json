@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:36:05Z",
+ "updatedAt": "2026-12-27T07:03:11Z",
  "players": {
   "194121": {
    "name": "Freddie Woodman",
@@ -2017,6 +2017,12 @@
    "qid": "Q137805708",
    "career": [],
    "fetchedAt": "2026-12-13T02:46:40Z"
+  },
+  "395778": {
+   "name": "Will Wright",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-27T07:03:11Z"
   }
  }
 }

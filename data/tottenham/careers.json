@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:36:05Z",
+ "updatedAt": "2026-12-27T07:03:11Z",
  "players": {
   "126703": {
    "name": "Martin Dúbravka",
@@ -2402,6 +2402,12 @@
    "qid": "Q140472015",
    "career": [],
    "fetchedAt": "2026-12-07T21:45:51Z"
+  },
+  "328042": {
+   "name": "Jacob Knightbridge",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-27T07:03:11Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:36:05Z",
+ "updatedAt": "2026-12-27T07:03:11Z",
  "manager": {
   "name": "Roberto De Zerbi",
   "role": "Manager",
@@ -56,6 +56,22 @@
    "birthPlace": "Praha",
    "posInfo": "Goalkeeper",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p485055.png"
+  },
+  {
+   "id": "328042",
+   "name": "Jacob Knightbridge",
+   "jersey": "51",
+   "pos": "G",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p496177.png",
+   "injuries": [],
+   "dob": "2004-01-25",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": null,
+   "joined": "2026-12-25",
+   "birthPlace": null,
+   "posInfo": "Goalkeeper",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p496177.png"
   },
   {
    "id": "359158",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:46:59Z",
+ "updatedAt": "2026-12-27T00:36:05Z",
  "players": {
   "195738": {
    "name": "Walter Benítez",
@@ -1827,7 +1827,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
     }
    ],
-   "fetchedAt": "2026-11-26T23:45:15Z"
+   "fetchedAt": "2026-12-27T00:36:05Z"
   },
   "288924": {
    "name": "Evann Guessand",
@@ -1900,13 +1900,25 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
     }
    ],
-   "fetchedAt": "2026-11-26T23:45:15Z"
+   "fetchedAt": "2026-12-27T00:36:05Z"
   },
   "374519": {
    "name": "Zavier Gozo",
    "qid": "Q123090257",
-   "career": [],
-   "fetchedAt": "2026-11-26T23:45:15Z"
+   "career": [
+    {
+     "club": "レアル・ソルトレイク",
+     "clubEn": "Real Salt Lake",
+     "start": "2023",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4771.png"
+    }
+   ],
+   "fetchedAt": "2026-12-27T00:36:05Z"
   },
   "3141489": {
    "name": "Nathanael James Kalembo",
@@ -2073,7 +2085,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
     }
    ],
-   "fetchedAt": "2026-11-26T23:45:15Z"
+   "fetchedAt": "2026-12-27T00:36:05Z"
   }
  }
 }

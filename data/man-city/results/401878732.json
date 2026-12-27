@@ -1,0 +1,38 @@
+{
+ "eventId": "401878732",
+ "date": "2026-12-26T20:00:00Z",
+ "opponent": {
+  "name": "Newcastle United",
+  "abbr": "NEW"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Erling Haaland",
+   "assist": "Josko Gvardiol",
+   "minute": "17'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jacob Murphy",
+   "assist": null,
+   "minute": "41'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Jérémy Doku",
+   "assist": "Erling Haaland",
+   "minute": "44'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

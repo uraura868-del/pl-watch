@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:27:13Z",
+ "updatedAt": "2026-12-27T19:38:18Z",
  "players": {
   "111337": {
    "name": "David Button",
@@ -107,7 +107,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "256607": {
    "name": "Florentino",
@@ -125,7 +125,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "301554": {
    "name": "Marcelino Núñez",
@@ -165,13 +165,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "307073": {
    "name": "Kasey McAteer",
    "qid": "Q110086287",
    "career": [],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "308891": {
    "name": "Anis Mehmeti",
@@ -266,7 +266,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "3132863": {
    "name": "Matthew Charles Compton",
@@ -488,7 +488,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "261598": {
    "name": "Zian Flemming",
@@ -506,7 +506,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "269343": {
    "name": "Jack Clarke",
@@ -524,7 +524,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "286347": {
    "name": "Daizen Maeda",
@@ -630,7 +630,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "295370": {
    "name": "Jaden Philogene",
@@ -681,17 +681,6 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
     },
     {
-     "club": "ハル・シティAFC",
-     "clubEn": "Hull City A.F.C.",
-     "start": "2023",
-     "end": null,
-     "apps": null,
-     "national": false,
-     "youth": false,
-     "loan": false,
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
-    },
-    {
      "club": "サッカーイングランドU-21代表",
      "clubEn": "England national under-21 association football team",
      "start": "2023",
@@ -701,9 +690,20 @@
      "youth": true,
      "loan": false,
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
+    },
+    {
+     "club": "ハル・シティAFC",
+     "clubEn": "Hull City A.F.C.",
+     "start": "2023",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "318680": {
    "name": "Fatawu Issahaku",
@@ -809,13 +809,13 @@
      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gha.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "322654": {
    "name": "Emersonn",
    "qid": "Q117089936",
    "career": [],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   },
   "330045": {
    "name": "Sindre Walle Egeli",
@@ -921,7 +921,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
     }
    ],
-   "fetchedAt": "2026-11-27T18:51:51Z"
+   "fetchedAt": "2026-12-27T19:38:18Z"
   }
  }
 }

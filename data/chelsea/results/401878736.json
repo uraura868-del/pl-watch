@@ -1,0 +1,45 @@
+{
+ "eventId": "401878736",
+ "date": "2026-12-27T14:00:00Z",
+ "opponent": {
+  "name": "Coventry City",
+  "abbr": "COV"
+ },
+ "isHome": false,
+ "score": {
+  "us": 3,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "João Pedro",
+   "assist": "Malo Gusto",
+   "minute": "7'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "João Pedro",
+   "assist": "Cole Palmer",
+   "minute": "56'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "João Pedro",
+   "assist": "Morgan Rogers",
+   "minute": "62'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Ephron Mason-Clark",
+   "assist": "Brandon Thomas-Asante",
+   "minute": "76'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

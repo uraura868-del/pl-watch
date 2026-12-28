@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:03:05Z",
+ "updatedAt": "2026-12-28T16:22:34Z",
  "fetchedOk": true,
  "players": [
   {
@@ -8,10 +8,10 @@
    "reasonJa": "Meniscus injury",
    "type": "負傷",
    "since": "2026-09-10",
-   "until": "2026-12-27",
+   "until": "2027-01-02",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-27",
-   "active": false
+   "lastSeen": "2026-12-28",
+   "active": true
   },
   {
    "name": "Brian Brobbey",
@@ -52,10 +52,10 @@
    "reasonJa": "筋肉系の負傷",
    "type": "負傷",
    "since": "2026-11-08",
-   "until": "2026-12-27",
+   "until": null,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-27",
-   "active": false
+   "lastSeen": "2026-12-28",
+   "active": true
   },
   {
    "name": "Granit Xhaka",
@@ -74,10 +74,10 @@
    "reasonJa": "負傷（詳細不明）",
    "type": "負傷",
    "since": "2026-11-26",
-   "until": "2026-12-27",
+   "until": null,
    "firstSeen": "2026-12-27",
-   "lastSeen": "2026-12-27",
-   "active": false
+   "lastSeen": "2026-12-28",
+   "active": true
   }
  ]
 }

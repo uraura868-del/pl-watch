@@ -1,78 +1,11 @@
 {
- "updatedAt": "2026-12-28T06:03:05Z",
+ "updatedAt": "2026-12-28T16:22:34Z",
  "players": {
   "138481": {
    "name": "Simon Moore",
-   "qid": "Q7519380",
-   "career": [
-    {
-     "club": "Brading Town F.C.",
-     "clubEn": "Brading Town F.C.",
-     "start": "2004",
-     "end": "2008",
-     "apps": 49,
-     "national": false,
-     "youth": false,
-     "loan": false,
-     "logo": null
-    },
-    {
-     "club": "ファーンボロFC",
-     "clubEn": "Farnborough F.C.",
-     "start": "2008",
-     "end": "2009",
-     "apps": 0,
-     "national": false,
-     "youth": false,
-     "loan": false,
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/281.png"
-    },
-    {
-     "club": "ブレントフォードFC",
-     "clubEn": "Brentford F.C.",
-     "start": "2009",
-     "end": "2013",
-     "apps": 76,
-     "national": false,
-     "youth": false,
-     "loan": false,
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
-    },
-    {
-     "club": "ベイシンストーク・タウンFC",
-     "clubEn": "Basingstoke Town F.C.",
-     "start": "2010",
-     "end": "2011",
-     "apps": 7,
-     "national": false,
-     "youth": false,
-     "loan": true,
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7162.png"
-    },
-    {
-     "club": "カーディフ・シティFC",
-     "clubEn": "Cardiff City F.C.",
-     "start": "2013",
-     "end": null,
-     "apps": null,
-     "national": false,
-     "youth": false,
-     "loan": false,
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
-    },
-    {
-     "club": "ブリストル・シティFC",
-     "clubEn": "Bristol City F.C.",
-     "start": "2014",
-     "end": "2014",
-     "apps": 11,
-     "national": false,
-     "youth": false,
-     "loan": true,
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
-    }
-   ],
-   "fetchedAt": "2026-11-28T10:14:39Z"
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2026-12-28T16:22:34Z"
   },
   "301449": {
    "name": "Robin Roefs",
@@ -910,7 +843,7 @@
    "name": "Jack Whittaker",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-27T07:03:11Z"
+   "fetchedAt": "2026-12-28T16:22:34Z"
   },
   "288340": {
    "name": "Enzo Le Fée",
@@ -1328,7 +1261,7 @@
    "name": "Trey Ogunsuyi",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-27T07:03:11Z"
+   "fetchedAt": "2026-12-28T16:22:34Z"
   },
   "417825": {
    "name": "Jocelin Ta Bi",
@@ -1352,7 +1285,7 @@
    "name": "Archie Lightfoot",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-27T07:03:11Z"
+   "fetchedAt": "2026-12-28T16:22:34Z"
   }
  }
 }

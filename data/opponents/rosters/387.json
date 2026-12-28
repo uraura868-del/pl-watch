@@ -1,16 +1,9 @@
 {
- "updatedAt": "2026-12-25T10:16:45Z",
+ "updatedAt": "2026-12-28T16:22:34Z",
  "id": "387",
  "name": "Bradford City",
  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
- "manager": {
-  "name": "Michael Duff",
-  "role": "Manager",
-  "nat": "United Kingdom",
-  "natCode": null,
-  "dob": "1978-01-11",
-  "source": "wikidata"
- },
+ "manager": null,
  "players": [
   {
    "id": "190880",
@@ -125,15 +118,9 @@
    "name": "Hayden Matthews",
    "jersey": "14",
    "pos": "D",
-   "photo": "data/photos/39304f7010d324fa.jpg",
+   "photo": null,
    "injuries": [],
-   "dob": "1994-02-10",
-   "nat": "England",
-   "natCode": "GB-ENG",
-   "height": 184,
-   "joined": "2021-07-13",
-   "posInfo": "Goalkeeper",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p169593.png"
+   "photoSrc": null
   },
   {
    "id": "398707",
@@ -185,15 +172,9 @@
    "name": "Adam Phillips",
    "jersey": "8",
    "pos": "M",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167825.png",
+   "photo": null,
    "injuries": [],
-   "dob": "1995-06-11",
-   "nat": "England",
-   "natCode": "GB-ENG",
-   "height": 188,
-   "joined": "2025-07-01",
-   "posInfo": "Goalkeeper",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p167825.png"
+   "photoSrc": null
   },
   {
    "id": "234695",
@@ -218,15 +199,9 @@
    "name": "Tyreik Wright",
    "jersey": "17",
    "pos": "M",
-   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p481283.png",
+   "photo": null,
    "injuries": [],
-   "dob": "2004-12-02",
-   "nat": "England",
-   "natCode": "GB-ENG",
-   "height": 188,
-   "joined": "2023-03-31",
-   "posInfo": "Goalkeeper",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p481283.png"
+   "photoSrc": null
   },
   {
    "id": "350629",
@@ -269,16 +244,9 @@
    "name": "Kayden Jackson",
    "jersey": "19",
    "pos": "F",
-   "photo": "data/photos/66a0f5e4522ad6d1.jpg",
+   "photo": null,
    "injuries": [],
-   "dob": "2001-06-20",
-   "nat": "Senegal",
-   "natCode": "SN",
-   "height": 187,
-   "joined": "2026-08-28",
-   "birthPlace": "Banjul",
-   "posInfo": "Striker",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p517052.png"
+   "photoSrc": null
   },
   {
    "id": "203649",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:10:25Z",
+ "updatedAt": "2026-12-29T17:08:17Z",
  "enabled": true,
  "players": {
   "157933": {
@@ -107,25 +107,25 @@
    "query": "John Egan skills",
    "videos": [
     {
-     "id": "szxjP7noneU",
-     "title": "John Egan's GAA warm-up routine 🏐☘️🔥",
-     "channel": "FAI TV",
-     "publishedAt": "2026-08-26"
-    },
-    {
      "id": "CE2gnFamJ_o",
      "title": "John Egan • Amazing Tackles •  Sheffield United",
      "channel": "Mega Football",
      "publishedAt": "2020-12-07"
     },
     {
-     "id": "zqAAhWbyNjc",
-     "title": "John Egan thumps in Sheffield United's equalizer against Burnley | Premier League | NBC Sports",
-     "channel": "NBC Sports",
-     "publishedAt": "2020-07-05"
+     "id": "szxjP7noneU",
+     "title": "John Egan's GAA warm-up routine 🏐☘️🔥",
+     "channel": "FAI TV",
+     "publishedAt": "2026-08-26"
+    },
+    {
+     "id": "i-_TgLrlOms",
+     "title": "John Egan on his GAA warm-up and honouring the Kerry number 15",
+     "channel": "Indo Sport",
+     "publishedAt": "2026-09-11"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "178051": {
    "name": "Semi Ajayi",
@@ -150,7 +150,7 @@
      "publishedAt": "2025-12-18"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "192929": {
    "name": "Matt Targett",
@@ -175,12 +175,18 @@
      "publishedAt": "2026-09-27"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "210139": {
    "name": "Paddy McNair",
    "query": "Paddy McNair skills",
    "videos": [
+    {
+     "id": "IBnrOZB4Nrw",
+     "title": "Paddy McNair | Defending + Passing | Northern Ireland | EURO 2016",
+     "channel": "GeoScout Soccer",
+     "publishedAt": "2016-05-28"
+    },
     {
      "id": "BxOaYIwAw10",
      "title": "Paddy McNair - Defender Sturdy Wall Manchester United",
@@ -188,19 +194,13 @@
      "publishedAt": "2015-04-22"
     },
     {
-     "id": "Ivonwc74zE0",
-     "title": "What Happened To The Career Of Ex Man Utd Player Paddy McNair? #manchesterunited #premierleague #epl",
-     "channel": "SportsBa11",
-     "publishedAt": "2025-01-24"
-    },
-    {
-     "id": "IBnrOZB4Nrw",
-     "title": "Paddy McNair | Defending + Passing | Northern Ireland | EURO 2016",
-     "channel": "GeoScout Soccer",
-     "publishedAt": "2016-05-28"
+     "id": "myNxbe-ijMk",
+     "title": "Happy Birthday Paddy McNair",
+     "channel": "Northern Ireland",
+     "publishedAt": "2021-04-27"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "231826": {
    "name": "Lewie Coyle",
@@ -213,44 +213,44 @@
      "publishedAt": "2026-05-23"
     },
     {
-     "id": "jNfVSPoSFtc",
-     "title": "Sign Up | Hull City Special, feat. Lewis Coyle, Matt Crooks & Sergej Jakirović",
-     "channel": "TNT Sports Football",
-     "publishedAt": "2026-09-04"
-    },
-    {
      "id": "wZ__lG4dNw0",
      "title": "Alex Cairns & Lewie Coyle visit Garstang Community Primary School",
      "channel": "Fleetwood Town FC",
      "publishedAt": "2019-11-12"
+    },
+    {
+     "id": "Wbt99qei2yE",
+     "title": "Hull Sign Two Right Backs. Josh Emmanuel and Lewie Coyle. Exactly What We Needed!",
+     "channel": "HullCityHub",
+     "publishedAt": "2020-08-10"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "243576": {
    "name": "Ryan Giles",
    "query": "Ryan Giles skills",
    "videos": [
     {
-     "id": "Sx8jH5DZxjI",
-     "title": "Ryan Giles discusses his Hull City redemption",
-     "channel": "The 1904 Club - a Hull City podcast",
-     "publishedAt": "2025-11-06"
+     "id": "gFDOk9aTS9A",
+     "title": "GUESS THE FOOTBALLER with Hull City's Regan Slater & Ryan Giles | Pick The Pro",
+     "channel": "Sky Sports Premier League",
+     "publishedAt": "2026-12-03"
+    },
+    {
+     "id": "0oQgVv4MMaw",
+     "title": "Ryan Giles | Middlesbrough | 2022/23",
+     "channel": "Fr EFL Champ",
+     "publishedAt": "2023-05-30"
     },
     {
      "id": "WpJIoc-RAWc",
      "title": "Ryan Giles is the real deal 🚀 #coyh #ltfc #premierleague #walt #football",
      "channel": "30 Points! Who Gives A Pod",
      "publishedAt": "2023-08-03"
-    },
-    {
-     "id": "Zylxybs4m3E",
-     "title": "Ryan Giles- All Assists For Cardiff City! 💙",
-     "channel": "Bluebirds Hub",
-     "publishedAt": "2022-01-03"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "311173": {
    "name": "Brooke Norton-Cuffy",
@@ -275,7 +275,7 @@
      "publishedAt": "2025-11-18"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "326187": {
    "name": "Charlie Hughes",
@@ -300,7 +300,7 @@
      "publishedAt": "2025-10-30"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "356212": {
    "name": "Nobel Mendy",
@@ -325,7 +325,7 @@
      "publishedAt": "2026-07-12"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "392320": {
    "name": "Lucas Herrington",
@@ -338,19 +338,19 @@
      "publishedAt": "2026-06-29"
     },
     {
-     "id": "1dJCUXImeXM",
-     "title": "Lucas Herrington - Debut for Hull City - 15/08/2026",
-     "channel": "Gambeta 88",
-     "publishedAt": "2026-08-16"
-    },
-    {
      "id": "F_E9lx1Hmo0",
      "title": "Lucas Herrington - Time to Shine",
      "channel": "Brazil Scout Comps",
      "publishedAt": "2025-10-23"
+    },
+    {
+     "id": "1dJCUXImeXM",
+     "title": "Lucas Herrington - Debut for Hull City - 15/08/2026",
+     "channel": "Gambeta 88",
+     "publishedAt": "2026-08-16"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "153613": {
    "name": "Matt Crooks",
@@ -363,29 +363,29 @@
      "publishedAt": "2026-09-04"
     },
     {
-     "id": "1tfIr2YH2Pc",
-     "title": "Training | Crooks First Session at Rockliffe",
-     "channel": "Middlesbrough FC",
-     "publishedAt": "2021-07-26"
+     "id": "VspQhFdu5aw",
+     "title": "The Thomas Crooks Files",
+     "channel": "Moss",
+     "publishedAt": "2026-10-21"
     },
     {
-     "id": "PMdd0sFhoQY",
-     "title": "SOCCER SCHOOL - STATE SOCCER TV Episode 4 - MATT CROOKS",
-     "channel": "State Soccer TV - For Parents & Children",
-     "publishedAt": "2017-05-30"
+     "id": "CQRbFCpDQaQ",
+     "title": "Iowa State commit Audi Crooks is unstoppable 😤 #shorts",
+     "channel": "ESPN",
+     "publishedAt": "2022-12-24"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "194114": {
    "name": "Kieran Dowell",
    "query": "Kieran Dowell skills",
    "videos": [
     {
-     "id": "6q3cMrrpOMw",
-     "title": "KIERAN DOWELL 🔥 | @TOMOWENSUK",
-     "channel": "Tom Owens ",
-     "publishedAt": "2021-08-03"
+     "id": "rrLGh3plV-k",
+     "title": "Kieran Dowell",
+     "channel": "CallumGaming417",
+     "publishedAt": "2025-09-28"
     },
     {
      "id": "42mYqwedI28",
@@ -394,13 +394,13 @@
      "publishedAt": "2025-04-01"
     },
     {
-     "id": "OhbRD-4rBGM",
-     "title": "KIERAN DOWELL a su estilo😎🙌🏻",
-     "channel": "Elcanal de Toledito",
-     "publishedAt": "2021-08-16"
+     "id": "6q3cMrrpOMw",
+     "title": "KIERAN DOWELL 🔥 | @TOMOWENSUK",
+     "channel": "Tom Owens ",
+     "publishedAt": "2021-08-03"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "239750": {
    "name": "Abdülkadir Ömür",
@@ -425,7 +425,7 @@
      "publishedAt": "2022-07-24"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "249851": {
    "name": "Regan Slater",
@@ -450,18 +450,12 @@
      "publishedAt": "2026-08-27"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "270752": {
    "name": "Hidemasa Morita",
    "query": "Hidemasa Morita skills",
    "videos": [
-    {
-     "id": "dL5cUpBQvfc",
-     "title": "Hidemasa Morita | Skills | Sporting | 2026",
-     "channel": "Futbol Transfer",
-     "publishedAt": "2026-02-03"
-    },
     {
      "id": "10O2vl_RXuk",
      "title": "Hidemasa Morita 守田英正 - Complete Midfielder - 2024ᴴᴰ",
@@ -469,38 +463,44 @@
      "publishedAt": "2024-09-16"
     },
     {
-     "id": "-1axn5tAx_8",
-     "title": "Hidemasa Morita 守田英正 has his Japanese class - 2024",
-     "channel": "JM Scout",
-     "publishedAt": "2024-12-13"
+     "id": "dL5cUpBQvfc",
+     "title": "Hidemasa Morita | Skills | Sporting | 2026",
+     "channel": "Futbol Transfer",
+     "publishedAt": "2026-02-03"
+    },
+    {
+     "id": "NkGt5en94E8",
+     "title": "𝘏𝘪𝘥𝘦𝘮𝘢𝘴𝘢 𝘔𝘰𝘳𝘪𝘵𝘢: 𝘛𝘩𝘦 𝘔𝘪𝘥𝘧𝘪𝘦𝘭𝘥 𝘌𝘯𝘨𝘪𝘯𝘦🇯🇵",
+     "channel": "AFC Asian Cup",
+     "publishedAt": "2024-12-29"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "303338": {
    "name": "Lucas Gourna-Douath",
    "query": "Lucas Gourna-Douath skills",
    "videos": [
     {
-     "id": "29LmxjILmlQ",
-     "title": "LUCAS GOURNA-DOUATH ● Best Passes, Tackles & More 🔥",
-     "channel": "FC Red Bull Salzburg",
-     "publishedAt": "2025-02-03"
-    },
-    {
-     "id": "r88WdxLaByM",
-     "title": "Lucas Gourna-Douath ● Welcome to AS Roma 🟡🔴🇫🇷 Best Tackles & Passes",
-     "channel": "SVMM",
-     "publishedAt": "2025-02-03"
-    },
-    {
      "id": "-OgXf5mgx7A",
      "title": "LUCAS GOURNA-DOUATH | The French Maestro",
      "channel": "Le Talent Comps",
      "publishedAt": "2026-08-23"
+    },
+    {
+     "id": "P52ODt5RdDo",
+     "title": "Lucas Gourna-Douath - The Midfielder Commander - 2023ᴴᴰ",
+     "channel": "Brazil Scout ",
+     "publishedAt": "2023-08-11"
+    },
+    {
+     "id": "0lwORdh_cAw",
+     "title": "Welcome To Hull City Lucas Gourna-Douath",
+     "channel": "Hull City Fan Central",
+     "publishedAt": "2026-08-15"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "306055": {
    "name": "Eliot Matazo",
@@ -513,10 +513,10 @@
      "publishedAt": "2022-09-13"
     },
     {
-     "id": "2A-H8Qzdxb8",
-     "title": "In the steps of... Eliot Matazo - #Time2Rise​ - AS MONACO",
-     "channel": "AS MONACO",
-     "publishedAt": "2021-04-19"
+     "id": "7_58khJMRVw",
+     "title": "Eliot Matazo skills stir #football #footnews #shortshigh #Monaco #eliotmatazo #shortsyoutube #shorts",
+     "channel": "ZOUM PRINCE 🤴",
+     "publishedAt": "2023-08-22"
     },
     {
      "id": "y1wZfWnmrBY",
@@ -525,7 +525,7 @@
      "publishedAt": "2023-06-10"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "308216": {
    "name": "Darko Gyabi",
@@ -544,13 +544,13 @@
      "publishedAt": "2020-11-21"
     },
     {
-     "id": "TW4zvC0U-E4",
-     "title": "DARKO GYABI | Welcome To Leeds 2022 🔵🟡  (HD)",
-     "channel": "WorldOfFootballHD",
-     "publishedAt": "2022-06-25"
+     "id": "iMfLGJ_yk98",
+     "title": "Speed mechanics & linear change of direction for football with Darko Gyabi",
+     "channel": "Built Not Born",
+     "publishedAt": "2020-06-19"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "310599": {
    "name": "Tim Iroegbunam",
@@ -575,7 +575,7 @@
      "publishedAt": "2023-01-08"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "328740": {
    "name": "Óscar Zambrano",
@@ -588,19 +588,19 @@
      "publishedAt": "2023-08-14"
     },
     {
-     "id": "0g-ZGwodvrs",
-     "title": "Why Hull City Want to Sign Oscar Zambrano!",
-     "channel": "Tigers Television",
-     "publishedAt": "2024-08-05"
-    },
-    {
      "id": "ZsLv-RemIB4",
      "title": "Oscar Zambrano - The future of Ecuador 🇪🇨  #zambrano #ecuador #shorts",
      "channel": "GOOL",
      "publishedAt": "2023-11-18"
+    },
+    {
+     "id": "0g-ZGwodvrs",
+     "title": "Why Hull City Want to Sign Oscar Zambrano!",
+     "channel": "Tigers Television",
+     "publishedAt": "2024-08-05"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-29T17:08:17Z"
   },
   "354149": {
    "name": "Jens Hjerto Dahl",

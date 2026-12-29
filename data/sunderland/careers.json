@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-29T17:08:17Z",
+ "updatedAt": "2026-12-29T23:27:24Z",
  "players": {
   "138481": {
    "name": "Simon Moore",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-28T16:22:34Z"
+   "fetchedAt": "2026-12-29T23:27:24Z"
   },
   "301449": {
    "name": "Robin Roefs",
@@ -843,7 +843,7 @@
    "name": "Jack Whittaker",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-28T16:22:34Z"
+   "fetchedAt": "2026-12-29T23:27:24Z"
   },
   "288340": {
    "name": "Enzo Le Fée",
@@ -924,9 +924,9 @@
   },
   "3111010": {
    "name": "Tom Proctor",
-   "qid": "Q141915569",
+   "qid": null,
    "career": [],
-   "fetchedAt": "2026-11-29T17:42:38Z"
+   "fetchedAt": "2026-12-29T23:27:24Z"
   },
   "48106": {
    "name": "Juan Angulo",
@@ -1261,7 +1261,7 @@
    "name": "Trey Ogunsuyi",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-28T16:22:34Z"
+   "fetchedAt": "2026-12-29T23:27:24Z"
   },
   "417825": {
    "name": "Jocelin Ta Bi",
@@ -1285,7 +1285,7 @@
    "name": "Archie Lightfoot",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-28T16:22:34Z"
+   "fetchedAt": "2026-12-29T23:27:24Z"
   }
  }
 }

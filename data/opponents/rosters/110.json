@@ -1,0 +1,313 @@
+{
+ "updatedAt": "2026-12-29T23:27:24Z",
+ "id": "110",
+ "name": "Internazionale",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+ "manager": {
+  "name": "Cristian Chivu",
+  "role": "Manager",
+  "nat": "Romania",
+  "natCode": null,
+  "dob": "1980-10-26",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "181322",
+   "name": "Raffaele Di Gennaro",
+   "jersey": "12",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "181836",
+   "name": "Ivan Provedel",
+   "jersey": "49",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "240533",
+   "name": "Josep Martínez",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "400734",
+   "name": "Alain Taho",
+   "jersey": "40",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "157974",
+   "name": "John Stones",
+   "jersey": "6",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "194748",
+   "name": "Federico Dimarco",
+   "jersey": "32",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "214562",
+   "name": "Manuel Akanji",
+   "jersey": "25",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "215378",
+   "name": "Benjamin Pavard",
+   "jersey": "28",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "249280",
+   "name": "Alessandro Bastoni",
+   "jersey": "95",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "266660",
+   "name": "Yann Bisseck",
+   "jersey": "31",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "267711",
+   "name": "Djed Spence",
+   "jersey": "99",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "271769",
+   "name": "Carlos Augusto",
+   "jersey": "30",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "384534",
+   "name": "Leon Jakirovic",
+   "jersey": "51",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "387837",
+   "name": "Francesco Stante",
+   "jersey": "45",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "403808",
+   "name": "Leonardo Bovio",
+   "jersey": "46",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "412245",
+   "name": "Mattia Marello",
+   "jersey": "54",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "147625",
+   "name": "Henrikh Mkhitaryan",
+   "jersey": "22",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "170785",
+   "name": "Hakan Çalhanoglu",
+   "jersey": "20",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "177782",
+   "name": "Piotr Zielinski",
+   "jersey": "7",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "190257",
+   "name": "Curtis Jones",
+   "jersey": "21",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "204441",
+   "name": "Nicolò Barella",
+   "jersey": "23",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "240109",
+   "name": "Aleksandar Stankovic",
+   "jersey": "5",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "319167",
+   "name": "Andy Diouf",
+   "jersey": "17",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "341494",
+   "name": "Petar Sucic",
+   "jersey": "8",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "409052",
+   "name": "Leonardo Bovo",
+   "jersey": "44",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "217331",
+   "name": "Marcus Thuram",
+   "jersey": "9",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "219713",
+   "name": "Lautaro Martínez",
+   "jersey": "10",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "286369",
+   "name": "Luis Henrique",
+   "jersey": "11",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "309185",
+   "name": "Ange-Yoan Bonny",
+   "jersey": "14",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "362674",
+   "name": "Pio Esposito",
+   "jersey": "94",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "402778",
+   "name": "Matteo Lavelli",
+   "jersey": "53",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "409051",
+   "name": "Mattia Mosconi",
+   "jersey": "48",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "410613",
+   "name": "Jamal Iddrissou",
+   "jersey": "52",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

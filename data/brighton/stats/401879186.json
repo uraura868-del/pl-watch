@@ -1,0 +1,78 @@
+{
+ "eventId": "401879186",
+ "date": "2026-12-29T19:30:00Z",
+ "opponent": {
+  "name": "Tottenham Hotspur",
+  "abbr": "TOT"
+ },
+ "ht": {
+  "us": {
+   "shots": 11,
+   "onTarget": 2,
+   "offTarget": 4,
+   "blocked": 5,
+   "corners": 4,
+   "fouls": 16,
+   "offsides": 0,
+   "yellow": 2,
+   "red": 0
+  },
+  "opp": {
+   "shots": 1,
+   "onTarget": 0,
+   "offTarget": 0,
+   "blocked": 1,
+   "corners": 0,
+   "fouls": 10,
+   "offsides": 0,
+   "yellow": 2,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 14,
+   "onTarget": 3,
+   "offTarget": 5,
+   "blocked": 6,
+   "corners": 4,
+   "fouls": 35,
+   "offsides": 1,
+   "yellow": 4,
+   "red": 0,
+   "possession": "46.5",
+   "passesAccurate": "321",
+   "passes": "416",
+   "passAcc": "0.8",
+   "crossesAccurate": "3",
+   "crosses": "21",
+   "tacklesWon": "21",
+   "tackles": "31",
+   "interceptions": "15",
+   "clearances": "20"
+  },
+  "opp": {
+   "shots": 8,
+   "onTarget": 2,
+   "offTarget": 3,
+   "blocked": 3,
+   "corners": 3,
+   "fouls": 12,
+   "offsides": 2,
+   "yellow": 4,
+   "red": 0,
+   "possession": "53.5",
+   "passesAccurate": "399",
+   "passes": "492",
+   "passAcc": "0.8",
+   "crossesAccurate": "1",
+   "crosses": "10",
+   "tacklesWon": "7",
+   "tackles": "14",
+   "interceptions": "10",
+   "clearances": "27"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

@@ -1,0 +1,31 @@
+{
+ "eventId": "401879186",
+ "date": "2026-12-29T19:30:00Z",
+ "opponent": {
+  "name": "Tottenham Hotspur",
+  "abbr": "TOT"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Omar Marmoush",
+   "assist": "Mathys Tel",
+   "minute": "4'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Charalambos Kostoulas",
+   "assist": "Pascal Gross",
+   "minute": "33'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

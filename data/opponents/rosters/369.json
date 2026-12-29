@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:45:36Z",
+ "updatedAt": "2026-12-29T01:00:11Z",
  "id": "369",
  "name": "Middlesbrough",
  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
@@ -86,7 +86,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 182,
-   "joined": "2025-08-24",
+   "joined": "2022-07-01",
    "posInfo": "Right Full Back",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p232356.png"
   },
@@ -136,6 +136,15 @@
    "id": "359542",
    "name": "Max Arfsten",
    "jersey": "17",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "388528",
+   "name": "George Mccormick",
+   "jersey": "40",
    "pos": "D",
    "photo": null,
    "injuries": [],

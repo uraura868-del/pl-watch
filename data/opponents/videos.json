@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:01:56Z",
+ "updatedAt": "2026-12-30T14:05:27Z",
  "enabled": true,
  "players": {
   "336794": {
@@ -30849,16 +30849,16 @@
    "query": "Simon Elisor skills",
    "videos": [
     {
-     "id": "MzZBU2oUe8w",
-     "title": "Simon Elisor - FC Villefranche | 2021/2022",
-     "channel": "Le Talent Comps",
-     "publishedAt": "2022-06-08"
-    },
-    {
      "id": "ZDG313Cppes",
      "title": "ELISOR Este Cel Mai Bun SUPERSUB din Superliga! 🔄🔥",
      "channel": "Superliga România",
      "publishedAt": "2026-10-15"
+    },
+    {
+     "id": "MzZBU2oUe8w",
+     "title": "Simon Elisor - FC Villefranche | 2021/2022",
+     "channel": "Le Talent Comps",
+     "publishedAt": "2022-06-08"
     },
     {
      "id": "Q2dLRJdRe8M",
@@ -30867,7 +30867,7 @@
      "publishedAt": "2024-08-30"
     }
    ],
-   "fetchedAt": "2026-11-29T08:39:03Z"
+   "fetchedAt": "2026-12-30T14:05:27Z"
   },
   "289724": {
    "name": "Stefan Baiaram",

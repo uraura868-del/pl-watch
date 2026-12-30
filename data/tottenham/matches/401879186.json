@@ -36,7 +36,7 @@
     "pos": "G",
     "starter": true,
     "place": "1",
-    "photo": null
+    "photo": "data/photos/1205a524b0c9e7e1.jpg"
    },
    {
     "id": "296512",
@@ -45,7 +45,7 @@
     "pos": "CD-L",
     "starter": true,
     "place": "6",
-    "photo": null
+    "photo": "data/photos/531a27d3d54bd0bf.jpg"
    },
    {
     "id": "282583",
@@ -54,7 +54,7 @@
     "pos": "CD-R",
     "starter": true,
     "place": "5",
-    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/282583.png"
+    "photo": "data/photos/756bb8521e29b6f9.jpg"
    },
    {
     "id": "104943",
@@ -63,7 +63,7 @@
     "pos": "LB",
     "starter": true,
     "place": "3",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p122798.png"
    },
    {
     "id": "328050",
@@ -72,7 +72,7 @@
     "pos": "RB",
     "starter": true,
     "place": "2",
-    "photo": null
+    "photo": "data/photos/f14be8ced7893d71.jpg"
    },
    {
     "id": "356379",
@@ -81,7 +81,7 @@
     "pos": "AM",
     "starter": true,
     "place": "10",
-    "photo": null
+    "photo": "data/photos/bf5eb59a75b94f55.jpg"
    },
    {
     "id": "346820",
@@ -90,7 +90,7 @@
     "pos": "LM",
     "starter": true,
     "place": "4",
-    "photo": null
+    "photo": "data/photos/9361ed0dc8be05ad.jpg"
    },
    {
     "id": "266696",
@@ -99,7 +99,7 @@
     "pos": "RM",
     "starter": true,
     "place": "8",
-    "photo": null
+    "photo": "data/photos/26d206721a689748.jpg"
    },
    {
     "id": "303745",
@@ -108,7 +108,7 @@
     "pos": "F",
     "starter": true,
     "place": "9",
-    "photo": null
+    "photo": "data/photos/45d893bffe4ad499.jpg"
    },
    {
     "id": "325042",
@@ -117,7 +117,7 @@
     "pos": "AM-L",
     "starter": true,
     "place": "11",
-    "photo": null
+    "photo": "data/photos/a873fab670b3591b.jpg"
    },
    {
     "id": "268533",
@@ -126,7 +126,7 @@
     "pos": "AM-R",
     "starter": true,
     "place": "7",
-    "photo": null
+    "photo": "data/photos/24a2ddf21d388e59.jpg"
    }
   ],
   "bench": [
@@ -137,7 +137,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/9b72439f49f83365.jpg"
    },
    {
     "id": "395939",
@@ -146,7 +146,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p611917.png"
    },
    {
     "id": "233945",
@@ -155,7 +155,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/233945.png"
+    "photo": "data/photos/ae40501b45cc446c.jpg"
    },
    {
     "id": "194115",
@@ -164,7 +164,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/377e76f4aeb915d0.jpg"
    },
    {
     "id": "215772",
@@ -173,7 +173,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/96537c5f670c01be.jpg"
    },
    {
     "id": "359158",
@@ -182,7 +182,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p536108.png"
    },
    {
     "id": "194450",
@@ -191,7 +191,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/fb35757fdc0de07c.jpg"
    },
    {
     "id": "6327",
@@ -200,7 +200,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/d2b5784857f8d72a.jpg"
    },
    {
     "id": "272695",
@@ -209,7 +209,7 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/d89470e2ed061ff8.jpg"
    }
   ]
  },
@@ -248,7 +248,8 @@
     "pos": "G",
     "starter": true,
     "place": "1",
-    "photo": null
+    "photo": "data/photos/15de637778b9902f.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p489639.png"
    },
    {
     "id": "246771",
@@ -257,7 +258,8 @@
     "pos": "CD-L",
     "starter": true,
     "place": "6",
-    "photo": null
+    "photo": "data/photos/e6b8cb47520cf4b3.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p222694.png"
    },
    {
     "id": "364962",
@@ -266,7 +268,8 @@
     "pos": "CD-R",
     "starter": true,
     "place": "5",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p610799.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p610799.png"
    },
    {
     "id": "306033",
@@ -275,7 +278,8 @@
     "pos": "LB",
     "starter": true,
     "place": "3",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p512123.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p512123.png"
    },
    {
     "id": "238318",
@@ -293,7 +297,8 @@
     "pos": "AM",
     "starter": true,
     "place": "10",
-    "photo": null
+    "photo": "data/photos/862bfabd30d5184c.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p532529.png"
    },
    {
     "id": "387489",
@@ -302,7 +307,8 @@
     "pos": "LM",
     "starter": true,
     "place": "4",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p592984.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p592984.png"
    },
    {
     "id": "132659",
@@ -320,7 +326,8 @@
     "pos": "F",
     "starter": true,
     "place": "9",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p647850.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p647850.png"
    },
    {
     "id": "301327",
@@ -329,7 +336,8 @@
     "pos": "AM-L",
     "starter": true,
     "place": "11",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p465730.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p465730.png"
    },
    {
     "id": "192278",
@@ -338,7 +346,8 @@
     "pos": "AM-R",
     "starter": true,
     "place": "7",
-    "photo": null
+    "photo": "data/photos/f83e97a028bc383a.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p514254.png"
    }
   ],
   "bench": [
@@ -349,7 +358,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p451490.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p451490.png"
    },
    {
     "id": "282186",
@@ -358,7 +368,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/a4ac7503c14fbbe0.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p467779.png"
    },
    {
     "id": "111114",
@@ -367,7 +378,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/eb7d9539ffafb343.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p49262.png"
    },
    {
     "id": "359400",
@@ -376,7 +388,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/5b6941a9751c8705.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p612855.png"
    },
    {
     "id": "304242",
@@ -385,7 +398,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/9f91f3f2517b16e8.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p509416.png"
    },
    {
     "id": "278061",
@@ -394,7 +408,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/e6a0ee0fcf700bff.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p463067.png"
    },
    {
     "id": "348787",
@@ -403,7 +418,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/b47875d97203bccd.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p592031.png"
    },
    {
     "id": "289942",
@@ -412,7 +428,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p454490.png",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p454490.png"
    },
    {
     "id": "261087",
@@ -421,7 +438,8 @@
     "pos": "SUB",
     "starter": false,
     "place": "0",
-    "photo": null
+    "photo": "data/photos/0ff7f01101eec7c7.jpg",
+    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p219249.png"
    }
   ]
  },
@@ -431,7 +449,7 @@
    "name": "Tosin Adarabioyo",
    "jersey": "4",
    "pos": "D",
-   "photo": null,
+   "photo": "data/photos/2219b068812076c1.jpg",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -441,7 +459,7 @@
    "name": "Xavi Simons",
    "jersey": "7",
    "pos": "M",
-   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/332962.png",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p493362.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -451,7 +469,7 @@
    "name": "Richarlison",
    "jersey": "9",
    "pos": "F",
-   "photo": null,
+   "photo": "data/photos/796564e317b9981d.jpg",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -461,7 +479,7 @@
    "name": "Sandro Tonali",
    "jersey": "16",
    "pos": "M",
-   "photo": null,
+   "photo": "data/photos/dc792f8645a0294d.jpg",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -471,7 +489,7 @@
    "name": "Sávio",
    "jersey": "17",
    "pos": "F",
-   "photo": null,
+   "photo": "data/photos/a910734982197f12.jpg",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -481,7 +499,7 @@
    "name": "Mohammed Kudus",
    "jersey": "20",
    "pos": "M",
-   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/266599.png",
+   "photo": "data/photos/27606f29b56654e7.jpg",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -491,7 +509,7 @@
    "name": "Mykhailo Mudryk",
    "jersey": "27",
    "pos": "M",
-   "photo": null,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p465920.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -501,7 +519,7 @@
    "name": "Wilson Odobert",
    "jersey": "28",
    "pos": "F",
-   "photo": null,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p550839.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -511,7 +529,7 @@
    "name": "Martin Dúbravka",
    "jersey": "39",
    "pos": "G",
-   "photo": null,
+   "photo": "data/photos/76f8367c156bba1b.jpg",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -521,7 +539,7 @@
    "name": "Brandon Austin",
    "jersey": "40",
    "pos": "G",
-   "photo": null,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p214572.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -531,7 +549,7 @@
    "name": "Jacob Knightbridge",
    "jersey": "51",
    "pos": "G",
-   "photo": null,
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p496177.png",
    "type": "理由不明",
    "reason": "",
    "source": "none"
@@ -541,7 +559,7 @@
    "name": "Callum Olusesi",
    "jersey": "52",
    "pos": "M",
-   "photo": null,
+   "photo": "data/photos/32b23ab3d5814238.jpg",
    "type": "理由不明",
    "reason": "",
    "source": "none"

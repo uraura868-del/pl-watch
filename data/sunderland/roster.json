@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:05:27Z",
+ "updatedAt": "2026-12-30T23:48:29Z",
  "manager": {
   "name": "Régis Le Bris",
   "role": "Manager",
@@ -227,6 +227,15 @@
    "photoSrc": null
   },
   {
+   "id": "3111012",
+   "name": "Ben Kindon",
+   "jersey": "58",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
    "id": "149981",
    "name": "Granit Xhaka",
    "jersey": "34",
@@ -390,7 +399,7 @@
    "id": "48106",
    "name": "Juan Angulo",
    "jersey": "50",
-   "pos": "D",
+   "pos": "F",
    "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p661313.png",
    "injuries": [],
    "dob": "2008-01-12",

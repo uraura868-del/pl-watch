@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:05:27Z",
+ "updatedAt": "2026-12-30T23:48:29Z",
  "fixtures": [
   {
    "eventId": "401879322",
@@ -494,12 +494,12 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
    },
    "venue": "Old Trafford",
-   "status": "scheduled",
+   "status": "played",
    "league": "eng.1",
    "compShort": "PL",
-   "hasStats": false,
-   "hasResult": false,
-   "hasLineup": false
+   "hasStats": true,
+   "hasResult": true,
+   "hasLineup": true
   },
   {
    "eventId": "401878728",

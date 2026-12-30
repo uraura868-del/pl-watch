@@ -1,0 +1,51 @@
+{
+ "eventId": "401879187",
+ "date": "2026-12-30T19:30:00Z",
+ "opponent": {
+  "name": "Nottingham Forest",
+  "abbr": "NFO"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Harvey Barnes",
+   "assist": null,
+   "minute": "10'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Harvey Barnes",
+   "assist": "Malick Thiaw",
+   "minute": "20'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Liam Delap",
+   "assist": null,
+   "minute": "49'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Morgan Gibbs-White",
+   "assist": null,
+   "minute": "62'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "us",
+   "name": "Dan Burn",
+   "minute": "90'+3'"
+  }
+ ],
+ "source": "ESPN"
+}

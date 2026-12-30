@@ -1,0 +1,307 @@
+{
+ "updatedAt": "2026-12-30T23:48:29Z",
+ "id": "132",
+ "name": "Bayern Munich",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+ "manager": {
+  "name": "Vincent Kompany",
+  "role": "Manager",
+  "nat": "Belgium",
+  "natCode": null,
+  "dob": "1986-04-10",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "84774",
+   "name": "Manuel Neuer",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "113733",
+   "name": "Sven Ulreich",
+   "jersey": "26",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "323790",
+   "name": "Jonas Urbig",
+   "jersey": "40",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "409827",
+   "name": "Jannis Bärtl",
+   "jersey": "35",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3110056",
+   "name": "David Podar-Stiube",
+   "jersey": "38",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "97111",
+   "name": "Hiroki Ito",
+   "jersey": "21",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "120829",
+   "name": "Nathaniel Brown",
+   "jersey": "11",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "157688",
+   "name": "Kim Min-Jae",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "188052",
+   "name": "Jonathan Tah",
+   "jersey": "4",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "222793",
+   "name": "Dayot Upamecano",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "236721",
+   "name": "Alphonso Davies",
+   "jersey": "19",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p464353.png",
+   "injuries": [],
+   "dob": "2003-09-03",
+   "nat": "England",
+   "natCode": "GB-ENG",
+   "height": 190,
+   "joined": "2021-03-09",
+   "birthPlace": "Liverpool",
+   "posInfo": "Goalkeeper",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p464353.png"
+  },
+  {
+   "id": "276329",
+   "name": "Josip Stanisic",
+   "jersey": "44",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "287225",
+   "name": "Sacha Boey",
+   "jersey": "23",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "405586",
+   "name": "Cassiano Kiala",
+   "jersey": "30",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "169189",
+   "name": "Konrad Laimer",
+   "jersey": "27",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "190161",
+   "name": "Joshua Kimmich",
+   "jersey": "6",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "286831",
+   "name": "Michael Olise",
+   "jersey": "17",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "303821",
+   "name": "Jamal Musiala",
+   "jersey": "10",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "304572",
+   "name": "Ismael Saibari",
+   "jersey": "34",
+   "pos": "M",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/304572.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/304572.png"
+  },
+  {
+   "id": "324660",
+   "name": "Tom Bischof",
+   "jersey": "8",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "359370",
+   "name": "Aleksandar Pavlovic",
+   "jersey": "45",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "402841",
+   "name": "Lennart Karl",
+   "jersey": "42",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "405585",
+   "name": "David Daiber",
+   "jersey": "47",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "409016",
+   "name": "Bara Sapoko Ndiaye",
+   "jersey": "39",
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p718875.png",
+   "injuries": [],
+   "dob": "2008-01-06",
+   "nat": "Senegal",
+   "natCode": "SN",
+   "joined": "2026-05-02",
+   "posInfo": "Defender",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p718875.png"
+  },
+  {
+   "id": "417373",
+   "name": "Maycon Cardozo",
+   "jersey": "49",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "142200",
+   "name": "Harry Kane",
+   "jersey": "9",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "178980",
+   "name": "Serge Gnabry",
+   "jersey": "7",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "257390",
+   "name": "Luis Díaz",
+   "jersey": "14",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "422013",
+   "name": "Bastian Assomo",
+   "jersey": "33",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3104145",
+   "name": "Noah Codjo-Evora",
+   "jersey": "36",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3104151",
+   "name": "Tim Binder",
+   "jersey": "46",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

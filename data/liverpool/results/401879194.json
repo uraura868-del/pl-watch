@@ -1,0 +1,72 @@
+{
+ "eventId": "401879194",
+ "date": "2026-12-30T20:15:00Z",
+ "opponent": {
+  "name": "Aston Villa",
+  "abbr": "AVL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 5,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Pau Torres",
+   "assist": null,
+   "minute": "21'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "John McGinn",
+   "assist": null,
+   "minute": "26'",
+   "kind": "pen"
+  },
+  {
+   "side": "us",
+   "scorer": "Trey Nyoni",
+   "assist": "Florian Wirtz",
+   "minute": "45'+8'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Alexis Mac Allister",
+   "assist": "Dominik Szoboszlai",
+   "minute": "62'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Federico Chiesa",
+   "assist": null,
+   "minute": "71'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Lewis Koumas",
+   "assist": "Florian Wirtz",
+   "minute": "87'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Florian Wirtz",
+   "assist": "Dominik Szoboszlai",
+   "minute": "89'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "Tyrone Mings",
+   "minute": "40'"
+  }
+ ],
+ "source": "ESPN"
+}

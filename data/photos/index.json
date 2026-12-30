@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:05:27Z",
+ "updatedAt": "2026-12-30T23:48:29Z",
  "size": 256,
  "photos": {
   "https://img.a.transfermarkt.technology/portrait/medium/34130-1688121718.jpg?lm=4711": {
@@ -6085,6 +6085,12 @@
    "face": true,
    "src": "https://a.espncdn.com/i/headshots/soccer/players/full/293236.png",
    "fetchedAt": "2026-12-17T02:16:15Z"
+  },
+  "https://resources.premierleague.com/premierleague/photos/players/250x250/p153366.png": {
+   "file": "0f17d3f95200243f.jpg",
+   "face": true,
+   "src": "https://resources.premierleague.com/premierleague/photos/players/250x250/p153366.png",
+   "fetchedAt": "2026-12-30T23:48:29Z"
   }
  }
 }

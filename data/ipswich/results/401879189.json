@@ -1,0 +1,45 @@
+{
+ "eventId": "401879189",
+ "date": "2026-12-30T20:15:00Z",
+ "opponent": {
+  "name": "Chelsea",
+  "abbr": "CHE"
+ },
+ "isHome": true,
+ "score": {
+  "us": 0,
+  "opp": 4
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Moisés Caicedo",
+   "assist": "Malo Gusto",
+   "minute": "37'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Moisés Caicedo",
+   "assist": "Morgan Rogers",
+   "minute": "50'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Morgan Rogers",
+   "assist": "Romeo Lavia",
+   "minute": "78'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "João Pedro",
+   "assist": null,
+   "minute": "83'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

@@ -1,0 +1,51 @@
+{
+ "eventId": "401878730",
+ "date": "2026-12-30T19:30:00Z",
+ "opponent": {
+  "name": "Coventry City",
+  "abbr": "COV"
+ },
+ "isHome": false,
+ "score": {
+  "us": 3,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Jaidon Anthony",
+   "assist": "Igor Thiago",
+   "minute": "5'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Jack Rudoni",
+   "assist": "Milan van Ewijk",
+   "minute": "27'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Igor Thiago",
+   "assist": null,
+   "minute": "45'",
+   "kind": "pen"
+  },
+  {
+   "side": "us",
+   "scorer": "Fábio Carvalho",
+   "assist": null,
+   "minute": "87'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "opp",
+   "name": "Frank Onyeka",
+   "minute": "66'"
+  }
+ ],
+ "source": "ESPN"
+}

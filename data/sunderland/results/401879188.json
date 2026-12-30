@@ -1,0 +1,31 @@
+{
+ "eventId": "401879188",
+ "date": "2026-12-30T19:30:00Z",
+ "opponent": {
+  "name": "Manchester United",
+  "abbr": "MAN"
+ },
+ "isHome": false,
+ "score": {
+  "us": 0,
+  "opp": 2
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Marcus Rashford",
+   "assist": "Bryan Mbeumo",
+   "minute": "2'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Bruno Fernandes",
+   "assist": "Marcus Rashford",
+   "minute": "67'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

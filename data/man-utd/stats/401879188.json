@@ -1,0 +1,78 @@
+{
+ "eventId": "401879188",
+ "date": "2026-12-30T19:30:00Z",
+ "opponent": {
+  "name": "Sunderland",
+  "abbr": "SUN"
+ },
+ "ht": {
+  "us": {
+   "shots": 0,
+   "onTarget": 0,
+   "offTarget": 0,
+   "blocked": 0,
+   "corners": 0,
+   "fouls": 16,
+   "offsides": 0,
+   "yellow": 2,
+   "red": 0
+  },
+  "opp": {
+   "shots": 2,
+   "onTarget": 0,
+   "offTarget": 2,
+   "blocked": 0,
+   "corners": 2,
+   "fouls": 15,
+   "offsides": 3,
+   "yellow": 1,
+   "red": 0
+  }
+ },
+ "ft": {
+  "us": {
+   "shots": 5,
+   "onTarget": 1,
+   "offTarget": 3,
+   "blocked": 1,
+   "corners": 1,
+   "fouls": 30,
+   "offsides": 0,
+   "yellow": 5,
+   "red": 0,
+   "possession": "58.9",
+   "passesAccurate": "458",
+   "passes": "535",
+   "passAcc": "0.9",
+   "crossesAccurate": "2",
+   "crosses": "11",
+   "tacklesWon": "11",
+   "tackles": "15",
+   "interceptions": "7",
+   "clearances": "30"
+  },
+  "opp": {
+   "shots": 6,
+   "onTarget": 0,
+   "offTarget": 4,
+   "blocked": 2,
+   "corners": 5,
+   "fouls": 25,
+   "offsides": 3,
+   "yellow": 2,
+   "red": 0,
+   "possession": "41.1",
+   "passesAccurate": "287",
+   "passes": "357",
+   "passAcc": "0.8",
+   "crossesAccurate": "4",
+   "crosses": "21",
+   "tacklesWon": "11",
+   "tackles": "17",
+   "interceptions": "7",
+   "clearances": "18"
+  }
+ },
+ "source": "ESPN",
+ "note": "得点・PK・セーブ数は含めていません。シュート数はゴールになったものを除いた数です。"
+}

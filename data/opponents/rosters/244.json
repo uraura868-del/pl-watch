@@ -1,0 +1,350 @@
+{
+ "updatedAt": "2026-12-30T23:48:29Z",
+ "id": "244",
+ "name": "Real Betis",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+ "manager": {
+  "name": "Manuel Pellegrini",
+  "role": "Manager",
+  "nat": "Chile",
+  "natCode": null,
+  "dob": "1953-09-16",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "279660",
+   "name": "Diego Conde",
+   "jersey": "13",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "283892",
+   "name": "Álvaro Valles",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "390091",
+   "name": "Manu González",
+   "jersey": "31",
+   "pos": "G",
+   "photo": "data/photos/98457564eba3a310.jpg",
+   "injuries": [],
+   "dob": "2002-01-03",
+   "nat": "Spain",
+   "natCode": "ES",
+   "height": 189,
+   "joined": "2026-08-26",
+   "birthPlace": "La Coruña",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p465694.png"
+  },
+  {
+   "id": "394885",
+   "name": "Álvaro De Pablo",
+   "jersey": "40",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "401421",
+   "name": "Alejandro Postigo",
+   "jersey": "51",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3122028",
+   "name": "Yan Zhuravskyi",
+   "jersey": "30",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "145078",
+   "name": "Marc Bartra",
+   "jersey": "5",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "178978",
+   "name": "Héctor Bellerín",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "181530",
+   "name": "Diego Llorente",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "213050",
+   "name": "Fran García",
+   "jersey": "11",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p551466.png",
+   "injuries": [],
+   "dob": "2004-03-24",
+   "nat": "Spain",
+   "natCode": "ES",
+   "height": 182,
+   "joined": "2026-08-03",
+   "birthPlace": "Madrid",
+   "posInfo": "Left/Centre/Right Winger",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p551466.png"
+  },
+  {
+   "id": "269655",
+   "name": "Junior Firpo",
+   "jersey": "23",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "301526",
+   "name": "Natan",
+   "jersey": "4",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "336480",
+   "name": "Valentín Gómez",
+   "jersey": "16",
+   "pos": "D",
+   "photo": "data/photos/f83e97a028bc383a.jpg",
+   "injuries": [],
+   "dob": "2003-03-27",
+   "nat": "Paraguay",
+   "natCode": "PY",
+   "height": 185,
+   "joined": "2025-01-01",
+   "birthPlace": "San Juan Bautista",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p514254.png"
+  },
+  {
+   "id": "395941",
+   "name": "Ángel Ortiz",
+   "jersey": "12",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "70224",
+   "name": "Rodrigo Riquelme",
+   "jersey": "17",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "143564",
+   "name": "Isco",
+   "jersey": "22",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "202717",
+   "name": "Dani Ceballos",
+   "jersey": "25",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "207343",
+   "name": "Giovani Lo Celso",
+   "jersey": "20",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "227714",
+   "name": "Pablo Fornals",
+   "jersey": "8",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "242008",
+   "name": "Marc Roca",
+   "jersey": "21",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "283827",
+   "name": "Álvaro Fidalgo",
+   "jersey": "15",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "322908",
+   "name": "Nelson Deossa",
+   "jersey": "18",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "359912",
+   "name": "Facundo Bernal",
+   "jersey": "6",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "371605",
+   "name": "Iván Corralejo",
+   "jersey": "50",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3115980",
+   "name": "Ricardo Fúnez Gómez",
+   "jersey": "37",
+   "pos": "M",
+   "photo": "data/photos/f83e97a028bc383a.jpg",
+   "injuries": [],
+   "dob": "2003-03-27",
+   "nat": "Paraguay",
+   "natCode": "PY",
+   "height": 185,
+   "joined": "2025-01-01",
+   "birthPlace": "San Juan Bautista",
+   "posInfo": "Central Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p514254.png"
+  },
+  {
+   "id": "268601",
+   "name": "Aitor Ruibal",
+   "jersey": "24",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "279790",
+   "name": "Troy Parrott",
+   "jersey": "19",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "281558",
+   "name": "Antony",
+   "jersey": "7",
+   "pos": "F",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/281558.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/281558.png"
+  },
+  {
+   "id": "292222",
+   "name": "Iker Losada",
+   "jersey": "14",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "300912",
+   "name": "Abde Ezzalzouli",
+   "jersey": "10",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "336809",
+   "name": "Cucho Hernández",
+   "jersey": "9",
+   "pos": "F",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/336809.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/336809.png"
+  },
+  {
+   "id": "411284",
+   "name": "José Morante",
+   "jersey": "27",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "418014",
+   "name": "Rodrigo Marina",
+   "jersey": "29",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3115993",
+   "name": "Borja Alonso Cabrera",
+   "jersey": "39",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

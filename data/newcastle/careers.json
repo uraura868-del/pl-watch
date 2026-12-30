@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:05:27Z",
+ "updatedAt": "2026-12-30T23:48:29Z",
  "players": {
   "141705": {
    "name": "Mark Gillespie",
@@ -1163,81 +1163,675 @@
   },
   "259517": {
    "name": "Joe Willock",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q40471152",
+   "career": [
+    {
+     "club": "アーセナルFC",
+     "clubEn": "Arsenal F.C.",
+     "start": "2017",
+     "end": "2021",
+     "apps": 40,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2021",
+     "end": "2021",
+     "apps": 14,
+     "national": false,
+     "youth": false,
+     "loan": true,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2021",
+     "end": null,
+     "apps": 134,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "286090": {
    "name": "Jacob Ramsey",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q63228677",
+   "career": [
+    {
+     "club": "アストン・ヴィラFC",
+     "clubEn": "Aston Villa F.C.",
+     "start": "2019",
+     "end": "2025",
+     "apps": 137,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+    },
+    {
+     "club": "ドンカスター・ローヴァーズFC",
+     "clubEn": "Doncaster Rovers F.C.",
+     "start": "2020",
+     "end": "2020",
+     "apps": 7,
+     "national": false,
+     "youth": false,
+     "loan": true,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png"
+    },
+    {
+     "club": "サッカーイングランドU-21代表",
+     "clubEn": "England national under-21 association football team",
+     "start": "2021",
+     "end": "2023",
+     "apps": 16,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2025",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "323986": {
    "name": "Nico González",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q106625792",
+   "career": [
+    {
+     "club": "Montañeros CF",
+     "clubEn": "Montañeros CF",
+     "start": "2008",
+     "end": "2013",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": null
+    },
+    {
+     "club": "FCバルセロナ",
+     "clubEn": "FC Barcelona",
+     "start": "2013",
+     "end": "2020",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+    },
+    {
+     "club": "FCバルセロナB",
+     "clubEn": "FC Barcelona Atlètic",
+     "start": "2019",
+     "end": "2022",
+     "apps": 26,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": null
+    },
+    {
+     "club": "FCバルセロナ",
+     "clubEn": "FC Barcelona",
+     "start": "2021",
+     "end": "2023",
+     "apps": 27,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+    },
+    {
+     "club": "バレンシアCF",
+     "clubEn": "Valencia CF",
+     "start": "2022",
+     "end": "2023",
+     "apps": 26,
+     "national": false,
+     "youth": false,
+     "loan": true,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+    },
+    {
+     "club": "FCポルト",
+     "clubEn": "FC Porto",
+     "start": "2023",
+     "end": "2025",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+    },
+    {
+     "club": "マンチェスター・シティFC",
+     "clubEn": "Manchester City F.C.",
+     "start": "2025",
+     "end": "2026",
+     "apps": 36,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+    },
+    {
+     "club": "LDUキト",
+     "clubEn": "Liga Deportiva Universitaria de Quito",
+     "start": "2026",
+     "end": null,
+     "apps": 0,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": null
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2026",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "349078": {
    "name": "Lewis Miley",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q118780753",
+   "career": [
+    {
+     "club": "U-17サッカーイングランド代表",
+     "clubEn": "England national under-17 association football team",
+     "start": "2022",
+     "end": "2023",
+     "apps": 6,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2023",
+     "end": null,
+     "apps": 58,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "384372": {
    "name": "Sean Steur",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q129887028",
+   "career": [
+    {
+     "club": "ヨング・アヤックス",
+     "clubEn": "Jong Ajax",
+     "start": "2024",
+     "end": "2025",
+     "apps": 40,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10597.png"
+    },
+    {
+     "club": "アヤックス・アムステルダム",
+     "clubEn": "AFC Ajax",
+     "start": "2025",
+     "end": "2026",
+     "apps": 22,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2026",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "396630": {
    "name": "Aladji Bamba",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q135891358",
+   "career": [
+    {
+     "club": "ASモナコ",
+     "clubEn": "AS Monaco FC",
+     "start": null,
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2026",
+     "end": null,
+     "apps": 0,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "416448": {
    "name": "Mason Miley",
-   "qid": null,
+   "qid": "Q141680813",
    "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "224077": {
    "name": "Yoane Wissa",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q28101965",
+   "career": [
+    {
+     "club": "LBシャトールー",
+     "clubEn": "LB Châteauroux",
+     "start": "2015",
+     "end": "2016",
+     "apps": 23,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2995.png"
+    },
+    {
+     "club": "アンジェSCO",
+     "clubEn": "Angers SCO",
+     "start": "2016",
+     "end": "2017",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": null
+    },
+    {
+     "club": "スタッド・ラヴァル",
+     "clubEn": "Stade Lavallois",
+     "start": "2017",
+     "end": "2017",
+     "apps": 15,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": null
+    },
+    {
+     "club": "ACアジャクシオ",
+     "clubEn": "A.C. Ajaccio",
+     "start": "2017",
+     "end": "2018",
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": true,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2503.png"
+    },
+    {
+     "club": "FCロリアン",
+     "clubEn": "F.C. Lorient",
+     "start": "2018",
+     "end": "2021",
+     "apps": 117,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png"
+    },
+    {
+     "club": "サッカーコンゴ民主共和国代表",
+     "clubEn": "DR Congo men's national football team",
+     "start": "2020",
+     "end": null,
+     "apps": 33,
+     "national": true,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/rdc.png"
+    },
+    {
+     "club": "ブレントフォードFC",
+     "clubEn": "Brentford F.C.",
+     "start": "2021",
+     "end": "2025",
+     "apps": 137,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2025",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "296622": {
    "name": "Anthony Elanga",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q106805131",
+   "career": [
+    {
+     "club": "U-17サッカースウェーデン代表",
+     "clubEn": "Sweden national under-17 football team",
+     "start": "2018",
+     "end": "2019",
+     "apps": 5,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+    },
+    {
+     "club": "U-19サッカースウェーデン代表",
+     "clubEn": "Sweden national under-19 football team",
+     "start": "2019",
+     "end": "2019",
+     "apps": 3,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+    },
+    {
+     "club": "U-23サッカースウェーデン代表",
+     "clubEn": "Sweden national under-21 football team",
+     "start": "2021",
+     "end": "2021",
+     "apps": 8,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+    },
+    {
+     "club": "マンチェスター・ユナイテッドFC",
+     "clubEn": "Manchester United F.C.",
+     "start": "2021",
+     "end": "2023",
+     "apps": 39,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+    },
+    {
+     "club": "サッカースウェーデン代表",
+     "clubEn": "Sweden men's national football team",
+     "start": "2022",
+     "end": null,
+     "apps": 22,
+     "national": true,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+    },
+    {
+     "club": "ノッティンガム・フォレストFC",
+     "clubEn": "Nottingham Forest F.C.",
+     "start": "2023",
+     "end": "2025",
+     "apps": 74,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2025",
+     "end": null,
+     "apps": null,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "319431": {
    "name": "William Osula",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q111464601",
+   "career": [
+    {
+     "club": "U-19サッカーデンマーク代表",
+     "clubEn": "Denmark national under-19 football team",
+     "start": "2022",
+     "end": "2022",
+     "apps": 1,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png"
+    },
+    {
+     "club": "ダービー・カウンティFC",
+     "clubEn": "Derby County F.C.",
+     "start": "2022",
+     "end": "2023",
+     "apps": 16,
+     "national": false,
+     "youth": false,
+     "loan": true,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
+    },
+    {
+     "club": "シェフィールド・ユナイテッドFC",
+     "clubEn": "Sheffield United F.C.",
+     "start": "2022",
+     "end": "2024",
+     "apps": 28,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
+    },
+    {
+     "club": "U-21デンマーク代表",
+     "clubEn": "Denmark national under-21 football team",
+     "start": "2023",
+     "end": null,
+     "apps": 5,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/den.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2024",
+     "end": null,
+     "apps": 38,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "359108": {
    "name": "Bazoumana Touré",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q125805788",
+   "career": [
+    {
+     "club": "ASECミモザ",
+     "clubEn": "ASEC Mimosas",
+     "start": "2022",
+     "end": "2024",
+     "apps": 33,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19217.png"
+    },
+    {
+     "club": "ハンマルビーIF",
+     "clubEn": "Hammarby Fotboll",
+     "start": "2024",
+     "end": "2024",
+     "apps": 23,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": null
+    },
+    {
+     "club": "TSG1899ホッフェンハイム",
+     "clubEn": "TSG 1899 Hoffenheim",
+     "start": "2025",
+     "end": "2026",
+     "apps": 43,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+    },
+    {
+     "club": "サッカーコートジボワール代表",
+     "clubEn": "Ivory Coast men's national football team",
+     "start": "2025",
+     "end": null,
+     "apps": 9,
+     "national": true,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2026",
+     "end": null,
+     "apps": 0,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "359651": {
    "name": "Matias Fernandez-Pardo",
-   "qid": null,
-   "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "qid": "Q117041294",
+   "career": [
+    {
+     "club": "U-19サッカーベルギー代表",
+     "clubEn": "Belgium national under-19 football team",
+     "start": "2023",
+     "end": "2024",
+     "apps": 10,
+     "national": true,
+     "youth": true,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+    },
+    {
+     "club": "KAAヘント",
+     "clubEn": "KAA Gent",
+     "start": "2023",
+     "end": "2024",
+     "apps": 20,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png"
+    },
+    {
+     "club": "LOSCリール",
+     "clubEn": "Lille OSC",
+     "start": "2024",
+     "end": "2026",
+     "apps": 51,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": null
+    },
+    {
+     "club": "サッカーベルギー代表",
+     "clubEn": "Belgium men's national football team",
+     "start": "2026",
+     "end": null,
+     "apps": 5,
+     "national": true,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+    },
+    {
+     "club": "ニューカッスル・ユナイテッドFC",
+     "clubEn": "Newcastle United F.C.",
+     "start": "2026",
+     "end": null,
+     "apps": 0,
+     "national": false,
+     "youth": false,
+     "loan": false,
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    }
+   ],
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "385593": {
    "name": "Vakho Salia",
-   "qid": null,
+   "qid": "Q125338651",
    "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "fetchedAt": "2026-12-30T23:48:29Z"
   },
   "414116": {
    "name": "Kyran Thompson",
@@ -1255,7 +1849,7 @@
    "name": "Afner Bernardinho Cá",
    "qid": null,
    "career": [],
-   "fetchedAt": "2026-12-29T23:27:24Z"
+   "fetchedAt": "2026-12-30T23:48:29Z"
   }
  }
 }

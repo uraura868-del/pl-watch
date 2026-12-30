@@ -1,0 +1,72 @@
+{
+ "eventId": "401879194",
+ "date": "2026-12-30T20:15:00Z",
+ "opponent": {
+  "name": "Liverpool",
+  "abbr": "LIV"
+ },
+ "isHome": true,
+ "score": {
+  "us": 2,
+  "opp": 5
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Pau Torres",
+   "assist": null,
+   "minute": "21'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "John McGinn",
+   "assist": null,
+   "minute": "26'",
+   "kind": "pen"
+  },
+  {
+   "side": "opp",
+   "scorer": "Trey Nyoni",
+   "assist": "Florian Wirtz",
+   "minute": "45'+8'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Alexis Mac Allister",
+   "assist": "Dominik Szoboszlai",
+   "minute": "62'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Federico Chiesa",
+   "assist": null,
+   "minute": "71'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Lewis Koumas",
+   "assist": "Florian Wirtz",
+   "minute": "87'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Florian Wirtz",
+   "assist": "Dominik Szoboszlai",
+   "minute": "89'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [
+  {
+   "side": "us",
+   "name": "Tyrone Mings",
+   "minute": "40'"
+  }
+ ],
+ "source": "ESPN"
+}

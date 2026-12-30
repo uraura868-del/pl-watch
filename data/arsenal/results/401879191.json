@@ -1,0 +1,38 @@
+{
+ "eventId": "401879191",
+ "date": "2026-12-30T19:30:00Z",
+ "opponent": {
+  "name": "Fulham",
+  "abbr": "FUL"
+ },
+ "isHome": false,
+ "score": {
+  "us": 2,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Calvin Bassey",
+   "assist": null,
+   "minute": "12'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Piero Hincapié",
+   "assist": "Noni Madueke",
+   "minute": "20'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Christos Tzolis",
+   "assist": "Kai Havertz",
+   "minute": "41'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

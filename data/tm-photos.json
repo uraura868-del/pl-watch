@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:50:20Z",
+ "updatedAt": "2026-12-31T23:27:01Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -908,6 +908,13 @@
     "florian sotoca": "https://img.a.transfermarkt.technology/portrait/header/354726-1701294869.jpg?lm=4711",
     "sotoca": "https://img.a.transfermarkt.technology/portrait/header/354726-1701294869.jpg?lm=4711"
    }
+  },
+  "anderlecht": {
+   "id": 58,
+   "slug": "club",
+   "name": "R.S.C. Anderlecht",
+   "fetchedAt": "2026-12-31T23:27:01Z",
+   "players": {}
   }
  }
 }

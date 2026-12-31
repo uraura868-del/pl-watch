@@ -1,0 +1,329 @@
+{
+ "updatedAt": "2026-12-31T23:27:01Z",
+ "id": "441",
+ "name": "Anderlecht",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+ "manager": {
+  "name": "Vítor Bruno",
+  "role": "Manager",
+  "nat": "Portugal",
+  "natCode": null,
+  "dob": "1982-12-02",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "152749",
+   "name": "Colin Coosemans",
+   "jersey": "26",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "343985",
+   "name": "Justin Heekeren",
+   "jersey": "32",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "394419",
+   "name": "Michiel Haentjens",
+   "jersey": "66",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "410533",
+   "name": "Mattis Seghers",
+   "jersey": "33",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "192475",
+   "name": "Ludwig Augustinsson",
+   "jersey": "6",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "231780",
+   "name": "Léo Pétrot",
+   "jersey": "27",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "272239",
+   "name": "Oleg Reabciuk",
+   "jersey": "5",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "283681",
+   "name": "Giulian Biancone",
+   "jersey": "4",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "290101",
+   "name": "Andrew Omobamidele",
+   "jersey": "12",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "291359",
+   "name": "Killian Sardella",
+   "jersey": "54",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "319468",
+   "name": "Lucas Hey",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "370492",
+   "name": "Ilay Camara",
+   "jersey": "7",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "376625",
+   "name": "Zoumana Keita",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "395942",
+   "name": "Ali Maamar",
+   "jersey": "79",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3116725",
+   "name": "Kaïs Houdoussi Barry",
+   "jersey": "50",
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p586309.png",
+   "injuries": [],
+   "dob": "2002-10-21",
+   "nat": "France",
+   "natCode": "FR",
+   "height": 195,
+   "joined": "2025-07-09",
+   "birthPlace": "Lyon",
+   "posInfo": "Centre Striker",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p586309.png"
+  },
+  {
+   "id": "287172",
+   "name": "Enric Llansana",
+   "jersey": "24",
+   "pos": "M",
+   "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/287172.png",
+   "injuries": [],
+   "photoSrc": "https://a.espncdn.com/i/headshots/soccer/players/full/287172.png"
+  },
+  {
+   "id": "291360",
+   "name": "Marco Kana",
+   "jersey": "55",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "307477",
+   "name": "Thelo Aasgaard",
+   "jersey": "19",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "307971",
+   "name": "Ilias Koutsoupias",
+   "jersey": "30",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "312187",
+   "name": "Mario Stroeykens",
+   "jersey": "29",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "334004",
+   "name": "Amane Romeo",
+   "jersey": "8",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "351860",
+   "name": "Lukás Ambros",
+   "jersey": "18",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "365988",
+   "name": "Tristan Degreef",
+   "jersey": "83",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "410539",
+   "name": "Joshua-Williame Nga Kana",
+   "jersey": "61",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "410543",
+   "name": "Noa Cobiella",
+   "jersey": "53",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "420945",
+   "name": "Alexander De Ridder",
+   "jersey": "64",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "422946",
+   "name": "Noah Kalonji",
+   "jersey": "68",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "277376",
+   "name": "Adriano Bertaccini",
+   "jersey": "91",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "285974",
+   "name": "Oliver Antman",
+   "jersey": "11",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "288490",
+   "name": "Danylo Sikan",
+   "jersey": "14",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "319271",
+   "name": "Marten Winkler",
+   "jersey": "10",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "369978",
+   "name": "Mihajlo Cvetkovic",
+   "jersey": "9",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "382432",
+   "name": "Tawfik Bentayeb",
+   "jersey": "21",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "410536",
+   "name": "Jayden Onia-Seke",
+   "jersey": "49",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

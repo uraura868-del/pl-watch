@@ -1,17 +1,28 @@
 {
- "updatedAt": "2026-12-30T23:48:29Z",
+ "updatedAt": "2026-12-31T01:39:32Z",
  "fetchedOk": true,
  "players": [
+  {
+   "name": "Matt Crooks",
+   "reason": "9",
+   "reasonJa": "9",
+   "type": "負傷",
+   "since": null,
+   "until": null,
+   "firstSeen": "2026-12-31",
+   "lastSeen": "2026-12-31",
+   "active": true
+  },
   {
    "name": "Eliot Matazo",
    "reason": "Cruciate ligament tear",
    "reasonJa": "十字靭帯損傷",
    "type": "負傷",
    "since": "2026-04-25",
-   "until": "2026-12-28",
+   "until": "2027-02-19",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-28",
-   "active": false
+   "lastSeen": "2026-12-31",
+   "active": true
   },
   {
    "name": "Charlie Hughes",
@@ -129,10 +140,10 @@
    "reasonJa": "ふくらはぎの負傷",
    "type": "負傷",
    "since": "2026-11-23",
-   "until": "2026-12-28",
+   "until": "2027-01-09",
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-28",
-   "active": false
+   "lastSeen": "2026-12-31",
+   "active": true
   }
  ]
 }

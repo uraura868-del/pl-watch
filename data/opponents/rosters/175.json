@@ -1,0 +1,288 @@
+{
+ "updatedAt": "2026-12-31T01:39:32Z",
+ "id": "175",
+ "name": "Lens",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+ "manager": null,
+ "players": [
+  {
+   "id": "101451",
+   "name": "Régis Gurtner",
+   "jersey": "1",
+   "pos": "G",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/39918-1795552225.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/39918-1795552225.jpg?lm=4711"
+  },
+  {
+   "id": "131742",
+   "name": "Mathieu Gorgelin",
+   "jersey": "16",
+   "pos": "G",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/60543-1704795204.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/60543-1704795204.jpg?lm=4711"
+  },
+  {
+   "id": "344517",
+   "name": "Robin Risser",
+   "jersey": "40",
+   "pos": "G",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/743515-1732575159.png?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/743515-1732575159.png?lm=4711"
+  },
+  {
+   "id": "403417",
+   "name": "Ilan Jourdren",
+   "jersey": "60",
+   "pos": "G",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/1200424-1795551665.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/1200424-1795551665.jpg?lm=4711"
+  },
+  {
+   "id": "181946",
+   "name": "Ruben Aguilar",
+   "jersey": "2",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/203746-1614090581.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/203746-1614090581.jpg?lm=4711"
+  },
+  {
+   "id": "197187",
+   "name": "Jonathan Gradit",
+   "jersey": "24",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/126557-1738580496.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/126557-1738580496.jpg?lm=4711"
+  },
+  {
+   "id": "233199",
+   "name": "Matthieu Udol",
+   "jersey": "14",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/344886-1789070753.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/344886-1789070753.jpg?lm=4711"
+  },
+  {
+   "id": "277327",
+   "name": "Jean-Clair Todibo",
+   "jersey": "20",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/605184-1699439806.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/605184-1699439806.jpg?lm=4711"
+  },
+  {
+   "id": "286011",
+   "name": "Saud Abdulhamid",
+   "jersey": "23",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/631927-1730124451.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/631927-1730124451.jpg?lm=4711"
+  },
+  {
+   "id": "288487",
+   "name": "Maik Nawrocki",
+   "jersey": "3",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/407745-1757925129.png?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/407745-1757925129.png?lm=4711"
+  },
+  {
+   "id": "297385",
+   "name": "Jhoanner Chavez",
+   "jersey": "13",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/713787-1656676313.JPG?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/713787-1656676313.JPG?lm=4711"
+  },
+  {
+   "id": "329484",
+   "name": "Samson Baidoo",
+   "jersey": "6",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/655217-1795551433.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/655217-1795551433.jpg?lm=4711"
+  },
+  {
+   "id": "350577",
+   "name": "Pierre Ganiou",
+   "jersey": "25",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/1020191-1738585625.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/1020191-1738585625.jpg?lm=4711"
+  },
+  {
+   "id": "387044",
+   "name": "Nidal Celik",
+   "jersey": "4",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/819566-1726634830.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/819566-1726634830.jpg?lm=4711"
+  },
+  {
+   "id": "393432",
+   "name": "Kyllian Antonio",
+   "jersey": "32",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/1186789-1761139494.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/1186789-1761139494.jpg?lm=4711"
+  },
+  {
+   "id": "401306",
+   "name": "Souleymane Sagnan",
+   "jersey": "31",
+   "pos": "D",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/1160378-1756720885.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/1160378-1756720885.jpg?lm=4711"
+  },
+  {
+   "id": "158066",
+   "name": "Thorgan Hazard",
+   "jersey": "9",
+   "pos": "M",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/102226-1699906886.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/102226-1699906886.jpg?lm=4711"
+  },
+  {
+   "id": "228557",
+   "name": "Amadou Haidara",
+   "jersey": "21",
+   "pos": "M",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/402008-1713945184.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/402008-1713945184.jpg?lm=4711"
+  },
+  {
+   "id": "258871",
+   "name": "Michaël Cuisance",
+   "jersey": "27",
+   "pos": "M",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/344600-1720777671.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/344600-1720777671.jpg?lm=4711"
+  },
+  {
+   "id": "341720",
+   "name": "Yassine Titraoui",
+   "jersey": "8",
+   "pos": "M",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/748445-1780325822.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/748445-1780325822.jpg?lm=4711"
+  },
+  {
+   "id": "387061",
+   "name": "Andrija Bulatovic",
+   "jersey": "5",
+   "pos": "M",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/986291-1789070678.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/986291-1789070678.jpg?lm=4711"
+  },
+  {
+   "id": "412217",
+   "name": "Mezian Soares",
+   "jersey": "38",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "5334373",
+   "name": "Leopold Joursky",
+   "jersey": "34",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "156898",
+   "name": "Florian Thauvin",
+   "jersey": "10",
+   "pos": "F",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/184892-1759159434.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/184892-1759159434.jpg?lm=4711"
+  },
+  {
+   "id": "213535",
+   "name": "Moussa Diarra",
+   "jersey": "37",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "215687",
+   "name": "Florian Sotoca",
+   "jersey": "7",
+   "pos": "F",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/354726-1701294869.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/354726-1701294869.jpg?lm=4711"
+  },
+  {
+   "id": "222180",
+   "name": "Odsonne Édouard",
+   "jersey": "11",
+   "pos": "F",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/344152-1746645817.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/344152-1746645817.jpg?lm=4711"
+  },
+  {
+   "id": "288481",
+   "name": "Michal Skoras",
+   "jersey": "22",
+   "pos": "F",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/393565-1716985498.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/393565-1716985498.jpg?lm=4711"
+  },
+  {
+   "id": "308246",
+   "name": "Abdallah Sima",
+   "jersey": "19",
+   "pos": "F",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/776798-1672669896.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/776798-1672669896.jpg?lm=4711"
+  },
+  {
+   "id": "333228",
+   "name": "Junior Kadile",
+   "jersey": "28",
+   "pos": "F",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/585958-1764076954.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/585958-1764076954.jpg?lm=4711"
+  },
+  {
+   "id": "364180",
+   "name": "Franjo Ivanovic",
+   "jersey": "29",
+   "pos": "F",
+   "photo": "https://img.a.transfermarkt.technology/portrait/header/548028-1727376769.jpg?lm=4711",
+   "injuries": [],
+   "photoSrc": "https://img.a.transfermarkt.technology/portrait/header/548028-1727376769.jpg?lm=4711"
+  }
+ ]
+}

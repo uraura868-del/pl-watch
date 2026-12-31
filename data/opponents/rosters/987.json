@@ -1,0 +1,277 @@
+{
+ "updatedAt": "2026-12-31T17:50:20Z",
+ "id": "987",
+ "name": "Lillestrom",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+ "manager": {
+  "name": "Hans Erik Ødegaard",
+  "role": "Manager",
+  "nat": "Norway",
+  "natCode": null,
+  "dob": "1974-01-20",
+  "source": "wikidata"
+ },
+ "players": [
+  {
+   "id": "234973",
+   "name": "Stefan Hagerup",
+   "jersey": "1",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "235504",
+   "name": "Pontus Dahlberg",
+   "jersey": "12",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3131055",
+   "name": "Lazar Babic",
+   "jersey": "50",
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3144071",
+   "name": "Julius Rogne-Bakke",
+   "jersey": null,
+   "pos": "G",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "133099",
+   "name": "Ruben Gabrielsen",
+   "jersey": "28",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "267062",
+   "name": "Lars Ranger",
+   "jersey": "2",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "271767",
+   "name": "Sander Moen Foss",
+   "jersey": "5",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "304140",
+   "name": "Frederik Elkaer",
+   "jersey": "11",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "308547",
+   "name": "Sturla Ottesen",
+   "jersey": "3",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "312929",
+   "name": "Espen Garnas",
+   "jersey": "4",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "368078",
+   "name": "Stian Kristiansen",
+   "jersey": "47",
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3138999",
+   "name": "Betim Hasanaj",
+   "jersey": null,
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "223137",
+   "name": "Eric Kitolano",
+   "jersey": "17",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "236589",
+   "name": "Kevin Martin Krygard",
+   "jersey": "18",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "333776",
+   "name": "Henrik Melland",
+   "jersey": "16",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "358392",
+   "name": "Yaw Paintsil",
+   "jersey": "26",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "416559",
+   "name": "Linus Alperud",
+   "jersey": "7",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "416573",
+   "name": "Filip Reshane",
+   "jersey": "35",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "416575",
+   "name": "Isa Jallow",
+   "jersey": "36",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "134827",
+   "name": "Fredrik Gulbrandsen",
+   "jersey": "8",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "221124",
+   "name": "Thomas Lehne Olsen",
+   "jersey": "10",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "255219",
+   "name": "Vá",
+   "jersey": "20",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "284210",
+   "name": "Ylldren Ibrahimaj",
+   "jersey": "29",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "312881",
+   "name": "Gustav Nordh",
+   "jersey": "15",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "340237",
+   "name": "Daniel Bassi",
+   "jersey": "22",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "363001",
+   "name": "Gustav Nyheim",
+   "jersey": "14",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "363494",
+   "name": "Camil Jebara",
+   "jersey": "19",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3108858",
+   "name": "Seun Akanji",
+   "jersey": "25",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
+   "id": "3138145",
+   "name": "Wahib Fadil",
+   "jersey": null,
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  }
+ ]
+}

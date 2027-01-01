@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:36:47Z",
+ "updatedAt": "2027-01-01T15:44:57Z",
  "enabled": true,
  "players": {
   "194121": {
@@ -901,6 +901,31 @@
     }
    ],
    "fetchedAt": "2026-12-27T14:27:13Z"
+  },
+  "398380": {
+   "name": "Djylian N'Guessan",
+   "query": "Djylian N'Guessan skills",
+   "videos": [
+    {
+     "id": "bZGGYs39xhU",
+     "title": "DJYLIAN N'GUESSAN | His First Professional Minutes!",
+     "channel": "Le Talent Comps",
+     "publishedAt": "2026-08-31"
+    },
+    {
+     "id": "6-YJBIK5jIk",
+     "title": "Djylian N'Guessan is an 18-year-old French Talent - 2026",
+     "channel": "JM Scout",
+     "publishedAt": "2026-09-05"
+    },
+    {
+     "id": "rZuF55eOGTc",
+     "title": "Liverpool New Star: Djylian N'Guessan 26/27 All-Actions",
+     "channel": "RayanComps",
+     "publishedAt": "2026-12-30"
+    }
+   ],
+   "fetchedAt": "2027-01-01T15:44:57Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:36:47Z",
+ "updatedAt": "2027-01-01T15:44:57Z",
  "enabled": true,
  "players": {
   "179497": {
@@ -664,6 +664,31 @@
     }
    ],
    "fetchedAt": "2026-12-05T23:11:11Z"
+  },
+  "334756": {
+   "name": "Cuiabano",
+   "query": "Cuiabano skills",
+   "videos": [
+    {
+     "id": "SR7XdfOLc5w",
+     "title": "O começo AVASSALADOR do Cuiabano pelo Vasco",
+     "channel": "the football comps br",
+     "publishedAt": "2026-03-24"
+    },
+    {
+     "id": "6exFuMMLMN8",
+     "title": "Cuiabano é um MONSTRO na lateral",
+     "channel": "Botafogo Videos",
+     "publishedAt": "2024-09-05"
+    },
+    {
+     "id": "FhMg6B-vjqc",
+     "title": "🖊️👀 OLHA A CANETA! CUIABANO TÁ RABISCANDO! | #botafogo #libertadores",
+     "channel": "CONMEBOL Libertadores",
+     "publishedAt": "2025-04-17"
+    }
+   ],
+   "fetchedAt": "2027-01-01T15:44:57Z"
   }
  }
 }

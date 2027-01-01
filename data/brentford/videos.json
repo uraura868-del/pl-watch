@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "enabled": true,
  "players": {
   "249527": {
@@ -726,6 +726,31 @@
     }
    ],
    "fetchedAt": "2026-12-27T23:43:08Z"
+  },
+  "408469": {
+   "name": "Joshua Stephenson",
+   "query": "Joshua Stephenson skills",
+   "videos": [
+    {
+     "id": "ksi093VbHpI",
+     "title": "\"OFF The F**KIN COUCH\" Josh Jackson Had Detroit JUMPIN",
+     "channel": "Ballislife",
+     "publishedAt": "2026-09-28"
+    },
+    {
+     "id": "J3hXKvUd7wg",
+     "title": "Liverpool’s Youngest ever player #shorts",
+     "channel": "The Emirates FA Cup",
+     "publishedAt": "2024-02-29"
+    },
+    {
+     "id": "W0U4oic9APE",
+     "title": "Jayden got them in a spin 🌪️",
+     "channel": "Liverpool FC",
+     "publishedAt": "2025-09-24"
+    }
+   ],
+   "fetchedAt": "2027-01-01T06:36:47Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "manager": {
   "name": "Vítor Manuel de Oliveira Lopes Pereira",
   "role": "Manager",
@@ -136,6 +136,22 @@
    "birthPlace": "Berlin",
    "posInfo": "Left Full Back",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p470315.png"
+  },
+  {
+   "id": "334756",
+   "name": "Cuiabano",
+   "jersey": null,
+   "pos": "D",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p560441.png",
+   "injuries": [],
+   "dob": "2003-02-16",
+   "nat": "Brazil",
+   "natCode": "BR",
+   "height": 181,
+   "joined": "2025-09-01",
+   "birthPlace": null,
+   "posInfo": "Left Full Back",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p560441.png"
   },
   {
    "id": "338876",
@@ -308,7 +324,7 @@
    "nat": "Ireland",
    "natCode": "IE",
    "height": 186,
-   "joined": "2026-12-04",
+   "joined": "2026-07-01",
    "birthPlace": null,
    "posInfo": "Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p595085.png"

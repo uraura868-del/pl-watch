@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "manager": {
   "name": "Kieran McKenna",
   "role": "Manager",
@@ -132,7 +132,7 @@
    "nat": "Cote D’Ivoire",
    "natCode": "CI",
    "height": 193,
-   "joined": "2026-07-01",
+   "joined": "2026-10-01",
    "birthPlace": "Paris",
    "posInfo": "Central Defender",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p183015.png"
@@ -340,7 +340,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 180,
-   "joined": "2026-08-24",
+   "joined": "2024-11-08",
    "birthPlace": null,
    "posInfo": "Centre Central Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p678557.png"
@@ -360,6 +360,15 @@
    "birthPlace": "London",
    "posInfo": "Striker",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p147675.png"
+  },
+  {
+   "id": "238192",
+   "name": "Chiedozie Ogbene",
+   "jersey": "21",
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
   },
   {
    "id": "261598",
@@ -472,6 +481,15 @@
    "birthPlace": "Larvik",
    "posInfo": "Right Winger",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p557012.png"
+  },
+  {
+   "id": "355078",
+   "name": "Tudor Mendel-Idowu",
+   "jersey": null,
+   "pos": "F",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
   }
  ]
 }

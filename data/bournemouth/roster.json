@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "manager": {
   "name": "Marco Rose",
   "role": "Manager",
@@ -45,7 +45,7 @@
    "id": "289824",
    "name": "Djordje Petrovic",
    "jersey": "1",
-   "pos": "D",
+   "pos": "G",
    "photo": "data/photos/b1297440984cef55.jpg",
    "injuries": [],
    "dob": "1999-10-08",
@@ -120,22 +120,6 @@
    "birthPlace": null,
    "posInfo": "Centre Central Defender",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p463981.png"
-  },
-  {
-   "id": "280764",
-   "name": "Julián Araujo",
-   "jersey": "2",
-   "pos": "D",
-   "photo": "data/photos/4653fd523ffabc8c.jpg",
-   "injuries": [],
-   "dob": "2001-08-13",
-   "nat": "Mexico",
-   "natCode": "MX",
-   "height": 176,
-   "joined": "2024-08-13",
-   "birthPlace": "Lompoc",
-   "posInfo": "Right Full Back",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p436893.png"
   },
   {
    "id": "282675",
@@ -365,7 +349,7 @@
    "nat": "Ecuador",
    "natCode": "EC",
    "height": 193,
-   "joined": "2025-12-01",
+   "joined": "2024-11-08",
    "birthPlace": "Alicante",
    "posInfo": "Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p678552.png"
@@ -445,7 +429,7 @@
    "nat": "Canada",
    "natCode": "CA",
    "height": 188,
-   "joined": "2024-07-10",
+   "joined": "2026-11-01",
    "birthPlace": "Oakville",
    "posInfo": "Centre Striker",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p523700.png"

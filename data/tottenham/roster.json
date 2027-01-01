@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "manager": {
   "name": "Roberto De Zerbi",
   "role": "Manager",
@@ -68,7 +68,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": null,
-   "joined": "2026-12-25",
+   "joined": "2026-08-28",
    "birthPlace": null,
    "posInfo": "Goalkeeper",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p496177.png"
@@ -424,22 +424,6 @@
    "birthPlace": "Luton",
    "posInfo": "Left/Centre/Right Attacking Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p611917.png"
-  },
-  {
-   "id": "156799",
-   "name": "Richarlison",
-   "jersey": "9",
-   "pos": "F",
-   "photo": "data/photos/796564e317b9981d.jpg",
-   "injuries": [],
-   "dob": "1997-05-10",
-   "nat": "Brazil",
-   "natCode": "BR",
-   "height": 184,
-   "joined": "2022-07-01",
-   "birthPlace": "Nova Venécia",
-   "posInfo": "Left/Centre/Right Second Striker",
-   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p212319.png"
   },
   {
    "id": "194115",

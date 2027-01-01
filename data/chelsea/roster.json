@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "manager": {
   "name": "Calum McFarlane",
   "role": "Manager",
@@ -346,6 +346,22 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p543158.png"
   },
   {
+   "id": "358746",
+   "name": "Kendry Páez",
+   "jersey": null,
+   "pos": "M",
+   "photo": "https://resources.premierleague.com/premierleague/photos/players/250x250/p611134.png",
+   "injuries": [],
+   "dob": "2007-05-04",
+   "nat": "Ecuador",
+   "natCode": "EC",
+   "height": 178,
+   "joined": "2025-06-01",
+   "birthPlace": "Guayaquil",
+   "posInfo": "Centre/Right Attacking Midfielder",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p611134.png"
+  },
+  {
    "id": "376274",
    "name": "Geovany Quenda",
    "jersey": "23",
@@ -372,7 +388,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 187,
-   "joined": "2026-07-01",
+   "joined": "2025-01-30",
    "birthPlace": "Sydney",
    "posInfo": "Central Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p636846.png"

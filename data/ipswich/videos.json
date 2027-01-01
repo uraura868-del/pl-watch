@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "enabled": true,
  "players": {
   "111337": {
@@ -720,6 +720,31 @@
     }
    ],
    "fetchedAt": "2026-12-30T14:05:27Z"
+  },
+  "238192": {
+   "name": "Chiedozie Ogbene",
+   "query": "Chiedozie Ogbene skills",
+   "videos": [
+    {
+     "id": "0ojxVPOOt5M",
+     "title": "Chiedozie Ogbene amazing skills",
+     "channel": "Fuzzy Football ",
+     "publishedAt": "2023-08-05"
+    },
+    {
+     "id": "0s2Kpv9QR2Q",
+     "title": "The Making of Chiedozie Ogbene | The story of Republic of Ireland's 1st African born international",
+     "channel": "Off The Ball",
+     "publishedAt": "2022-12-14"
+    },
+    {
+     "id": "1AxxtIa_evk",
+     "title": "CHIEDOZIE OGBENE SKILLS LUTON TOWN'S HERO 💎⚡",
+     "channel": "@nextgemballer",
+     "publishedAt": "2024-02-23"
+    }
+   ],
+   "fetchedAt": "2027-01-01T06:36:47Z"
   }
  }
 }

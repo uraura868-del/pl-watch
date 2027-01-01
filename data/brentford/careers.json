@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "players": {
   "249527": {
    "name": "Ellery Balcombe",
@@ -897,6 +897,12 @@
    "qid": "Q121602801",
    "career": [],
    "fetchedAt": "2026-12-25T22:45:36Z"
+  },
+  "408469": {
+   "name": "Joshua Stephenson",
+   "qid": null,
+   "career": [],
+   "fetchedAt": "2027-01-01T06:36:47Z"
   }
  }
 }

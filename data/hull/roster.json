@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:27:01Z",
+ "updatedAt": "2027-01-01T06:36:47Z",
  "manager": {
   "name": "Sergej Jakirovic",
   "role": "Manager",
@@ -132,7 +132,7 @@
    "nat": "Northern Ireland",
    "natCode": "GB-NIR",
    "height": 183,
-   "joined": "2026-11-01",
+   "joined": "2026-01-28",
    "birthPlace": null,
    "posInfo": "Central Defender",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p160817.png"
@@ -170,6 +170,15 @@
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p232351.png"
   },
   {
+   "id": "291172",
+   "name": "Matty Jacob",
+   "jersey": null,
+   "pos": "D",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
+  },
+  {
    "id": "311173",
    "name": "Brooke Norton-Cuffy",
    "jersey": "18",
@@ -196,7 +205,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 185,
-   "joined": "2026-07-01",
+   "joined": "2024-08-16",
    "birthPlace": "Wigan",
    "posInfo": "Centre Central Defender",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p501902.png"
@@ -372,7 +381,7 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 196,
-   "joined": "2026-11-01",
+   "joined": "2025-09-01",
    "birthPlace": "London",
    "posInfo": "Centre Central Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p470294.png"

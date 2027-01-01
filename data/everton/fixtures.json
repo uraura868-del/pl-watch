@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:44:57Z",
+ "updatedAt": "2027-01-01T22:09:59Z",
  "fixtures": [
   {
    "eventId": "401879300",
@@ -454,12 +454,12 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
    },
    "venue": "Elland Road",
-   "status": "scheduled",
+   "status": "played",
    "league": "eng.1",
    "compShort": "PL",
-   "hasStats": false,
-   "hasResult": false,
-   "hasLineup": false
+   "hasStats": true,
+   "hasResult": true,
+   "hasLineup": true
   },
   {
    "eventId": "401879174",

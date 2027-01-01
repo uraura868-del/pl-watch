@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:08:17Z",
+ "updatedAt": "2027-01-01T22:09:59Z",
  "id": "642",
  "name": "Barrow",
  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/642.png",
@@ -40,6 +40,22 @@
    "photo": null,
    "injuries": [],
    "photoSrc": null
+  },
+  {
+   "id": "291286",
+   "name": "Ben Jackson",
+   "jersey": "30",
+   "pos": "D",
+   "photo": "data/photos/66a0f5e4522ad6d1.jpg",
+   "injuries": [],
+   "dob": "2001-06-20",
+   "nat": "Senegal",
+   "natCode": "SN",
+   "height": 187,
+   "joined": "2026-08-28",
+   "birthPlace": "Banjul",
+   "posInfo": "Striker",
+   "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p517052.png"
   },
   {
    "id": "308563",
@@ -97,9 +113,18 @@
    "nat": "England",
    "natCode": "GB-ENG",
    "height": 185,
-   "joined": "2026-09-16",
+   "joined": "2024-02-25",
    "posInfo": "Attacking Midfielder",
    "photoSrc": "https://resources.premierleague.com/premierleague/photos/players/250x250/p577729.png"
+  },
+  {
+   "id": "200034",
+   "name": "Ben Whitfield",
+   "jersey": "34",
+   "pos": "M",
+   "photo": null,
+   "injuries": [],
+   "photoSrc": null
   },
   {
    "id": "243435",
@@ -144,24 +169,6 @@
    "photoSrc": null
   },
   {
-   "id": "354399",
-   "name": "Hamish Douglas",
-   "jersey": "28",
-   "pos": "M",
-   "photo": null,
-   "injuries": [],
-   "photoSrc": null
-  },
-  {
-   "id": "356186",
-   "name": "Kevin Joshua",
-   "jersey": "24",
-   "pos": "M",
-   "photo": null,
-   "injuries": [],
-   "photoSrc": null
-  },
-  {
    "id": "378557",
    "name": "Corey Edwards",
    "jersey": "5",
@@ -174,15 +181,6 @@
    "id": "408758",
    "name": "Arian Allen",
    "jersey": "19",
-   "pos": "M",
-   "photo": null,
-   "injuries": [],
-   "photoSrc": null
-  },
-  {
-   "id": "418877",
-   "name": "Raphael-Pijus Otegbayo",
-   "jersey": "20",
    "pos": "M",
    "photo": null,
    "injuries": [],
@@ -225,15 +223,6 @@
    "photoSrc": null
   },
   {
-   "id": "279294",
-   "name": "Kelsey Mooney",
-   "jersey": "16",
-   "pos": "F",
-   "photo": null,
-   "injuries": [],
-   "photoSrc": null
-  },
-  {
    "id": "302024",
    "name": "Oliver Crankshaw",
    "jersey": "7",
@@ -260,15 +249,6 @@
    "id": "352886",
    "name": "Siyabonga Ligendza",
    "jersey": "29",
-   "pos": "F",
-   "photo": null,
-   "injuries": [],
-   "photoSrc": null
-  },
-  {
-   "id": "359792",
-   "name": "Mikey Lane",
-   "jersey": "32",
    "pos": "F",
    "photo": null,
    "injuries": [],

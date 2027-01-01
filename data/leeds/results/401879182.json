@@ -1,0 +1,45 @@
+{
+ "eventId": "401879182",
+ "date": "2027-01-01T20:00:00Z",
+ "opponent": {
+  "name": "Everton",
+  "abbr": "EVE"
+ },
+ "isHome": true,
+ "score": {
+  "us": 3,
+  "opp": 1
+ },
+ "goals": [
+  {
+   "side": "us",
+   "scorer": "Noah Okafor",
+   "assist": "Dominic Calvert-Lewin",
+   "minute": "9'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Sean Longstaff",
+   "assist": "Ao Tanaka",
+   "minute": "24'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": null,
+   "minute": "45'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Charly Alcaraz",
+   "assist": null,
+   "minute": "80'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

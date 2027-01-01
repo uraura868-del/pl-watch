@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:44:57Z",
+ "updatedAt": "2027-01-01T22:09:59Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -826,7 +826,7 @@
    "id": 3820,
    "slug": "club",
    "name": "Mansfield Town F.C.",
-   "fetchedAt": "2026-12-20T14:22:55Z",
+   "fetchedAt": "2027-01-01T22:09:59Z",
    "players": {}
   },
   "blackburn rovers": {
@@ -914,6 +914,13 @@
    "slug": "club",
    "name": "R.S.C. Anderlecht",
    "fetchedAt": "2026-12-31T23:27:01Z",
+   "players": {}
+  },
+  "barrow": {
+   "id": null,
+   "slug": null,
+   "name": null,
+   "fetchedAt": "2027-01-01T22:09:59Z",
    "players": {}
   }
  }

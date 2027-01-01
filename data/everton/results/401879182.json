@@ -1,0 +1,45 @@
+{
+ "eventId": "401879182",
+ "date": "2027-01-01T20:00:00Z",
+ "opponent": {
+  "name": "Leeds United",
+  "abbr": "LEE"
+ },
+ "isHome": false,
+ "score": {
+  "us": 1,
+  "opp": 3
+ },
+ "goals": [
+  {
+   "side": "opp",
+   "scorer": "Noah Okafor",
+   "assist": "Dominic Calvert-Lewin",
+   "minute": "9'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Sean Longstaff",
+   "assist": "Ao Tanaka",
+   "minute": "24'",
+   "kind": "goal"
+  },
+  {
+   "side": "opp",
+   "scorer": "Dominic Calvert-Lewin",
+   "assist": null,
+   "minute": "45'",
+   "kind": "goal"
+  },
+  {
+   "side": "us",
+   "scorer": "Charly Alcaraz",
+   "assist": null,
+   "minute": "80'",
+   "kind": "goal"
+  }
+ ],
+ "redCards": [],
+ "source": "ESPN"
+}

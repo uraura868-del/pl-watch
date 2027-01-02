@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:09:59Z",
+ "updatedAt": "2027-01-02T03:20:32Z",
  "clubs": {
   "manchester united": {
    "id": 985,
@@ -285,28 +285,28 @@
    "id": 1041,
    "slug": "club",
    "name": "Olympique Lyonnais",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "lech poznan": {
    "id": 238,
    "slug": "club",
    "name": "Lech Poznań",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "middlesbrough": {
    "id": 641,
    "slug": "club",
    "name": "Middlesbrough F.C.",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "wolverhampton wanderers": {
    "id": 543,
    "slug": "club",
    "name": "Wolverhampton Wanderers F.C.",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "preston north end": {
@@ -362,7 +362,7 @@
    "id": 583,
    "slug": "club",
    "name": "Paris Saint-Germain FC",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "norwich city": {
@@ -623,28 +623,28 @@
    "id": 23826,
    "slug": "club",
    "name": "RB Leipzig",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "sparta prague": {
    "id": 197,
    "slug": "club",
    "name": "AC Sparta Prague",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "tsg hoffenheim": {
    "id": 533,
    "slug": "club",
    "name": "TSG 1899 Hoffenheim",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "getafe": {
    "id": 3709,
    "slug": "club",
    "name": "Getafe CF",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "dinamo zagreb": {
@@ -735,7 +735,7 @@
    "id": 940,
    "slug": "club",
    "name": "RC Celta de Vigo",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "csu craiova": {
@@ -749,7 +749,7 @@
    "id": 2300,
    "slug": "club",
    "name": "Jagiellonia Białystok",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "galatasaray": {
@@ -791,7 +791,7 @@
    "id": 40812,
    "slug": "club",
    "name": "CS Universitatea Craiova",
-   "fetchedAt": "2026-12-26T02:54:33Z",
+   "fetchedAt": "2027-01-02T03:20:32Z",
    "players": {}
   },
   "panathinaikos": {
@@ -914,13 +914,6 @@
    "slug": "club",
    "name": "R.S.C. Anderlecht",
    "fetchedAt": "2026-12-31T23:27:01Z",
-   "players": {}
-  },
-  "barrow": {
-   "id": null,
-   "slug": null,
-   "name": null,
-   "fetchedAt": "2027-01-01T22:09:59Z",
    "players": {}
   }
  }
